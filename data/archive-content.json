@@ -1,0 +1,1497 @@
+{
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-10T14:00:21.014Z",
+  "cacheBust": "vtpu1kl",
+  "pages": {
+    "dossier:p_yanis_montana": {
+      "widthMode": "extended",
+      "theme": "empire"
+    },
+    "dossier:n_palpatine": {
+      "widthMode": "extended",
+      "theme": "empire"
+    },
+    "dossier:n_vader": {
+      "widthMode": "extended",
+      "theme": "empire"
+    },
+    "dossier:n_tarkin": {
+      "widthMode": "extended",
+      "theme": "empire",
+      "blocks": [],
+      "history": [
+        {
+          "savedAt": "2026-12-10T14:00:21.014Z",
+          "reason": "Публикация на GitHub",
+          "title": "",
+          "subtitle": "",
+          "widthMode": "extended",
+          "customWidthPx": 900,
+          "theme": "empire",
+          "placement": "auto",
+          "bannerImage": "",
+          "blocks": [],
+          "sectionOrder": [],
+          "hiddenSections": [],
+          "navItemOrder": {},
+          "hiddenNavItems": [],
+          "navItemLabels": {},
+          "textOverrides": {},
+          "imageOverrides": {}
+        }
+      ],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {}
+    },
+    "custom:bio_yanis_2bby": {
+      "widthMode": "wide",
+      "theme": "empire",
+      "title": "Биография Яниса Монтаны: 2 ДБЯ, дни с 1 по 368",
+      "subtitle": "БИОГРАФИЯ // Янис Монтана",
+      "blocks": [
+        {
+          "widthPct": 100,
+          "boxAlign": "left",
+          "maxHeightPx": 0,
+          "volume": "normal",
+          "marginTop": 0,
+          "marginBottom": 0,
+          "textAlign": "left",
+          "type": "spoiler",
+          "title": "День 12 - 13",
+          "defaultOpen": true,
+          "text": "- Командуя фрегатом «Неотвратимость», капитан Янис Монтана вёл двойную игру, стремясь скрыть свои прошлые коррупционные схемы на Кристофсисе и отдалиться от внимания ИСБ. Экстренный брифинг на Набу и приказ найти скрытые маршруты отхода повстанцев нарушили его хрупкое равновесие. Однако использование разведдроидов «Гадюка» выявило аномальные гиперпрыжки в удалённую систему Карлинус, что дало Монтане шанс перехватить инициативу и навсегда отвести от себя подозрения.\n- Прибыв на орбиту Карлинуса, Монтана организовал жёсткий перехват неизвестных судов и силами абордажных команд получил доступ к их бортовым журналам. Расшифровка данных показала, что обнаруженные силы оказались частью более широкой сети — крупного пиратского синдиката, использовавшего систему как скрытый перевалочный пункт. Дополнительно Янис установил, что эта криминальная структура действовала централизованно и наносила существенный урон экономике Империи, скрываясь за пределами стандартных маршрутов.\n- Получив критически важные данные и захватив ценных пленных, Монтана принял решение использовать этот триумф как идеальный щит. Внешне сохраняя образ безупречно лояльного офицера, он начал готовиться к следующему этапу — переводу на масштабный глобальный фронт, где его старые грехи окончательно затеряются. Отказавшись от страха перед трибуналом, он вновь принял свою истинную роль — прагматичного имперского тактика, действующего хладнокровно и без права на ошибку."
+        }
+      ]
+    },
+    "custom:veh_yanis_tiesr": {
+      "widthMode": "wide",
+      "theme": "empire",
+      "title": "СИД Разведчик",
+      "subtitle": "КОСМИЧЕСКИЙ КОРАБЛЬ // Янис Монтана",
+      "blocks": [
+        {
+          "widthPct": 100,
+          "boxAlign": "left",
+          "maxHeightPx": 0,
+          "volume": "normal",
+          "marginTop": 0,
+          "marginBottom": 0,
+          "textAlign": "left",
+          "type": "dossier",
+          "name": "СИД Разведчик",
+          "role": "Звёздный истребитель",
+          "image": "",
+          "badge": "КОРАБЛЬ",
+          "stats": "Производитель: Флотские Системы Сиенара\nСерия / Модель: TIE / TIE/sr\nДлина: 24 метра\nГрузоподъёмность: 25 тонн\nГипердвигатель: Класс 3\nНавигационная система: Навигационный компьютер\nСенсорные системы: Сенсорный массив дальнего действия\nСистемы наведения: Штатная система прицеливания\nЭкипаж: 3 (Пилот, Штурман/второй пилот, Бортовой стрелок)\nВооружение: 1 лёгкая лазерная пушка\nHP: 110\nЩит: Отсутствует\nУрон: 20 урона от одной лазерной пушки\nСкорость: 6\nТребует: Навык Пилотирование 3+, навык Истребители и бомбардировщики 2+",
+          "description": "МЛА Яниса Монтаны. Серия: TIE, модель: TIE/sr."
+        }
+      ]
+    },
+    "custom:prop_yanis_coronet": {
+      "widthMode": "wide",
+      "theme": "empire",
+      "title": "Квартира в престижном районе Коронета",
+      "subtitle": "КВАРТИРА / ЖИЛАЯ НЕДВИЖИМОСТЬ // Янис Монтана",
+      "blocks": [
+        {
+          "widthPct": 100,
+          "boxAlign": "left",
+          "maxHeightPx": 0,
+          "volume": "normal",
+          "marginTop": 0,
+          "marginBottom": 0,
+          "textAlign": "left",
+          "type": "dossier",
+          "name": "Квартира в престижном районе Коронета",
+          "role": "Квартира / Жилая недвижимость",
+          "image": "",
+          "badge": "ВЛАДЕНИЕ",
+          "stats": "Тип: Квартира / Жилая недвижимость\nМестоположение: Коронет, планета Кореллия\nВладелец: Янис Монтана",
+          "description": "Квартира в престижном районе Коронета на планете Кореллии."
+        }
+      ]
+    },
+    "dossier:p_decimus_gordelandst": {
+      "widthMode": "extended",
+      "theme": "empire"
+    },
+    "dossier:c_jella": {
+      "widthMode": "extended",
+      "theme": "empire"
+    },
+    "custom:bio_decimus_2bby": {
+      "widthMode": "wide",
+      "theme": "empire",
+      "title": "Биография Децимуса Горделандста: 2 ДБЯ, дни с 1 по 368",
+      "subtitle": "БИОГРАФИЯ // Децимус Горделандст",
+      "blocks": [
+        {
+          "widthPct": 100,
+          "boxAlign": "left",
+          "maxHeightPx": 0,
+          "volume": "normal",
+          "marginTop": 0,
+          "marginBottom": 0,
+          "textAlign": "left",
+          "type": "spoiler",
+          "title": "День 15",
+          "defaultOpen": true,
+          "text": "- Прибыв на Зелтрос на шаттле «Свет Империи», дипломат ИДК Децимус Горделандст виртуозно расколол Планетарный совет: переиграв главу гильдий Альтаиса и склонив на свою сторону советницу Вералию, он добился ратификации договора и передачи Галактической Империи Лазурной виллы под резиденцию с дипломатическим иммунитетом. Хладнокровно перевербовав присланную наёмницу Джеллу в канал дезинформации, Децимус защитил перед куратором Хорстом стратегию операции «Фиолетовый Фонарь» и официально утвердился в статусе Полномочного Посланника. Скрывая амбициозный расчёт за искренней улыбкой, Горделандст сразу направился на встречу с Вералией для вывода имперских СМИ на местные площадки и полного бескровного подчинения Зелтроса."
+        }
+      ]
+    }
+  },
+  "customTabs": [
+    {
+      "id": "custom:bio_yanis_2bby",
+      "parentRoute": "dossier:p_yanis_montana",
+      "title": "Эпоха — Восход Империи: 2 ДБЯ, дни с 1 по 368",
+      "subtitle": "БИОГРАФИЯ // Янис Монтана",
+      "theme": "empire",
+      "icon": "book",
+      "cardStyle": "row",
+      "cardImage": "",
+      "order": 99,
+      "hidden": false,
+      "hiddenFromParentList": true
+    },
+    {
+      "id": "custom:veh_yanis_tiesr",
+      "parentRoute": "dossier:p_yanis_montana",
+      "title": "СИД Разведчик",
+      "subtitle": "КОСМИЧЕСКИЙ КОРАБЛЬ // Янис Монтана",
+      "theme": "empire",
+      "icon": "rocket",
+      "cardStyle": "row",
+      "cardImage": "",
+      "order": 99,
+      "hidden": false,
+      "hiddenFromParentList": true
+    },
+    {
+      "id": "custom:prop_yanis_coronet",
+      "parentRoute": "dossier:p_yanis_montana",
+      "title": "Квартира в престижном районе Коронета",
+      "subtitle": "КВАРТИРА / ЖИЛАЯ НЕДВИЖИМОСТЬ // Янис Монтана",
+      "theme": "empire",
+      "icon": "shield",
+      "cardStyle": "row",
+      "cardImage": "",
+      "order": 99,
+      "hidden": false,
+      "hiddenFromParentList": true
+    },
+    {
+      "id": "custom:bio_decimus_2bby",
+      "parentRoute": "dossier:p_decimus_gordelandst",
+      "title": "Эпоха — Восход Империи: 2 ДБЯ, дни с 1 по 368",
+      "subtitle": "БИОГРАФИЯ // Децимус Горделандст",
+      "theme": "empire",
+      "icon": "book",
+      "cardStyle": "row",
+      "cardImage": "",
+      "order": 99,
+      "hidden": false,
+      "hiddenFromParentList": true
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "dossier:n_palpatine",
+      "kind": "npc",
+      "parentRoute": "faction:empire:figures",
+      "theme": "empire",
+      "status": "active",
+      "order": 10,
+      "hidden": false,
+      "name": "Император Шив Палпатин",
+      "portrait": "",
+      "referrals": "0",
+      "rating": "0",
+      "factionName": "Галактическая Империя",
+      "organization": "",
+      "specialization": "",
+      "subclass": "",
+      "rankName": "",
+      "rankImage": "",
+      "birthDate": "82 ДБЯ",
+      "birthPlace": "",
+      "race": "",
+      "influence": "",
+      "homeworld": "Набу",
+      "activity": "Глава государства",
+      "features": "Чувствительный к Силе",
+      "forceSensitive": true,
+      "stats1": {
+        "strength": "7",
+        "agility": "7",
+        "toughness": "5",
+        "speed": "7",
+        "intellect": "10",
+        "endurance": "10",
+        "accuracy": "10",
+        "piloting": "0",
+        "force": "10"
+      },
+      "stats2": {
+        "melee": "0",
+        "vibro": "0",
+        "stealth": "7",
+        "perception": "7",
+        "lightArmor": "0",
+        "mediumArmor": "0",
+        "heavyArmor": "0",
+        "repair": "0",
+        "persuasion": "10",
+        "lockpick": "0",
+        "hacking": "0",
+        "medicine": "0",
+        "engineering": "0",
+        "blaster": "0",
+        "rifles": "0",
+        "heavyWeapons": "0",
+        "planetaryVeh": "0",
+        "fighters": "0",
+        "transports": "0",
+        "capitalShips": "0",
+        "lightsaber": "7",
+        "fencing": "7",
+        "forcePowers": "10"
+      },
+      "combat": {
+        "hp": "200",
+        "meleeDmg": "0",
+        "rangedDmg": "35",
+        "defense": "0",
+        "forcePoints": "200",
+        "forceRegen": "5"
+      },
+      "passiveBonuses": "От пассивной способности Ощущение Силы: +5 дополнительных к восстановлению очков Силы за ход.\nОт пассивной способности Тёмный Лорд Ситхов: +35 к урону в дальнем бою при использовании способностей Силы.",
+      "equipBonuses": "",
+      "diseases": "",
+      "abilities": {
+        "forceActive": "Молния Силы\nЩит Молний\nТёмная аура\nТелекинез\nУдушение Силы\nРазрыв Силы\nПровидение\nПоле смерти\nСовращение Силы",
+        "fencingForms": "Форма VI: Ниман\nФорма VII: Джуйо",
+        "generalActive": "Кровопускатель\nНаходчивость\nЛожный манёвр",
+        "forcePassive": "Чувствительность к Силе\nОщущение Силы\nТёмный лорд Ситхов\nМагия ситхов\nДжар'Кай",
+        "passive": ""
+      },
+      "biographyIntro": "Информация о фигуре Императора в значительной степени сосредоточена на периоде его сенаторской деятельности в рамках Галактической Республики. Оставшиеся сведения представляют собой фрагментарные данные, распространяемые имперской пропагандистской машиной. Палпатин, родившийся на мирной планете Набу, уже занимал пост сенатора к моменту нападения Торговой федерации на его родину. После успешного разрешения этого конфликта он был возведён в ранг канцлера. На второй срок пребывания на этом посту он инициировал принятие закона, устраняющего временные ограничения на его пребывание в должности.\n\nПалпатин проявил себя как выдающийся администратор, эффективно управляя Республикой в ходе Войны клонов. Причины его конфронтации с джедаями к концу войны остаются предметом дискуссий и исследований. Инцидент в офисе канцлера привёл к практически полному уничтожению Ордена джедаев, за исключением нескольких десятков представителей, большинство из которых были ликвидированы Дартом Вейдером в соответствии с Приказом 66. С этого момента Палпатин, загадочная фигура Императора, редко появлялся на публике, осуществляя управление обширным государством через разветвлённую сеть имперских моффов.",
+      "biographyPages": [],
+      "credits": "0",
+      "equipment": {
+        "head": {
+          "name": "",
+          "routeId": ""
+        },
+        "armor": {
+          "name": "",
+          "routeId": ""
+        },
+        "ranged": {
+          "name": "",
+          "routeId": ""
+        },
+        "melee": {
+          "name": "",
+          "routeId": ""
+        },
+        "belt": {
+          "name": "",
+          "routeId": ""
+        },
+        "artifact": {
+          "name": "",
+          "routeId": ""
+        },
+        "allies": {
+          "name": "",
+          "routeId": ""
+        },
+        "ship": {
+          "name": "",
+          "routeId": ""
+        }
+      },
+      "inventoryItems": [],
+      "transportItems": [],
+      "items": [
+        {
+          "id": "it_palp_robe",
+          "equipped": true,
+          "slot": "armor",
+          "name": "Роба Палпатина",
+          "type": "Не имеет",
+          "maker": "Неизвестно",
+          "photo": "",
+          "tc": 100,
+          "damage": "",
+          "defense": "35",
+          "bonusText": "+3 к ловкости, стойкости, +35 к защите",
+          "statBonuses": [
+            {
+              "stat": "agility",
+              "val": 3
+            },
+            {
+              "stat": "toughness",
+              "val": 3
+            }
+          ],
+          "combatBonuses": {
+            "defense": 35
+          },
+          "grantedAbilities": [],
+          "modSlots": 0,
+          "mods": [],
+          "specs": [
+            [
+              "Уровень защиты",
+              "Неизвестно"
+            ],
+            [
+              "Область защиты",
+              "Всё тело"
+            ]
+          ]
+        },
+        {
+          "id": "it_palp_saber",
+          "equipped": true,
+          "slot": "melee",
+          "name": "Световой меч Палпатина",
+          "type": "Стандартная",
+          "maker": "Создаётся самим владельцем",
+          "photo": "",
+          "tc": 100,
+          "damage": "35",
+          "defense": "",
+          "bonusText": "+3 к физической силе, владению световым мечом, фехтованию, +35 к урону",
+          "statBonuses": [
+            {
+              "stat": "strength",
+              "val": 3
+            },
+            {
+              "stat": "lightsaber",
+              "val": 3
+            },
+            {
+              "stat": "fencing",
+              "val": 3
+            }
+          ],
+          "combatBonuses": {
+            "meleeDmg": 35
+          },
+          "grantedAbilities": [],
+          "modSlots": 0,
+          "mods": [],
+          "specs": [
+            [
+              "Масса",
+              "1 кг"
+            ],
+            [
+              "Материал",
+              "Электрум, Фрик"
+            ],
+            [
+              "Кристалл",
+              "Синтетический кристалл"
+            ],
+            [
+              "Форма",
+              "Цилиндрическая"
+            ],
+            [
+              "Длина рукояти",
+              "19 см"
+            ],
+            [
+              "Длина клинка",
+              "145 см"
+            ],
+            [
+              "Радиус поражения",
+              "126 см"
+            ]
+          ]
+        },
+        {
+          "id": "it_palp_belt",
+          "equipped": true,
+          "slot": "belt",
+          "name": "Перевязь Палпатина",
+          "type": "Не имеет",
+          "maker": "Неизвестно",
+          "photo": "",
+          "tc": 100,
+          "damage": "",
+          "defense": "15",
+          "bonusText": "+3 к скорости (в карточке предмета: +4 к скорости, защита 15)",
+          "statBonuses": [
+            {
+              "stat": "speed",
+              "val": 3
+            }
+          ],
+          "combatBonuses": {},
+          "grantedAbilities": [],
+          "modSlots": 0,
+          "mods": [],
+          "specs": [
+            [
+              "Уровень защиты",
+              "Неизвестно"
+            ],
+            [
+              "Область защиты",
+              "Пояс"
+            ]
+          ]
+        },
+        {
+          "id": "it_palp_cane",
+          "equipped": true,
+          "slot": "artifact",
+          "name": "Трость Палпатина",
+          "type": "Трость",
+          "maker": "Неизвестно",
+          "photo": "",
+          "tc": 100,
+          "damage": "",
+          "defense": "",
+          "bonusText": "+35 к восстановлению очков Силы",
+          "statBonuses": [],
+          "combatBonuses": {
+            "forceRegen": 35
+          },
+          "grantedAbilities": [],
+          "modSlots": 0,
+          "mods": [],
+          "specs": [
+            [
+              "Вес",
+              "0.5 кг"
+            ]
+          ]
+        }
+      ],
+      "vehicles": [],
+      "properties": [],
+      "companions": [],
+      "reputation": {
+        "empire": "0",
+        "rebellion": "0",
+        "crimson_dawn": "0",
+        "black_sun": "0",
+        "hutt": "0",
+        "pyke": "0",
+        "zann": "0"
+      }
+    },
+    {
+      "id": "dossier:n_vader",
+      "kind": "npc",
+      "parentRoute": "faction:empire:figures",
+      "theme": "empire",
+      "status": "active",
+      "order": 20,
+      "hidden": false,
+      "name": "Дарт Вейдер",
+      "portrait": "",
+      "referrals": "0",
+      "rating": "0",
+      "factionName": "Галактическая Империя",
+      "organization": "",
+      "specialization": "",
+      "subclass": "",
+      "rankName": "",
+      "rankImage": "",
+      "birthDate": "42 ДБЯ",
+      "birthPlace": "",
+      "race": "",
+      "influence": "",
+      "homeworld": "Татуин",
+      "activity": "Военный, главнокомандующий Имперскими войсками",
+      "features": "Чувствительный к Силе, киборг",
+      "forceSensitive": true,
+      "stats1": {
+        "strength": "10",
+        "agility": "3",
+        "toughness": "10",
+        "speed": "3",
+        "intellect": "5",
+        "endurance": "10",
+        "accuracy": "7",
+        "piloting": "10",
+        "force": "7"
+      },
+      "stats2": {
+        "melee": "0",
+        "vibro": "0",
+        "stealth": "3",
+        "perception": "7",
+        "lightArmor": "0",
+        "mediumArmor": "0",
+        "heavyArmor": "8",
+        "repair": "0",
+        "persuasion": "5",
+        "lockpick": "0",
+        "hacking": "0",
+        "medicine": "0",
+        "engineering": "0",
+        "blaster": "0",
+        "rifles": "0",
+        "heavyWeapons": "0",
+        "planetaryVeh": "0",
+        "fighters": "10",
+        "transports": "10",
+        "capitalShips": "10",
+        "lightsaber": "10",
+        "fencing": "10",
+        "forcePowers": "7"
+      },
+      "combat": {
+        "hp": "200",
+        "meleeDmg": "0",
+        "rangedDmg": "35",
+        "defense": "10",
+        "forcePoints": "200",
+        "forceRegen": "5"
+      },
+      "passiveBonuses": "От пассивной способности Ощущение Силы: +5 дополнительных к восстановлению очков Силы за ход.\nОт пассивной способности Тёмный Лорд Ситхов: +35 к урону в дальнем бою при использовании способностей Силы.",
+      "equipBonuses": "Восстановление HP за три хода: 40 (от Пояса Вейдера).",
+      "diseases": "",
+      "abilities": {
+        "forceActive": "Телекинез\nУдушение Силы\nОглушение Силы\nБросок Силы\nРазрыв Силы\nПровидение\nСтазис Силы\nЯрость Силы\nБросок светового меча",
+        "fencingForms": "Форма III: Соресу\nФорма V: Шиен / Джем Со",
+        "generalActive": "Молниеносная реакция\nБыстрый манёвр\nЗакалка\nИнстинкт выживания\nЗакалённый в боях\nНе убежишь\nКомпьютерная система наведения\nЦикличный огонь",
+        "forcePassive": "Чувствительность к Силе\nОщущение Силы\nТёмный лорд Ситхов",
+        "passive": ""
+      },
+      "biographyIntro": "Дарт Вейдер, загадочная фигура в истории Галактики, некогда носил имя Энакин Скайуокер. Его прошлое и превращение в киборга окутаны тайной. Он был одарённым джедаем и выдающимся пилотом. Его навыки привлекли внимание высшего руководства Республики, и он стал одним из самых молодых героев Войны Клонов. Успехи на поле боя сделали его военным гением, чья слава распространилась по Галактике. Однако у каждого героя есть тёмные стороны. Причины, по которым он встал на путь тьмы, остаются неизвестными.\n\nВ конце Войны Клонов Скайуокер увидел лицемерие и слабости Ордена Джедаев. Это привело его к служению Императору и новой Галактической Империи. Он присягнул Палпатину и возглавил чистку джедаев. Даже его последователи не знают всех подробностей его падения и превращения в Дарта Вейдера.",
+      "biographyPages": [],
+      "credits": "0",
+      "equipment": {
+        "head": {
+          "name": "",
+          "routeId": ""
+        },
+        "armor": {
+          "name": "",
+          "routeId": ""
+        },
+        "ranged": {
+          "name": "",
+          "routeId": ""
+        },
+        "melee": {
+          "name": "",
+          "routeId": ""
+        },
+        "belt": {
+          "name": "",
+          "routeId": ""
+        },
+        "artifact": {
+          "name": "",
+          "routeId": ""
+        },
+        "allies": {
+          "name": "",
+          "routeId": ""
+        },
+        "ship": {
+          "name": "",
+          "routeId": ""
+        }
+      },
+      "inventoryItems": [],
+      "transportItems": [],
+      "items": [
+        {
+          "id": "it_vader_mask",
+          "equipped": true,
+          "slot": "head",
+          "name": "Маска Вейдера",
+          "type": "Тяжёлая броня",
+          "maker": "Неизвестно",
+          "photo": "",
+          "tc": 100,
+          "damage": "",
+          "defense": "20",
+          "bonusText": "+25 к HP, +20 к защите",
+          "statBonuses": [],
+          "combatBonuses": {
+            "hp": 25,
+            "defense": 20
+          },
+          "grantedAbilities": [],
+          "modSlots": 0,
+          "mods": [],
+          "specs": [
+            [
+              "Уровень защиты",
+              "Максимальный"
+            ],
+            [
+              "Область защиты",
+              "Только голова"
+            ]
+          ]
+        },
+        {
+          "id": "it_vader_suit",
+          "equipped": true,
+          "slot": "armor",
+          "name": "Костюм Вейдера",
+          "type": "Тяжёлая броня",
+          "maker": "Неизвестно",
+          "photo": "",
+          "tc": 100,
+          "damage": "",
+          "defense": "30",
+          "bonusText": "+50 к HP, +30 к защите",
+          "statBonuses": [],
+          "combatBonuses": {
+            "hp": 50,
+            "defense": 30
+          },
+          "grantedAbilities": [],
+          "modSlots": 0,
+          "mods": [],
+          "specs": [
+            [
+              "Уровень защиты",
+              "Максимальная"
+            ],
+            [
+              "Область защиты",
+              "Всё тело"
+            ]
+          ]
+        },
+        {
+          "id": "it_vader_saber",
+          "equipped": true,
+          "slot": "melee",
+          "name": "Световой меч Вейдера",
+          "type": "Одноклинковый световой меч",
+          "maker": "Создаётся самим владельцем",
+          "photo": "",
+          "tc": 100,
+          "damage": "40",
+          "defense": "",
+          "bonusText": "Урон 40",
+          "statBonuses": [],
+          "combatBonuses": {
+            "meleeDmg": 40
+          },
+          "grantedAbilities": [],
+          "modSlots": 0,
+          "mods": [],
+          "specs": [
+            [
+              "Модель",
+              "Двухфазный световой меч ситхов"
+            ],
+            [
+              "Масса",
+              "1 кг"
+            ],
+            [
+              "Материал",
+              "Композит из сплава металла и углерода"
+            ],
+            [
+              "Кристалл",
+              "Адеганский"
+            ],
+            [
+              "Форма",
+              "Стандартная"
+            ],
+            [
+              "Длина рукояти",
+              "15 см"
+            ],
+            [
+              "Длина клинка",
+              "130 см"
+            ],
+            [
+              "Радиус поражения",
+              "130 см"
+            ]
+          ]
+        },
+        {
+          "id": "it_vader_belt",
+          "equipped": true,
+          "slot": "belt",
+          "name": "Пояс Вейдера",
+          "type": "Пояс",
+          "maker": "Неизвестно",
+          "photo": "",
+          "tc": 100,
+          "damage": "",
+          "defense": "",
+          "bonusText": "+40 к восстановлению HP раз в три хода",
+          "statBonuses": [],
+          "combatBonuses": {},
+          "grantedAbilities": [],
+          "modSlots": 0,
+          "mods": [],
+          "specs": [
+            [
+              "Вес",
+              "0.5 кг"
+            ]
+          ]
+        },
+        {
+          "id": "it_vader_panel",
+          "equipped": true,
+          "slot": "artifact",
+          "name": "Грудная компьютерная панель",
+          "type": "Компьютерная панель",
+          "maker": "Неизвестно",
+          "photo": "",
+          "tc": 100,
+          "damage": "",
+          "defense": "",
+          "bonusText": "+40 к восстановлению ОС",
+          "statBonuses": [],
+          "combatBonuses": {
+            "forceRegen": 40
+          },
+          "grantedAbilities": [],
+          "modSlots": 0,
+          "mods": [],
+          "specs": [
+            [
+              "Слот",
+              "Устройство"
+            ],
+            [
+              "Вес",
+              "1 кг"
+            ]
+          ]
+        }
+      ],
+      "vehicles": [],
+      "properties": [],
+      "companions": [],
+      "reputation": {
+        "empire": "0",
+        "rebellion": "0",
+        "crimson_dawn": "0",
+        "black_sun": "0",
+        "hutt": "0",
+        "pyke": "0",
+        "zann": "0"
+      }
+    },
+    {
+      "id": "dossier:n_tarkin",
+      "kind": "npc",
+      "parentRoute": "faction:empire:figures",
+      "theme": "empire",
+      "status": "active",
+      "order": 30,
+      "hidden": false,
+      "name": "Уилхафф Таркин",
+      "portrait": "",
+      "referrals": "0",
+      "rating": "0",
+      "factionName": "Галактическая Империя",
+      "organization": "",
+      "specialization": "",
+      "subclass": "",
+      "rankName": "",
+      "rankImage": "",
+      "birthDate": "Между 64–59 ДБЯ",
+      "birthPlace": "",
+      "race": "",
+      "influence": "",
+      "homeworld": "Эриаду",
+      "activity": "Гранд-мофф",
+      "features": "",
+      "forceSensitive": false,
+      "stats1": {
+        "strength": "0",
+        "agility": "0",
+        "toughness": "0",
+        "speed": "0",
+        "intellect": "0",
+        "endurance": "0",
+        "accuracy": "0",
+        "piloting": "0",
+        "force": "0"
+      },
+      "stats2": {
+        "melee": "0",
+        "vibro": "0",
+        "stealth": "0",
+        "perception": "0",
+        "lightArmor": "0",
+        "mediumArmor": "0",
+        "heavyArmor": "0",
+        "repair": "0",
+        "persuasion": "0",
+        "lockpick": "0",
+        "hacking": "0",
+        "medicine": "0",
+        "engineering": "0",
+        "blaster": "0",
+        "rifles": "0",
+        "heavyWeapons": "0",
+        "planetaryVeh": "0",
+        "fighters": "0",
+        "transports": "0",
+        "capitalShips": "0",
+        "lightsaber": "0",
+        "fencing": "0",
+        "forcePowers": "0"
+      },
+      "combat": {
+        "hp": "100",
+        "meleeDmg": "0",
+        "rangedDmg": "0",
+        "defense": "0",
+        "forcePoints": "0",
+        "forceRegen": "0"
+      },
+      "passiveBonuses": "",
+      "equipBonuses": "",
+      "diseases": "",
+      "abilities": {
+        "forceActive": "",
+        "fencingForms": "",
+        "generalActive": "",
+        "forcePassive": "",
+        "passive": ""
+      },
+      "biographyIntro": "Уилхафф Таркин родился в влиятельной и богатой семье с планеты Эриаду. С детства он был окружён традициями в политике, науке, искусстве и военном деле. Поступив в военную академию, Таркин проявил себя как талантливый тактик и многогранный интеллектуал. Он разработал конструкцию звездолёта, сделал первые шаги в теории ксенобиологии, а также проявил себя как поэт и философ. После академии, вместе с братом Гидеоном, он вступил в Республиканские силы безопасности Отдалённых регионов и дослужился до звания коммандера.\n\nВ молодости Таркин оставил службу, чтобы заняться политикой на Эриаду. К 33 ДБЯ он стал лейтенант-губернатором Эриаду и всего сектора Сесвенна. Он сблизился с сенатором Палпатином. Идеи Палпатина сильно повлияли на Таркина. Он разделял милитаристские, авторитарные и антропоцентристские взгляды и стремился к власти, чтобы воплотить своё видение будущего Галактики.\n\nВо время Войн клонов, которые начались в 22 ДБЯ, Эриаду стала важным оплотом республиканцев, возглавляемых Таркином. Он выступал в роли посредника с сепаратистами и помогал некоторым джедаям. Позже Таркин получил звание адмирала. К концу войны, благодаря Декрету об управлении секторами, он стал одним из первых моффов — военных губернаторов, контролирующих секторальные армии. Его территория, Большая Сесвенна, превратилась в сверхсектор, охватывающий обширные регионы.\n\nПосле преобразования Республики в Галактическую Империю в 19 ДБЯ Таркин стал ключевой фигурой в новом режиме. Он участвует в разработке и контроле строительства Звезды Смерти — гигантской боевой станции с мощным суперлазером, способным уничтожать планеты. Чтобы ускорять работы, он использует принудительный труд вуки с Кашиика и заключённых с Деспайра. Таркин предложил доктрину управления через страх перед силой, которая стала основой имперской политики. За это он был возведён в ранг гранд-моффа — высшего военного губернатора, подчиняющегося только Палпатину.",
+      "biographyPages": [],
+      "credits": "0",
+      "equipment": {
+        "head": {
+          "name": "",
+          "routeId": ""
+        },
+        "armor": {
+          "name": "",
+          "routeId": ""
+        },
+        "ranged": {
+          "name": "",
+          "routeId": ""
+        },
+        "melee": {
+          "name": "",
+          "routeId": ""
+        },
+        "belt": {
+          "name": "",
+          "routeId": ""
+        },
+        "artifact": {
+          "name": "",
+          "routeId": ""
+        },
+        "allies": {
+          "name": "",
+          "routeId": ""
+        },
+        "ship": {
+          "name": "",
+          "routeId": ""
+        }
+      },
+      "inventoryItems": [],
+      "transportItems": [],
+      "items": [],
+      "vehicles": [],
+      "properties": [],
+      "companions": [],
+      "reputation": {
+        "empire": "0",
+        "rebellion": "0",
+        "crimson_dawn": "0",
+        "black_sun": "0",
+        "hutt": "0",
+        "pyke": "0",
+        "zann": "0"
+      }
+    },
+    {
+      "id": "dossier:p_yanis_montana",
+      "kind": "player",
+      "parentRoute": "faction:empire:heroes",
+      "theme": "empire",
+      "status": "active",
+      "order": 10,
+      "hidden": false,
+      "name": "Янис Монтана",
+      "portrait": "",
+      "referrals": "20",
+      "rating": "15",
+      "factionName": "Галактическая Империя",
+      "organization": "Космический флот Империи",
+      "specialization": "Офицер",
+      "subclass": "Старший Офицер",
+      "rankName": "Капитан",
+      "rankImage": "img/Ranks/Empire/Fleet/06_kapitan.png",
+      "birthDate": "35 ДБЯ (33 года)",
+      "birthPlace": "Центральные Миры, Кореллианский сектор, система Кореллия",
+      "race": "Человек",
+      "influence": "",
+      "homeworld": "",
+      "activity": "",
+      "features": "",
+      "forceSensitive": false,
+      "stats1": {
+        "strength": "0",
+        "agility": "2",
+        "toughness": "0",
+        "speed": "4",
+        "intellect": "4",
+        "endurance": "0",
+        "accuracy": "4",
+        "piloting": "4",
+        "force": "0"
+      },
+      "stats2": {
+        "melee": "0",
+        "vibro": "0",
+        "stealth": "0",
+        "perception": "1 +2",
+        "lightArmor": "0",
+        "mediumArmor": "0",
+        "heavyArmor": "0",
+        "repair": "2",
+        "persuasion": "4 +1",
+        "lockpick": "1",
+        "hacking": "2",
+        "medicine": "0",
+        "engineering": "4",
+        "blaster": "1",
+        "rifles": "0",
+        "heavyWeapons": "0",
+        "planetaryVeh": "2",
+        "fighters": "1",
+        "transports": "4",
+        "capitalShips": "4",
+        "lightsaber": "0",
+        "fencing": "0",
+        "forcePowers": "0"
+      },
+      "combat": {
+        "hp": "100",
+        "meleeDmg": "0",
+        "rangedDmg": "0",
+        "defense": "0",
+        "forcePoints": "0",
+        "forceRegen": "0"
+      },
+      "passiveBonuses": "От пассивной способности Адаптация: +2 к вниманию; +1 к убеждению",
+      "equipBonuses": "",
+      "diseases": "",
+      "abilities": {
+        "forceActive": "",
+        "fencingForms": "",
+        "generalActive": "Взаимодействие\nМассированная атака\nБыстрый манёвр\nНадёжное укрытие",
+        "forcePassive": "",
+        "passive": "Адаптация"
+      },
+      "biographyIntro": "",
+      "biographyPages": [
+        {
+          "title": "Эпоха — Восход Империи: 2 ДБЯ, дни с 1 по 368",
+          "routeId": "custom:bio_yanis_2bby"
+        }
+      ],
+      "credits": "21.500",
+      "equipment": {
+        "head": {
+          "name": "",
+          "routeId": ""
+        },
+        "armor": {
+          "name": "",
+          "routeId": ""
+        },
+        "ranged": {
+          "name": "",
+          "routeId": ""
+        },
+        "melee": {
+          "name": "",
+          "routeId": ""
+        },
+        "belt": {
+          "name": "",
+          "routeId": ""
+        },
+        "artifact": {
+          "name": "",
+          "routeId": ""
+        },
+        "allies": {
+          "name": "",
+          "routeId": ""
+        },
+        "ship": {
+          "name": "",
+          "routeId": ""
+        }
+      },
+      "inventoryItems": [],
+      "transportItems": [],
+      "items": [
+        {
+          "id": "it_yanis_book_hum2",
+          "equipped": true,
+          "slot": "artifact",
+          "name": "Книга базовой прокачки гуманитарных наук ур 2",
+          "type": "Книга",
+          "maker": "Неизвестно",
+          "photo": "",
+          "tc": 100,
+          "damage": "",
+          "defense": "",
+          "bonusText": "+100% к прокачке навыка Интеллект, Лечения, Убеждения от 3 до 6",
+          "statBonuses": [],
+          "combatBonuses": {},
+          "grantedAbilities": [],
+          "modSlots": 0,
+          "mods": [],
+          "specs": [
+            [
+              "Вес",
+              "0.5 кг"
+            ]
+          ]
+        },
+        {
+          "id": "it_yanis_book_pil1",
+          "equipped": false,
+          "slot": "artifact",
+          "name": "Книга базовой прокачки пилотирования ур 1",
+          "type": "Книга",
+          "maker": "Неизвестно",
+          "photo": "",
+          "tc": 100,
+          "damage": "",
+          "defense": "",
+          "bonusText": "",
+          "statBonuses": [],
+          "combatBonuses": {},
+          "grantedAbilities": [],
+          "modSlots": 0,
+          "mods": [],
+          "specs": [
+            [
+              "Вес",
+              "0.5 кг"
+            ]
+          ]
+        },
+        {
+          "id": "it_yanis_book_shippil1",
+          "equipped": false,
+          "slot": "artifact",
+          "name": "Книга базовой прокачки пилотирования космических кораблей ур 1",
+          "type": "Книга",
+          "maker": "Неизвестно",
+          "photo": "",
+          "tc": 100,
+          "damage": "",
+          "defense": "",
+          "bonusText": "",
+          "statBonuses": [],
+          "combatBonuses": {},
+          "grantedAbilities": [],
+          "modSlots": 0,
+          "mods": [],
+          "specs": [
+            [
+              "Вес",
+              "0.5 кг"
+            ]
+          ]
+        }
+      ],
+      "vehicles": [
+        {
+          "id": "veh_yanis_tiesr",
+          "kind": "ship",
+          "routeId": "custom:veh_yanis_tiesr",
+          "name": "СИД Разведчик",
+          "category": "Звёздный истребитель",
+          "photo": "",
+          "description": "МЛА Яниса Монтаны. Серия: TIE, модель: TIE/sr.",
+          "values": {
+            "crew": "3 (Пилот, Штурман/второй пилот, Бортовой стрелок)",
+            "weapons": "1 лёгкая лазерная пушка",
+            "hp": "110",
+            "shield": "Отсутствует",
+            "damage": "20 урона от одной лазерной пушки",
+            "speed": "6",
+            "hyperdrive": "Класс 3",
+            "requires": "Навык Пилотирование 3+, навык Истребители и бомбардировщики 2+"
+          },
+          "customFields": [
+            {
+              "label": "Производитель",
+              "value": "Флотские Системы Сиенара"
+            },
+            {
+              "label": "Серия / Модель",
+              "value": "TIE / TIE/sr"
+            },
+            {
+              "label": "Длина",
+              "value": "24 метра"
+            },
+            {
+              "label": "Грузоподъёмность",
+              "value": "25 тонн"
+            },
+            {
+              "label": "Навигационная система",
+              "value": "Навигационный компьютер"
+            },
+            {
+              "label": "Сенсорные системы",
+              "value": "Сенсорный массив дальнего действия"
+            },
+            {
+              "label": "Системы наведения",
+              "value": "Штатная система прицеливания"
+            }
+          ],
+          "modSlots": 0,
+          "mods": []
+        }
+      ],
+      "properties": [
+        {
+          "id": "prop_yanis_coronet",
+          "routeId": "custom:prop_yanis_coronet",
+          "name": "Квартира в престижном районе Коронета",
+          "photo": "",
+          "built": "",
+          "type": "Квартира / Жилая недвижимость",
+          "location": "Коронет, планета Кореллия",
+          "pads": "",
+          "shield": "Отсутствует",
+          "turrets": "Отсутствуют",
+          "income": "Отсутствует",
+          "defenseFactor": "Квартира в престижном районе Коронета на планете Кореллии.",
+          "upgradesText": "",
+          "modSlots": 0,
+          "mods": [],
+          "personnel": [],
+          "prisoners": []
+        }
+      ],
+      "companions": [],
+      "reputation": {
+        "empire": "+30",
+        "rebellion": "-15",
+        "crimson_dawn": "0",
+        "black_sun": "0",
+        "hutt": "0",
+        "pyke": "0",
+        "zann": "0"
+      }
+    },
+    {
+      "id": "dossier:p_decimus_gordelandst",
+      "kind": "player",
+      "parentRoute": "faction:empire:heroes",
+      "theme": "empire",
+      "status": "active",
+      "order": 20,
+      "hidden": false,
+      "name": "Децимус Горделандст",
+      "portrait": "",
+      "referrals": "0",
+      "rating": "10",
+      "factionName": "Галактическая Империя",
+      "organization": "Дипломат Имперского Дипломатического Корпуса",
+      "specialization": "Гражданский",
+      "subclass": "Политик",
+      "rankName": "Дипломат ИДК (Лейтенант)",
+      "rankImage": "",
+      "birthDate": "24 ДБЯ (22 года)",
+      "birthPlace": "Регион Внешнее Кольцо, Сектор Эсстран, Система Орд-Радама",
+      "race": "Человек",
+      "influence": "",
+      "homeworld": "",
+      "activity": "",
+      "features": "",
+      "forceSensitive": false,
+      "stats1": {
+        "strength": "0",
+        "agility": "4",
+        "toughness": "4",
+        "speed": "3",
+        "intellect": "4",
+        "endurance": "3",
+        "accuracy": "0",
+        "piloting": "0",
+        "force": "0"
+      },
+      "stats2": {
+        "melee": "0",
+        "vibro": "0",
+        "stealth": "4 +1",
+        "perception": "4",
+        "lightArmor": "0",
+        "mediumArmor": "0",
+        "heavyArmor": "0",
+        "repair": "0",
+        "persuasion": "4 +1",
+        "lockpick": "4",
+        "hacking": "4",
+        "medicine": "4 +1",
+        "engineering": "0",
+        "blaster": "1",
+        "rifles": "0",
+        "heavyWeapons": "0",
+        "planetaryVeh": "0",
+        "fighters": "0",
+        "transports": "0",
+        "capitalShips": "0",
+        "lightsaber": "0",
+        "fencing": "0",
+        "forcePowers": "0"
+      },
+      "combat": {
+        "hp": "130",
+        "meleeDmg": "0",
+        "rangedDmg": "0",
+        "defense": "0",
+        "forcePoints": "0",
+        "forceRegen": "0"
+      },
+      "passiveBonuses": "От пассивной способности Гуманитарий: +1 к лечению; +1 к убеждению, +1 к маскировке.",
+      "equipBonuses": "",
+      "diseases": "",
+      "abilities": {
+        "forceActive": "",
+        "fencingForms": "",
+        "generalActive": "Напролом\nПолитический переговорщик\nОбщественник\nВзаимодействие",
+        "forcePassive": "",
+        "passive": "Гуманитарий"
+      },
+      "biographyIntro": "",
+      "biographyPages": [
+        {
+          "title": "Эпоха — Восход Империи: 2 ДБЯ, дни с 1 по 368",
+          "routeId": "custom:bio_decimus_2bby"
+        }
+      ],
+      "credits": "27.000",
+      "equipment": {
+        "head": {
+          "name": "",
+          "routeId": ""
+        },
+        "armor": {
+          "name": "",
+          "routeId": ""
+        },
+        "ranged": {
+          "name": "",
+          "routeId": ""
+        },
+        "melee": {
+          "name": "",
+          "routeId": ""
+        },
+        "belt": {
+          "name": "",
+          "routeId": ""
+        },
+        "artifact": {
+          "name": "",
+          "routeId": ""
+        },
+        "allies": {
+          "name": "",
+          "routeId": ""
+        },
+        "ship": {
+          "name": "",
+          "routeId": ""
+        }
+      },
+      "inventoryItems": [],
+      "transportItems": [],
+      "items": [],
+      "vehicles": [],
+      "properties": [],
+      "companions": [
+        {
+          "name": "Джелла",
+          "routeId": "dossier:c_jella"
+        }
+      ],
+      "reputation": {
+        "empire": "+10",
+        "rebellion": "0",
+        "crimson_dawn": "0",
+        "black_sun": "0",
+        "hutt": "0",
+        "pyke": "0",
+        "zann": "0"
+      }
+    },
+    {
+      "id": "dossier:c_jella",
+      "kind": "companion",
+      "parentRoute": "dossier:p_decimus_gordelandst",
+      "theme": "empire",
+      "status": "active",
+      "order": 10,
+      "hidden": false,
+      "name": "Джелла",
+      "portrait": "",
+      "referrals": "0",
+      "rating": "0",
+      "factionName": "Галактическая Империя",
+      "organization": "",
+      "specialization": "Стрелок",
+      "subclass": "Снайпер",
+      "rankName": "",
+      "rankImage": "",
+      "birthDate": "26 ДБЯ (24 года)",
+      "birthPlace": "Зелтрос",
+      "race": "Зелтронка",
+      "influence": "50/1000 (Neutral)",
+      "homeworld": "",
+      "activity": "",
+      "features": "",
+      "forceSensitive": false,
+      "stats1": {
+        "strength": "2",
+        "agility": "3 +1",
+        "toughness": "3",
+        "speed": "3 +1",
+        "intellect": "3",
+        "endurance": "3",
+        "accuracy": "4 +1",
+        "piloting": "1",
+        "force": "0"
+      },
+      "stats2": {
+        "melee": "2",
+        "vibro": "3",
+        "stealth": "4",
+        "perception": "4",
+        "lightArmor": "3",
+        "mediumArmor": "2",
+        "heavyArmor": "1",
+        "repair": "1",
+        "persuasion": "2",
+        "lockpick": "3",
+        "hacking": "2",
+        "medicine": "2",
+        "engineering": "1",
+        "blaster": "3",
+        "rifles": "5",
+        "heavyWeapons": "1",
+        "planetaryVeh": "2",
+        "fighters": "1",
+        "transports": "1",
+        "capitalShips": "0",
+        "lightsaber": "0",
+        "fencing": "0",
+        "forcePowers": "0"
+      },
+      "combat": {
+        "hp": "130",
+        "meleeDmg": "0",
+        "rangedDmg": "0",
+        "defense": "0",
+        "forcePoints": "0",
+        "forceRegen": "0"
+      },
+      "passiveBonuses": "От пассивной способности Закаленный вояка: +1 к меткости; +1 к ловкости; +1 к скорости.",
+      "equipBonuses": "",
+      "diseases": "",
+      "abilities": {
+        "forceActive": "",
+        "fencingForms": "",
+        "generalActive": "Критический удар",
+        "forcePassive": "",
+        "passive": "Закаленный вояка"
+      },
+      "biographyIntro": "",
+      "biographyPages": [],
+      "credits": "0",
+      "equipment": {
+        "head": {
+          "name": "",
+          "routeId": ""
+        },
+        "armor": {
+          "name": "",
+          "routeId": ""
+        },
+        "ranged": {
+          "name": "",
+          "routeId": ""
+        },
+        "melee": {
+          "name": "",
+          "routeId": ""
+        },
+        "belt": {
+          "name": "",
+          "routeId": ""
+        },
+        "artifact": {
+          "name": "",
+          "routeId": ""
+        },
+        "allies": {
+          "name": "",
+          "routeId": ""
+        },
+        "ship": {
+          "name": "",
+          "routeId": ""
+        }
+      },
+      "inventoryItems": [],
+      "transportItems": [],
+      "items": [],
+      "vehicles": [],
+      "properties": [],
+      "companions": [],
+      "reputation": {
+        "empire": "0",
+        "rebellion": "0",
+        "crimson_dawn": "0",
+        "black_sun": "0",
+        "hutt": "0",
+        "pyke": "0",
+        "zann": "0"
+      }
+    }
+  ]
+}
