@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-11T02:40:51.684Z",
-  "cacheBust": "vtpv0s3",
+  "updatedAt": "2026-12-13T16:23:08.101Z",
+  "cacheBust": "vtpzs6k",
   "pages": {
     "dossier:p_yanis_montana": {
       "widthMode": "extended",
@@ -10281,8 +10281,5 @@
       },
       "neutralGroup": "heroes"
     }
-  ],
-  "requestsConfig": {
-    "scriptUrl": "https://script.google.com/macros/s/AKfycbzE4LvMdwq0d1ibL94scJ0OwclfRnD-BiMmPKI4J9XRqkk-JruhaFLeVTJN8C6lE-m1/exec"
-  }
+  ]
 }
