@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13T16:23:08.101Z",
-  "cacheBust": "vtpzs6k",
+  "updatedAt": "2026-12-13T16:45:50.978Z",
+  "cacheBust": "vtpzt8e",
   "pages": {
     "dossier:p_yanis_montana": {
       "widthMode": "extended",
@@ -2975,7 +2975,7 @@
       "status": "active",
       "order": 10,
       "hidden": false,
-      "name": "Хаак Тфу (Хак)",
+      "name": "Хаак Тфу",
       "portrait": "",
       "referrals": "10",
       "rating": "25",
@@ -3543,7 +3543,8 @@
         "hutt": "0",
         "pyke": "0",
         "zann": "0"
-      }
+      },
+      "callsign": "Хак"
     },
     {
       "id": "dossier:c_hk51",
@@ -7540,7 +7541,7 @@
       "status": "active",
       "order": 10,
       "hidden": false,
-      "name": "Уотто (Бедный Уотто)",
+      "name": "Уотто",
       "portrait": "",
       "referrals": "60",
       "rating": "20",
@@ -7908,7 +7909,7 @@
       "properties": [],
       "companions": [
         {
-          "name": "Г'Рут «Мимик»",
+          "name": "Г'Рут",
           "routeId": "dossier:c_groot_mimik"
         }
       ],
@@ -7921,7 +7922,8 @@
         "pyke": "0",
         "zann": "+10"
       },
-      "neutralGroup": "heroes"
+      "neutralGroup": "heroes",
+      "callsign": "Бедный Уотто"
     },
     {
       "id": "dossier:c_groot_mimik",
@@ -7931,7 +7933,7 @@
       "status": "active",
       "order": 10,
       "hidden": false,
-      "name": "Г'Рут «Мимик»",
+      "name": "Г'Рут",
       "portrait": "",
       "referrals": "0",
       "rating": "0",
@@ -8181,7 +8183,8 @@
         "hutt": "0",
         "pyke": "0",
         "zann": "0"
-      }
+      },
+      "callsign": "Мимик"
     },
     {
       "id": "dossier:p_balthazar_kravus",
@@ -8365,7 +8368,7 @@
       "status": "active",
       "order": 50,
       "hidden": false,
-      "name": "Врайт Виндикариан (Призрак)",
+      "name": "Врайт Виндикариан",
       "portrait": "",
       "referrals": "10",
       "rating": "15",
@@ -8745,7 +8748,7 @@
       "properties": [],
       "companions": [
         {
-          "name": "OWL-Mk I «Лу»",
+          "name": "OWL-Mk I",
           "routeId": "dossier:c_owl_mk1_lu"
         }
       ],
@@ -8758,7 +8761,8 @@
         "pyke": "0",
         "zann": "0"
       },
-      "neutralGroup": "heroes"
+      "neutralGroup": "heroes",
+      "callsign": "Призрак"
     },
     {
       "id": "dossier:c_owl_mk1_lu",
@@ -8768,7 +8772,7 @@
       "status": "active",
       "order": 10,
       "hidden": false,
-      "name": "OWL-Mk I (позывной «Лу»)",
+      "name": "OWL-Mk I",
       "portrait": "",
       "referrals": "0",
       "rating": "0",
@@ -8892,7 +8896,8 @@
         "hutt": "0",
         "pyke": "0",
         "zann": "0"
-      }
+      },
+      "callsign": "Лу"
     },
     {
       "id": "dossier:p_zira_korr",
@@ -9592,7 +9597,7 @@
       "status": "active",
       "order": 20,
       "hidden": false,
-      "name": "Цок-Ушвол Траа (Сан Рид)",
+      "name": "Цок-Ушвол Траа",
       "portrait": "",
       "referrals": "40",
       "rating": "20",
@@ -9898,7 +9903,8 @@
         "pyke": "0",
         "zann": "0"
       },
-      "neutralGroup": "heroes"
+      "neutralGroup": "heroes",
+      "callsign": "Сан Рид"
     },
     {
       "id": "dossier:c_dana_srat",
@@ -10281,5 +10287,8 @@
       },
       "neutralGroup": "heroes"
     }
-  ]
+  ],
+  "requestsConfig": {
+    "scriptUrl": ""
+  }
 }
