@@ -1,19 +1,38 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-19T20:56:30.629Z",
-  "cacheBust": "vtqb8u6",
+  "updatedAt": "2026-12-19T18:45:44.967Z",
+  "cacheBust": "vtqb2s8",
   "pages": {
     "dossier:p_yanis_montana": {
       "widthMode": "extended",
-      "theme": "empire"
+      "theme": "empire",
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {}
     },
     "dossier:n_palpatine": {
       "widthMode": "extended",
       "theme": "empire"
     },
     "dossier:n_vader": {
-      "widthMode": "extended",
-      "theme": "empire"
+      "widthMode": "auto",
+      "theme": "empire",
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "customWidthPx": 1120
     },
     "dossier:n_tarkin": {
       "widthMode": "extended",
@@ -41,7 +60,7 @@
       ]
     },
     "custom:veh_yanis_tiesr": {
-      "widthMode": "wide",
+      "widthMode": "custom",
       "theme": "empire",
       "title": "СИД Разведчик",
       "subtitle": "КОСМИЧЕСКИЙ КОРАБЛЬ // Янис Монтана",
@@ -56,13 +75,54 @@
           "textAlign": "left",
           "type": "dossier",
           "name": "СИД Разведчик",
-          "role": "Звёздный истребитель",
-          "image": "",
-          "badge": "КОРАБЛЬ",
-          "stats": "Производитель: Флотские Системы Сиенара\nСерия / Модель: TIE / TIE/sr\nДлина: 24 метра\nГрузоподъёмность: 25 тонн\nГипердвигатель: Класс 3\nНавигационная система: Навигационный компьютер\nСенсорные системы: Сенсорный массив дальнего действия\nСистемы наведения: Штатная система прицеливания\nЭкипаж: 3 (Пилот, Штурман/второй пилот, Бортовой стрелок)\nВооружение: 1 лёгкая лазерная пушка\nHP: 110\nЩит: Отсутствует\nУрон: 20 урона от одной лазерной пушки\nСкорость: 6\nТребует: Навык Пилотирование 3+, навык Истребители и бомбардировщики 2+",
-          "description": "МЛА Яниса Монтаны. Серия: TIE, модель: TIE/sr."
+          "role": "Тип: Звёздный истребитель",
+          "image": "img/Database/Spacecraft/Fighters and bombers/CID Scout.jpg",
+          "badge": "Модель: TIE/sr",
+          "stats": "",
+          "description": "",
+          "statBoxes": [
+            {
+              "label": "Информация о истребителе",
+              "value": "\n• [color=#ef4444]Производитель:[/color] Флотские Системы Сиенара\n• [color=#ef4444]Серия:[/color] TIE\n• [color=#ef4444]Модель:[/color] TIE/sr",
+              "fullWidth": true
+            },
+            {
+              "label": "Технические Характеристики",
+              "value": "\n• [color=#ef4444]Длина:[/color] 24 метра\n• [color=#ef4444]Грузоподъёмность:[/color] 25 тонн\n• [color=#ef4444]Гипердвигатель:[/color] Класс 3\n• [color=#ef4444]Навигационная система:[/color] Навигационный компьютер\n• [color=#ef4444]Сенсорные системы:[/color] Сенсорный массив дальнего действия\n• [color=#ef4444]Системы наведения:[/color] Штатная система прицеливания\n• [color=#ef4444]Защита Корпуса(HP):[/color] 100.\n• [color=#ef4444]Экранирование(Щит):[/color] Отсутствует\n• [color=#ef4444]Скорость:[/color] 6",
+              "fullWidth": true
+            },
+            {
+              "label": "Экипаж",
+              "value": "\n[color=#f59e0b]Полный экипаж — 3: [/color]\n• Пилот\n• Штурман (второй пилот)\n• Бортовой стрелок",
+              "fullWidth": true
+            },
+            {
+              "label": "Вооружение",
+              "value": "1 лёгкая лазерная пушка [color=#34d399](I)[/color]",
+              "fullWidth": true
+            },
+            {
+              "label": "PvE и PvP характеристика:",
+              "value": "\n[color=#c084fc] Урон при использовании корабельного оружия:[/color]\n• 20 урона от одной лазерной пушки",
+              "fullWidth": true
+            },
+            {
+              "label": "",
+              "value": "[color=#ef4444]Требования:[/color] Навык Пилотирование 3+, навык Истребители и бомбардировщики 2+",
+              "fullWidth": true
+            }
+          ]
         }
-      ]
+      ],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "customWidthPx": 740
     },
     "custom:prop_yanis_coronet": {
       "widthMode": "wide",
@@ -90,7 +150,16 @@
     },
     "dossier:p_decimus_gordelandst": {
       "widthMode": "extended",
-      "theme": "empire"
+      "theme": "empire",
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {}
     },
     "dossier:c_jella": {
       "widthMode": "extended",
@@ -176,9 +245,9 @@
       ]
     },
     "custom:veh_haak_z95": {
-      "widthMode": "wide",
+      "widthMode": "extended",
       "theme": "rebellion",
-      "title": "Ударный истребитель Z-95",
+      "title": "Z-95",
       "subtitle": "КОСМИЧЕСКИЙ КОРАБЛЬ // Хаак Тфу",
       "blocks": [
         {
@@ -190,14 +259,55 @@
           "marginBottom": 0,
           "textAlign": "left",
           "type": "dossier",
-          "name": "Ударный истребитель Z-95",
-          "role": "Истребитель",
-          "image": "",
-          "badge": "КОРАБЛЬ",
-          "stats": "Производитель: Корпорация «Инком» / Sublight Products Corporation\nМодель: Z-95 «Охотник за головами»\nДлина: 11,8 метра\nГрузоподъёмность: 85 кг\nГипердвигатель: Incom Gbk-435\nНавигационная система: Narmox Zr-390\nСенсорные системы: Блок датчиков ANS-5c\nСистемы наведения: Компьютер слежения ANq 2.4; Система визуализации SI 5g8 \"Quickscan\"\nЭкипаж: 1 пилот\nВооружение: 2 лазерные пушки (I); 2 ракетные пусковые установки (I)\nHP: 120\nЩит: 100\nУрон: 20 урона от одной лазерной пушки; 50 или 100 урона от ракет или торпед (4 ракеты или торпеды на установку)\nСкорость: 7\nТребует: Навык Пилотирование 3+, навык Истребители и бомбардировщики 2+",
-          "description": "Модель: Z-95 «Охотник за головами»."
+          "name": "Z-95",
+          "role": "Модель: Z-95 «Охотник за головами»",
+          "image": "img/Database/Spacecraft/Fighters and bombers/Strike fighter “Z-95”.jpg",
+          "badge": "Тип: Истребитель",
+          "stats": "",
+          "description": "",
+          "statBoxes": [
+            {
+              "label": "Информация о истребителе ",
+              "value": "\n• [color=#ef4444]Производитель:[/color] Корпорация «Инком» / Sublight Products Corporation\n• [color=#ef4444]Модель:[/color] Z-95 «Охотник за головами»\n",
+              "fullWidth": true
+            },
+            {
+              "label": " Технические Характеристики",
+              "value": "\n• [color=#ef4444]Длина:[/color] 11,8 метра\n• [color=#ef4444]Грузоподъёмность:[/color] 85 кг\n• [color=#ef4444]Гипердвигатель: [/color] Incom Gbk-435\n• [color=#ef4444]Навигационная система:[/color] Narmox Zr-390\n• [color=#ef4444]Сенсорные системы:[/color] Блок датчиков ANS-5c\n• [color=#ef4444]Системы наведения:[/color] Компьютер слежения ANq 2.4; Система визуализации SI 5g8 \"Quickscan\"\n• [color=#ef4444]Защита Корпуса(HP):[/color] 120.\n• [color=#ef4444]Экранирование(Щит):[/color] 100\n• [color=#ef4444]Скорость: [/color] 7",
+              "fullWidth": true
+            },
+            {
+              "label": "Экипаж",
+              "value": "\n• 1 пилот",
+              "fullWidth": true
+            },
+            {
+              "label": "Вооружение",
+              "value": "• 2 лазерные пушки [color=#34d399](I)[/color]\n• 2 ракетные пусковые установки [color=#34d399](I)[/color]",
+              "fullWidth": true
+            },
+            {
+              "label": "PvE и PvP характеристика",
+              "value": "\n• [color=#c084fc]Урон при использовании корабельного оружия:[/color]\n• 20 урона от одной лазерной пушки\n• 50 урона от ракет\n• 100 урона от торпед ",
+              "fullWidth": true
+            },
+            {
+              "label": "Информация",
+              "value": "\n• [color=#ef4444]Требования:[/color] Навык Пилотирование 3+, навык Истребители и бомбардировщики 2+",
+              "fullWidth": true
+            }
+          ]
         }
-      ]
+      ],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "customWidthPx": 900
     },
     "dossier:c_hk51": {
       "widthMode": "extended",
@@ -307,14 +417,22 @@
           "marginBottom": 0,
           "textAlign": "left",
           "type": "dossier",
-          "name": "Лёгкий грузовой корабль «YT-1300»",
+          "name": "YT-1300",
           "role": "Лёгкое грузовое судно",
-          "image": "",
+          "image": "img/Database/Spacecraft/Transports and shuttles/Light cargo ship “YT-1300”.jpg",
           "badge": "КОРАБЛЬ",
           "stats": "Производитель: Кореллианская инженерная корпорация\nЛиния: YT-серия\nМодель: YT-1300\nМодификация: YT-1300F\nДлина: 34,75 метра\nГрузоподъёмность: 25–100 метрических тонн\nГипердвигатель: Класс 2.0; класс 12 (резервный)\nНавигационная система: Оборудован\nЭкипаж: 6 (2 пилота (минимальный 1), 1 стрелок, 3 пассажира/десанта)\nВооружение: 1 лазерная пушка (I)\nHP: 150\nЩит: 50\nУрон: 20 урона от одной лазерной пушки\nСкорость: 5\nТребует: Навык Пилотирование 4+, навык Истребители и бомбардировщики 2+",
           "description": "Модель: YT-1300, модификация: YT-1300F (YT-серия)."
         }
-      ]
+      ],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {}
     },
     "dossier:p_balthazar_kravus": {
       "widthMode": "extended",
@@ -404,12 +522,48 @@
           "type": "dossier",
           "name": "Порг Счастливчик",
           "role": "Компаньон-питомец Зиры Корр",
-          "image": "",
+          "image": "img/Players/NPS/Porg.jpg",
           "badge": "ПИТОМЕЦ",
           "stats": "Класс: Пернатые\nРост: 18 сантиметров\nМасса тела: 0,5 килограмма\nЦвет глаз: Чёрный\nЦвет перьев: От тёмно-коричневого до серого, с белой грудкой и мордочкой и оранжевыми пятнами возле глаз",
-          "description": "Спасённый Зирой Корр со склада Картеля Хаттов на Нар-Шаддаа зверёк, ставший талисманом и компаньоном банды «Счастливчики»."
+          "description": "Спасённый Зирой Корр со склада Картеля Хаттов на Нар-Шаддаа зверёк, ставший талисманом и компаньоном банды «Счастливчики».",
+          "statBoxes": [
+            {
+              "label": "Класс",
+              "value": "Пернатые",
+              "fullWidth": true
+            },
+            {
+              "label": "Рост",
+              "value": "18 сантиметров",
+              "fullWidth": true
+            },
+            {
+              "label": "Масса тела",
+              "value": "0,5 килограмма",
+              "fullWidth": true
+            },
+            {
+              "label": "Цвет глаз",
+              "value": "Чёрный",
+              "fullWidth": true
+            },
+            {
+              "label": "Цвет перьев",
+              "value": "От тёмно-коричневого до серого, с белой грудкой и мордочкой и оранжевыми пятнами возле глаз",
+              "fullWidth": true
+            }
+          ]
         }
-      ]
+      ],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "customWidthPx": 660
     },
     "dossier:p_pu_do_mei": {
       "widthMode": "extended",
@@ -437,9 +591,9 @@
       ]
     },
     "custom:veh_pu_do_mei_barloz": {
-      "widthMode": "wide",
+      "widthMode": "custom",
       "theme": "neutral",
-      "title": "Транспортное судно типа «Барлоз»",
+      "title": "Транспортное судно  Аттраск",
       "subtitle": "КОСМИЧЕСКИЙ КОРАБЛЬ // Пу До Мэй",
       "blocks": [
         {
@@ -451,13 +605,57 @@
           "marginBottom": 0,
           "textAlign": "left",
           "type": "dossier",
-          "name": "Транспортное судно типа «Барлоз»",
+          "name": "Транспортное судно  Аттраск",
           "role": "Грузовое судно",
-          "image": "",
-          "badge": "КОРАБЛЬ",
+          "image": "img/Database/Spacecraft/Transports and shuttles/Transport vessel of the “Barloz” type.jpg",
+          "badge": "Модель: Барлоз",
           "stats": "Производитель: Кореллианская машиностроительная корпорация\nТип: Грузовое судно\nДлина: 41 метр\nГрузоподъёмность: 85–120 метрических тонн\nГипердвигатель: Класс 2.0; класс 12 (резервный)\nСенсорные системы: Датчик ближнего действия\nДругие системы: 2 спасательные капсулы\nНавигационная система: Оборудован\nЭкипаж: 6 (2 пилота (минимальный 1), 4 пассажира/десанта)\nВооружение: 1 лазерная пушка (I)\nHP: 180\nЩит: 360\nУрон: 20 урона от одной лазерной пушки\nСкорость: 5\nТребует: Навык Пилотирование 4+, навык Транспортники и корветы 3+",
-          "description": "Модель: «Барлоз» (транспортное судно Пу До Мэя)."
+          "description": "",
+          "statBoxes": [
+            {
+              "label": "Информация о транспортном судне",
+              "value": "\n• [color=#ef4444]Производитель:[/color] Кореллианская машиностроительная корпорация\n• [color=#ef4444]Тип:[/color] Грузовое судно\n",
+              "fullWidth": true
+            },
+            {
+              "label": "Технические Характеристики",
+              "value": "\n• [color=#ef4444]Длина:[/color] 41 метр\n• [color=#ef4444]Грузоподъёмность:[/color] 85–120 метрических тонн\n• [color=#ef4444]Гипердвигатель:[/color] Класс 2.0; класс 12 (резервный)\n• [color=#ef4444]Сенсорные системы:[/color] Датчик ближнего действия\n• [color=#ef4444]Другие системы:[/color]2 спасательные капсулы\n• [color=#ef4444]Навигационная система:[/color] Оборудован\n• [color=#ef4444]Защита Корпуса(HP):[/color] 180.\n• [color=#ef4444]Экранирование(Щит):[/color] 360\n• [color=#ef4444]Скорость:[/color] 5\n\n",
+              "fullWidth": true
+            },
+            {
+              "label": "Экипаж",
+              "value": "[color=#f59e0b]Полный экипаж — 6:[/color]\n• 2 пилота (минимальный 1)\n• 4 пассажира/десанта)",
+              "fullWidth": true
+            },
+            {
+              "label": "Вооружение",
+              "value": "\n• 1 лазерная пушка [color=#34d399](I)[/color]",
+              "fullWidth": true
+            },
+            {
+              "label": "PvE и PvP характеристика",
+              "value": "\n[color=#c084fc]Урон при использовании корабельного оружия:[/color]\n\n• 20 урона от одной лазерной пушки",
+              "fullWidth": true
+            },
+            {
+              "label": "Информация",
+              "value": "\n[color=#ef4444]Требования:[/color] Навык Пилотирование 4+, навык Транспортники и корветы 3+",
+              "fullWidth": true
+            }
+          ]
         }
+      ],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "customWidthPx": 770,
+      "deletedTexts": [
+        "txt_19"
       ]
     },
     "custom:map_pu_do_mei_barloz": {
@@ -505,9 +703,9 @@
       ]
     },
     "custom:veh_tsok_lucrehulk": {
-      "widthMode": "wide",
+      "widthMode": "custom",
       "theme": "neutral",
-      "title": "Линейный корабль типа «Лукрехалк»",
+      "title": "Аварийный контролер «Лукрехалк»",
       "subtitle": "КОСМИЧЕСКИЙ КОРАБЛЬ // Цок-Ушвол Траа",
       "blocks": [
         {
@@ -519,19 +717,71 @@
           "marginBottom": 0,
           "textAlign": "left",
           "type": "dossier",
-          "name": "Линейный корабль типа «Лукрехалк»",
-          "role": "Линкор",
-          "image": "",
-          "badge": "КОРАБЛЬ",
-          "stats": "Производитель: Корпорация «Хорш-Кессель»\nЛиния: «Лукрехалк»\nМодель: Модифицированный грузовой корабль LH-3210 класса «Лукрехалк»\nМодификация: «Лукрехалк»\nШирина: 3009 метров\nДлина: 3170 метров\nГрузоподъёмность: 5 миллионов метрических тонн\nГипердвигатель: Класс 2.0; класс 10 (резервный)\nСистема гипердвигателя: Оборудован\nНавигационная система: Оборудован\nЭкипаж: 175 (офицеров и пилотов, 25 минимальный), 150–300 дроидов (для поддержания работоспособности систем), 859 канониров на каждое орудие на корабле, включая кольцо и основной корабль\nАнгар: 1500 истребителей или бомбардировщиков\nВооружение (Носитель кольца): 164 четырёхствольные лазерные пушки (I), 472 лазерные пушки (I), 48 четырёхствольных турболазерных пушек (III)\nВооружение (Основной корабль): 22 четырёхствольные лазерные пушки (I), 48 лазерных пушек (I), 3 турболазерные пушки (III)\nHP: 1800\nЩит: 3600\nУрон: 40 урона от одной четырёхствольной лазерной пушки; 20 урона от одной лазерной пушки; 200 урона от одной четырёхствольной турболазерной пушки; 100 урона от одной турболазерной пушки\nСкорость: 5\nТребует: Навык Пилотирование 8+, навык Крейсера и Линкоры 10\nТекущее состояние: Повреждения охватывают 76% площади корабля. Доступ возможен к мостику корабля, одному из ангаров и нескольким отсекам с дроидами.",
-          "description": "Модифицированный грузовой корабль LH-3210 класса «Лукрехалк». Повреждения охватывают 76% площади корабля; доступ возможен к мостику корабля, одному из ангаров и нескольким отсекам с дроидами."
+          "name": "Аварийный контролер «Лукрехалк»",
+          "role": "Модель: Модифицированный грузовой корабль LH-3210 класса «Лукрехалк»",
+          "image": "img/Players/Players’ ships/Lucrehulk.jpg",
+          "badge": "Тип: Линкор",
+          "stats": "",
+          "description": "[color=#ef4444]Текущее состояние:[/color] Повреждения охватывают 76% площади корабля. Доступ возможен к мостику корабля, одному из ангаров и нескольким отсекам с дроидами.",
+          "badges": [],
+          "statBoxes": [
+            {
+              "label": "Информация о линкоре",
+              "value": "\n• [color=#ef4444]Производитель:[/color] Корпорация «Хорш-Кессель»",
+              "fullWidth": true
+            },
+            {
+              "label": "Технические Характеристики",
+              "value": "\n• [color=#ef4444]Длина:[/color] 3170 метров.\n• [color=#ef4444]Ширина: [/color]3009 метров\n• [color=#ef4444]Грузоподъемность:[/color] 5 миллионов метрических тонн.\n• [color=#ef4444]Рейтинг гипердвигателя:[/color] Класс 2.0; класс 10 (резервный).\n• [color=#ef4444]Система гипердвигателя:[/color] Оборудован.\n• [color=#ef4444]Навигационная система:[/color] Оборудован.\n• [color=#ef4444]Защита Корпуса(HP): [/color]1800\n• [color=#ef4444]Экранирование(Щит):[/color] 3600\n• [color=#ef4444]Скорость:[/color] 5\n",
+              "fullWidth": true
+            },
+            {
+              "label": "Экипаж",
+              "value": "\n[color=#f59e0b]Полный Экипаж — 350:[/color]\n• 175 (офицеров и пилотов, 25 минимальный экипаж).\n• 150-300 дроидов (для поддержания работоспособности систем).\n• 859 канониров на каждое орудие на корабле, включая кольцо и основной корабль.\n[color=#38bdf8]Десант[/color]\n• 139 000 пехоты.\n• 50  Десантных кораблей.\n• 550 наземных транспортных едениц.\n• 6 250 наземных танковых едениц.",
+              "fullWidth": true
+            },
+            {
+              "label": "Ангар",
+              "value": "\n•  1500 истребителей или бомбардировщиков.",
+              "fullWidth": true
+            },
+            {
+              "label": "Вооружения носителя кольца",
+              "value": "\n• 164 единицы четырехствольной лазерных пушек. (82 орудий на каждый борт, 16 орудий на корме носителя кольца. Требуется по 1 канониру на каждое орудие.) [color=#34d399](I)[/color]\n• 472 единицы лазерных пушек. (236 орудий на каждый борт, 46 орудий на корме носителя кольца. Требуется по 1 канониру на каждое орудие.) [color=#34d399](I)[/color]\n• 48 единиц четырёхствольных турболазерных пушек. (24 орудий на каждый борт, 4 орудия на корме носителя кольца. Требуется по 3 канонира на каждое орудие.) [color=#34d399](III)[/color]",
+              "fullWidth": true
+            },
+            {
+              "label": "Вооружения основного корабля",
+              "value": "\n• 22 единицы четырехствольной лазерных пушек. (11 орудий на каждый борт, 2 орудия на корме основного корабля. Требуется по 1 канониру на каждое орудие.) [color=#34d399](I)[/color]\n• 48 единиц лазерных пушек. (24 орудий на каждый борт, 4 орудия на корме корме основного корабля. Требуется по 1 канониру на каждое орудие.) [color=#34d399](I)[/color]\n• 3 единицы турболазерных пушек.(По 1 орудию на каждый борт, 1 орудие на корме корме основного корабля. Требуется по 3 канонира на каждое орудие.) [color=#34d399](III)[/color]\n",
+              "fullWidth": true
+            },
+            {
+              "label": "PvE и PvP характеристика",
+              "value": "\n• [color=#c084fc]Урон при использовании корабельного оружия: Носитель кольца и Основной Корабль.[/color]\n• 40 урона от одной четырехствольной лазерной пушки.\n• 20 урона от одной лазерной пушки.\n• 200 урона от одной четырёхствольной турболазерной пушки.\n• 100 урона от одной турболазерной пушки.",
+              "fullWidth": true
+            },
+            {
+              "label": "Информация",
+              "value": "\n• [color=#ef4444]Требования:[/color] навык Пилотирование 8+, навык Крейсера и Линкоры 10",
+              "fullWidth": true
+            }
+          ]
         }
-      ]
+      ],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "customWidthPx": 1000
     },
     "custom:veh_tsok_g9_rigger": {
       "widthMode": "wide",
       "theme": "neutral",
-      "title": "Лёгкий грузовой корабль G9 типа «Такелажник»",
+      "title": "Базз «Такелажник»",
       "subtitle": "КОСМИЧЕСКИЙ КОРАБЛЬ // Цок-Ушвол Траа",
       "blocks": [
         {
@@ -543,17 +793,58 @@
           "marginBottom": 0,
           "textAlign": "left",
           "type": "dossier",
-          "name": "Лёгкий грузовой корабль G9 типа «Такелажник»",
+          "name": "Базз «Такелажник»",
           "role": "Грузовое судно",
-          "image": "",
-          "badge": "КОРАБЛЬ",
-          "stats": "Производитель: Кореллианская машиностроительная корпорация\nМодель: G9 типа «Такелажник»\nТип: Грузовое судно\nДлина: 17 метров\nШирина: 34,1 метра\nВысота: 15,73 метра\nГрузоподъёмность: 70 метрических тонн\nГипердвигатель: Класс 3\nСенсорные системы: Оснащён\nНавигационная система: Оборудован\nЭкипаж: 10 (2 пилота (минимальный 1), 2 стрелка, 6 десантников)\nВооружение: 2 лазерные пушки (I); 1 лёгкая лазерная пушка (I)\nHP: 100\nЩит: Отсутствует\nУрон: 10 от лёгкой лазерной пушки; 40 от лазерной пушки\nСкорость: 4\nТребует: Навык Пилотирование 3+, навык Транспортники и корветы 2+",
-          "description": "Захваченный у пиратов корабль G9 типа «Такелажник» с гиперприводом."
+          "image": "img/Database/Spacecraft/Transports and shuttles/Light transport vessel “G9”.jpg",
+          "badge": "Модель: G9 типа «Такелажник»",
+          "badges": [],
+          "statBoxes": [
+            {
+              "label": "Информация о транспортном судне",
+              "value": "\n• [color=#ef4444]Производитель:[/color] Кореллианская машиностроительная корпорация\n• [color=#ef4444]Модель:[/color] G9 типа «Такелажник»\n• [color=#ef4444]Тип:[/color] Грузовое судно.",
+              "fullWidth": true
+            },
+            {
+              "label": "Технические Характеристики",
+              "value": "\n• [color=#ef4444]Длина:[/color] 17 метров\n• [color=#ef4444]Ширина:[/color] 34.1 метра\n• [color=#ef4444]Высота:[/color] 15,73 метра.\n• [color=#ef4444]Грузоподъемность:[/color]70 метрических тонн\n• [color=#ef4444]Рейтинг гипердвигателя:[/color] Класс 3.\n• [color=#ef4444]Сенсорные системы:[/color] Оснащён.\n• [color=#ef4444]Навигационная система:[/color]Оборудован.\n• [color=#ef4444]Защита Корпуса(HP): [/color]100.\n• [color=#ef4444]Экранирование(Щит):[/color] Отсутствует\n• [color=#ef4444]Скорость:[/color] 4\n",
+              "fullWidth": true
+            },
+            {
+              "label": "Экипаж",
+              "value": "\n[color=#f59e0b]Полный Экипаж — 10:[/color]\n• 2 пилота (Минимальный 1).\n• 2 стрелка\n• 6 Десант.\n",
+              "fullWidth": true
+            },
+            {
+              "label": "Вооружение",
+              "value": "\n• 2 лазерные пушки. [color=#34d399](I)[/color]\n• 1 легкая лазерная пушка. [color=#34d399](I)[/color]\n",
+              "fullWidth": true
+            },
+            {
+              "label": "PvE и PvP характеристика:",
+              "value": "\n[color=#c084fc]Урон при использовании корабельного оружия:[/color]\n• 10 от легкой лазерной пушки.\n• 40 от лазерной пушки.\n",
+              "fullWidth": true
+            },
+            {
+              "label": "Информация",
+              "value": "\n[color=#ef4444]Требования:[/color] Навык Пилотирование 3+, навык Транспортники и корветы 2+\n",
+              "fullWidth": true
+            }
+          ],
+          "stats": "Класс: Грузовое судно\nЭкипаж: 10 (2 пилота (минимальный 1), 2 стрелка, 6 десантников)\nВооружение: 2 лазерные пушки (I); 1 лёгкая лазерная пушка (I)\nHP: 100\nЩит: Отсутствует\nУрон: 10 от лёгкой лазерной пушки; 40 от лазерной пушки\nСкорость: 4\nГипердвигатель: Класс 3\nТребует: Навык Пилотирование 3+, навык Транспортники и корветы 2+\nПроизводитель: Кореллианская машиностроительная корпорация\nМодель: G9 типа «Такелажник»\nДлина: 17 метров\nШирина: 34,1 метра\nВысота: 15,73 метра\nГрузоподъёмность: 70 метрических тонн\nСенсорные системы: Оснащён\nНавигационная система: Оборудован",
+          "description": ""
         }
-      ]
+      ],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {}
     },
     "custom:prop_tsok_citadel": {
-      "widthMode": "wide",
+      "widthMode": "custom",
       "theme": "neutral",
       "title": "Цитадель",
       "subtitle": "ВЛАДЕНИЕ // Цок-Ушвол Траа",
@@ -568,13 +859,39 @@
           "textAlign": "left",
           "type": "dossier",
           "name": "Цитадель",
-          "role": "Цитадель / Тюремный комплекс",
-          "image": "",
+          "role": "Тип: Цитадель / Тюремный комплекс",
+          "image": "img/Players/Player bases/Bases Tsoka.jpg",
           "badge": "ВЛАДЕНИЕ",
-          "stats": "Год постройки: 522 год ДБЯ\nТип: Цитадель / Тюремный комплекс\nМестоположение: Система Лола-Саю\nВладелец: Цок-Ушвол Траа\nПосадочных мест: 5\nДоход: Отсутствует\nЩит: Отсутствует; имеется уязвимость к орбитальным бомбардировкам\nЗащитные орудия: Отсутствуют\nЗащитные факторы: База окружена лавой, и единственный доступ к ней возможен по узкому открытому наземному проходу\nМодернизация и ячейки: Возможности для модернизации внутренних помещений не предусмотрены. Три ячейки, предназначенные для обновления внешней части комплекса\nПерсонал: К2-В4 — тактический дроид серии Т, управляющий комплексом; Боевые дроиды серии В1 — 50 единиц; Дройдека — 10 единиц; Дроид-астромеханик — 2 единицы\nПленники: Пираты — 3 субъекта",
-          "description": "База на планете Лола-Саю, окружённая лавой с единственным узким открытым наземным проходом и тремя внешними ячейками модернизации."
+          "stats": "",
+          "description": "База на планете Лола-Саю, окружённая лавой с единственным узким открытым наземным проходом и тремя внешними ячейками модернизации.",
+          "statBoxes": [
+            {
+              "label": "Информация о комплексе",
+              "value": "\n• [color=#ef4444]Год постройки:[/color] 522 год ДБЯ.\n• [color=#ef4444]Щит:[/color] Отсутствует, имеется уязвимость к орбитальной бомбардировкам.\n• [color=#ef4444]Защитные орудия:[/color] Отсутствуют.\n• [color=#ef4444]Посадочных мест:[/color] 5\n• [color=#ef4444]Защитные факторы:[/color] База окружена лавой, и единственный доступ к ней возможен по узкому открытому наземному проходу.\n• [color=#ef4444]Доход:[/color] Отсутствует.\n• [color=#ef4444]Местоположение:[/color]  система Лола-Саю.\n• [color=#ef4444]Владелец:[/color] Цок-Ушвол Траа.\n• [color=#c084fc]Возможности для модернизации внутренних помещений не предусмотрены.[/color]\n• [color=#34d399]Три ячейки, предназначенные для обновления внешней части комплекса.[/color]",
+              "fullWidth": true
+            },
+            {
+              "label": "Персонал",
+              "value": "\n• [color=#34d399]К2-В4[/color] – тактический дроид серии T, управляющий комплексом\n• [color=#34d399]Боевые дроиды серии B1[/color] - 50 единиц.\n• [color=#34d399]Дройдека[/color] – 10 единиц.\n• [color=#34d399]Дроид-астромеханик[/color] – 2 единицы.",
+              "fullWidth": true
+            },
+            {
+              "label": "Пленники",
+              "value": "\n• [color=#94a3b8]Пираты[/color] – 3 субъекта.",
+              "fullWidth": true
+            }
+          ]
         }
-      ]
+      ],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "customWidthPx": 800
     },
     "dossier:c_dana_srat": {
       "widthMode": "extended",
@@ -585,9 +902,9 @@
       "theme": "neutral"
     },
     "custom:veh_chia_hwk290_hawk": {
-      "widthMode": "wide",
+      "widthMode": "custom",
       "theme": "neutral",
-      "title": "Лёгкий транспортник HWK-290 «Ястреб»",
+      "title": "HWK-290 «Ястреб»",
       "subtitle": "КОСМИЧЕСКИЙ КОРАБЛЬ // Чия Чичи",
       "blocks": [
         {
@@ -599,98 +916,46 @@
           "marginBottom": 0,
           "textAlign": "left",
           "type": "dossier",
-          "name": "Лёгкий транспортник HWK-290 «Ястреб»",
-          "role": "Лёгкий грузовой корабль",
-          "image": "",
-          "badge": "КОРАБЛЬ",
+          "name": "HWK-290 «Ястреб»",
+          "role": "Тип: Лёгкий грузовой корабль",
+          "image": "img/Database/Spacecraft/Transports and shuttles/Light transport aircraft HWK-290 “Hawk”.jpg",
+          "badge": "Модель: HWK-290",
           "stats": "Производитель: Кореллианская инженерная корпорация\nМодель: HWK-290\nТип: Лёгкий грузовой корабль\nДлина: 29 метров\nГрузоподъёмность: 150 метрических тонн\nГипердвигатель: Класс 2.0; резервного гипердвигателя нет\nСенсорные системы: Датчики ближнего радиуса\nНавигационная система: Оборудован\nЭкипаж: 6 (2 пилота (минимальный 1), 4 пассажира/десанта)\nВооружение: 2 лазерные пушки (I)\nHP: 160\nЩит: 0\nУрон: 20 урона от одной лазерной пушки\nСкорость: 8\nТребует: Навык Пилотирование 3+, навык Транспортники и корветы 2+",
-          "description": "Модель: HWK-290."
+          "description": "",
+          "statBoxes": [
+            {
+              "label": "Информация о транспортном судне",
+              "value": "• [color=#ef4444]Производитель:[/color] Кореллианская инженерная корпорация\n• [color=#ef4444]Модель:[/color] HWK-290\n• [color=#ef4444]Тип:[/color] Лёгкий грузовой корабль\n",
+              "fullWidth": true
+            },
+            {
+              "label": "Технические Характеристики",
+              "value": "• [color=#ef4444]Длина: [/color]29 метров\n• [color=#ef4444]Грузоподъёмность:[/color] 150 метрических тонн\n• [color=#ef4444]Гипердвигатель:[/color] Класс 2.0; резервного гипердвигателя нет\n• [color=#ef4444]Сенсорные системы:[/color] Датчики ближнего радиуса\n• [color=#ef4444]Навигационная система:[/color] Оборудован\n• [color=#ef4444]Защита Корпуса(HP):[/color] 160.\n• [color=#ef4444]Экранирование(Щит): [/color] Отсутствует\n• [color=#ef4444]Скорость:[/color] 8",
+              "fullWidth": true
+            },
+            {
+              "label": "Экипаж",
+              "value": "\n[color=#f59e0b]Полный Экипаж — 6:[/color]\n• 2 пилота (минимальный 1)\n• 4 пассажира",
+              "fullWidth": true
+            },
+            {
+              "label": "Вооружение",
+              "value": "\n• 2 лазерные пушки [color=#34d399](I)[/color]",
+              "fullWidth": true
+            },
+            {
+              "label": "PvE и PvP характеристика:",
+              "value": "\n[color=#c084fc]Урон при использовании корабельного оружия:[/color]\n• 20 урона от одной лазерной пушки\n",
+              "fullWidth": true
+            },
+            {
+              "label": "Информация",
+              "value": "\n[color=#ef4444]Требования:[/color] Навык Пилотирование 3+, навык Транспортники и корветы 2+",
+              "fullWidth": true
+            }
+          ]
         }
-      ]
-    },
-    "rules:gameplay": {
-      "widthMode": "auto",
-      "customWidthPx": 660,
-      "title": "",
-      "subtitle": "",
-      "theme": "auto",
-      "placement": "after_header",
-      "bannerImage": "img/Rules/Gameplay Fundamentals/Gameplay.jpg",
-      "bannerFit": "16/9",
-      "bannerHeightPx": 260,
-      "bannerZoom": 100,
-      "bannerPosX": 50,
-      "bannerPosY": 50,
-      "blocks": [],
-      "history": [],
-      "sectionOrder": [],
-      "hiddenSections": [],
-      "navItemOrder": {},
-      "hiddenNavItems": [],
-      "navItemLabels": {},
-      "textOverrides": {},
-      "imageOverrides": {}
-    },
-    "rules:dossier": {
-      "widthMode": "auto",
-      "customWidthPx": 660,
-      "title": "",
-      "subtitle": "",
-      "theme": "auto",
-      "placement": "after_header",
-      "bannerImage": "img/Rules/Character Creation Dossier/Character Creation Dossier Logo.jpg",
-      "bannerFit": "3/4",
-      "bannerHeightPx": 260,
-      "bannerZoom": 100,
-      "bannerPosX": 50,
-      "bannerPosY": 50,
-      "blocks": [],
-      "history": [],
-      "sectionOrder": [],
-      "hiddenSections": [],
-      "navItemOrder": {},
-      "hiddenNavItems": [],
-      "navItemLabels": {},
-      "textOverrides": {},
-      "imageOverrides": {}
-    },
-    "rules:code": {
-      "widthMode": "auto",
-      "customWidthPx": 660,
-      "title": "",
-      "subtitle": "",
-      "theme": "auto",
-      "placement": "after_header",
-      "bannerImage": "img/Rules/Code of Rules/Code of Rules logo.jpg",
-      "bannerFit": "16/9",
-      "bannerHeightPx": 260,
-      "bannerZoom": 100,
-      "bannerPosX": 50,
-      "bannerPosY": 50,
-      "blocks": [],
-      "history": [],
-      "sectionOrder": [],
-      "hiddenSections": [],
-      "navItemOrder": {},
-      "hiddenNavItems": [],
-      "navItemLabels": {},
-      "textOverrides": {},
-      "imageOverrides": {}
-    },
-    "database:skills": {
-      "widthMode": "auto",
-      "customWidthPx": 820,
-      "title": "",
-      "subtitle": "",
-      "theme": "auto",
-      "placement": "auto",
-      "bannerImage": "",
-      "bannerFit": "full",
-      "bannerHeightPx": 260,
-      "bannerZoom": 100,
-      "bannerPosX": 50,
-      "bannerPosY": 50,
-      "blocks": [],
+      ],
       "history": [],
       "sectionOrder": [],
       "hiddenSections": [],
@@ -699,21 +964,16 @@
       "navItemLabels": {},
       "textOverrides": {},
       "imageOverrides": {},
-      "skillImage": "img/Database/Character Skills logo.jpg"
+      "customWidthPx": 780
     },
-    "database:abilities": {
+    "history": {
       "widthMode": "auto",
-      "customWidthPx": 860,
+      "customWidthPx": 460,
       "title": "",
       "subtitle": "",
       "theme": "auto",
       "placement": "auto",
-      "bannerImage": "",
-      "bannerFit": "full",
-      "bannerHeightPx": 260,
-      "bannerZoom": 100,
-      "bannerPosX": 50,
-      "bannerPosY": 50,
+      "bannerImage": "img/Pictures/Chronicles/CHRONICLES.jpg",
       "blocks": [],
       "history": [],
       "sectionOrder": [],
@@ -721,152 +981,31 @@
       "navItemOrder": {},
       "hiddenNavItems": [],
       "navItemLabels": {},
-      "textOverrides": {},
+      "textOverrides": {
+        "txt_0": "ХРОНИКИ"
+      },
       "imageOverrides": {},
-      "skillImage": "img/Database/Character Abilities logo.jpg"
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerFit": "full"
     },
-    "database:force": {
+    "home": {
       "widthMode": "auto",
-      "customWidthPx": 860,
+      "customWidthPx": 470,
       "title": "",
       "subtitle": "",
       "theme": "auto",
       "placement": "auto",
       "bannerImage": "",
-      "bannerFit": "full",
-      "bannerHeightPx": 260,
-      "bannerZoom": 100,
-      "bannerPosX": 50,
-      "bannerPosY": 50,
-      "blocks": [],
-      "history": [],
-      "sectionOrder": [],
-      "hiddenSections": [],
-      "navItemOrder": {},
-      "hiddenNavItems": [],
-      "navItemLabels": {},
-      "textOverrides": {},
-      "imageOverrides": {},
-      "skillImage": "img/Database/Training Abilities logo.jpg"
-    },
-    "database:lightsaber_forms": {
-      "widthMode": "auto",
-      "customWidthPx": 860,
-      "title": "",
-      "subtitle": "",
-      "theme": "auto",
-      "placement": "auto",
-      "bannerImage": "",
-      "bannerFit": "full",
-      "bannerHeightPx": 260,
-      "bannerZoom": 100,
-      "bannerPosX": 50,
-      "bannerPosY": 50,
-      "blocks": [],
-      "history": [],
-      "sectionOrder": [],
-      "hiddenSections": [],
-      "navItemOrder": {},
-      "hiddenNavItems": [],
-      "navItemLabels": {},
-      "textOverrides": {},
-      "imageOverrides": {},
-      "skillImage": "img/Database/Forms of Fencing logo.jpg"
-    },
-    "database:gear": {
-      "widthMode": "auto",
-      "customWidthPx": 880,
-      "title": "",
-      "subtitle": "",
-      "theme": "auto",
-      "placement": "auto",
-      "bannerImage": "",
-      "bannerFit": "full",
-      "bannerHeightPx": 260,
-      "bannerZoom": 100,
-      "bannerPosX": 50,
-      "bannerPosY": 50,
-      "blocks": [],
-      "history": [],
-      "sectionOrder": [],
-      "hiddenSections": [],
-      "navItemOrder": {},
-      "hiddenNavItems": [],
-      "navItemLabels": {},
-      "textOverrides": {},
-      "imageOverrides": {},
-      "skillImage": "img/Database/Equipment Modification.jpg"
-    },
-    "database:companions": {
-      "widthMode": "auto",
-      "customWidthPx": 860,
-      "title": "",
-      "subtitle": "",
-      "theme": "auto",
-      "placement": "auto",
-      "bannerImage": "",
-      "bannerFit": "full",
-      "bannerHeightPx": 260,
-      "bannerZoom": 100,
-      "bannerPosX": 50,
-      "bannerPosY": 50,
-      "blocks": [],
-      "history": [],
-      "sectionOrder": [],
-      "hiddenSections": [],
-      "navItemOrder": {},
-      "hiddenNavItems": [],
-      "navItemLabels": {},
-      "textOverrides": {},
-      "imageOverrides": {},
-      "skillImage": "img/Database/Companions logo.jpg"
-    },
-    "database:conditions": {
-      "widthMode": "auto",
-      "customWidthPx": 880,
-      "title": "",
-      "subtitle": "",
-      "theme": "auto",
-      "placement": "auto",
-      "bannerImage": "",
-      "bannerFit": "full",
-      "bannerHeightPx": 260,
-      "bannerZoom": 100,
-      "bannerPosX": 50,
-      "bannerPosY": 50,
-      "blocks": [],
-      "history": [],
-      "sectionOrder": [],
-      "hiddenSections": [],
-      "navItemOrder": {},
-      "hiddenNavItems": [],
-      "navItemLabels": {},
-      "textOverrides": {},
-      "imageOverrides": {},
-      "skillImage": "img/Database/Diseases logo.jpg"
-    },
-    "database:quests": {
-      "widthMode": "auto",
-      "customWidthPx": 880,
-      "title": "",
-      "subtitle": "",
-      "theme": "auto",
-      "placement": "auto",
-      "bannerImage": "",
-      "bannerFit": "full",
-      "bannerHeightPx": 260,
-      "bannerZoom": 100,
-      "bannerPosX": 50,
-      "bannerPosY": 50,
       "blocks": [],
       "history": [
         {
-          "savedAt": "2026-12-19T19:30:15.153Z",
+          "savedAt": "2026-12-19T18:45:44.967Z",
           "reason": "Публикация на GitHub",
           "title": "",
           "subtitle": "",
           "widthMode": "auto",
-          "customWidthPx": 880,
+          "customWidthPx": 470,
           "theme": "auto",
           "placement": "auto",
           "bannerImage": "",
@@ -891,12 +1030,11 @@
       "hiddenNavItems": [],
       "navItemLabels": {},
       "textOverrides": {},
-      "imageOverrides": {},
-      "skillImage": "img/Database/The structure of Quests in the Role‑Playing Game logo.jpg"
+      "imageOverrides": {}
     },
-    "database:ground_combat": {
+    "faction:empire:chronicle": {
       "widthMode": "auto",
-      "customWidthPx": 880,
+      "customWidthPx": 470,
       "title": "",
       "subtitle": "",
       "theme": "auto",
@@ -916,11 +1054,20 @@
       "navItemLabels": {},
       "textOverrides": {},
       "imageOverrides": {},
-      "skillImage": "img/Database/Rules for PvE and PvP encounters in the game logo.jpg"
+      "chronicleImages": {
+        "emp_chron_1_senate": "img/Pictures/Empire/Имперская хроника/Начало конца.jpg",
+        "emp_chron_2_naboo": "img/Pictures/Empire/Имперская хроника/Блокада Набу 1.jpg",
+        "emp_chron_3_palpatine": "img/Pictures/Empire/Имперская хроника/Блокада Набу 2.jpg",
+        "emp_chron_4_clones": "img/Pictures/Empire/Имперская хроника/Войны клонов 1.jpg",
+        "emp_chron_5_temple": "img/Pictures/Empire/Имперская хроника/Войны клонов 2.jpg",
+        "emp_chron_6_mustafar": "img/Pictures/Empire/Имперская хроника/Войны клонов 3.jpg",
+        "emp_chron_7_empire_day": "img/Pictures/Empire/Имперская хроника/Начало Империи.jpg",
+        "emp_chron_8_emperor": "img/Pictures/Empire/Имперская хроника/Упячка Империи.jpg"
+      }
     },
-    "database:space_combat": {
+    "faction:empire:ranks": {
       "widthMode": "auto",
-      "customWidthPx": 880,
+      "customWidthPx": 470,
       "title": "",
       "subtitle": "",
       "theme": "auto",
@@ -940,48 +1087,69 @@
       "navItemLabels": {},
       "textOverrides": {},
       "imageOverrides": {},
-      "skillImage": "img/Database/Rules for Space Ship Encounters in the Game logo.jpg"
+      "ranksData": {
+        "imagesByBranch": {
+          "army_stormtroopers": [
+            {
+              "id": "rp_1797371081458",
+              "path": "img/Pictures/Empire/Звания/Армия.jpg",
+              "caption": ""
+            }
+          ],
+          "regional_gov": [
+            {
+              "id": "rp_1797371099495",
+              "path": "img/Pictures/Empire/Звания/Гражданка.jpg",
+              "caption": ""
+            }
+          ],
+          "isb": [
+            {
+              "id": "rp_1797371114694",
+              "path": "img/Pictures/Empire/Звания/ИСБ.jpg",
+              "caption": ""
+            }
+          ],
+          "imperial_police": [
+            {
+              "id": "rp_1797371129344",
+              "path": "img/Pictures/Empire/Звания/Полиция.jpg",
+              "caption": ""
+            }
+          ],
+          "military_intel": [
+            {
+              "id": "rp_1797371141400",
+              "path": "img/Pictures/Empire/Звания/Разведка.jpg",
+              "caption": ""
+            }
+          ],
+          "imperial_navy": [
+            {
+              "id": "rp_1797371159084",
+              "path": "img/Pictures/Empire/Звания/Флот.jpg",
+              "caption": ""
+            }
+          ]
+        },
+        "extraBranches": []
+      }
     },
-    "database:starships": {
+    "faction:empire:military:fleet": {
       "widthMode": "auto",
-      "customWidthPx": 920,
+      "customWidthPx": 470,
       "title": "",
       "subtitle": "",
       "theme": "auto",
-      "placement": "auto",
-      "bannerImage": "",
+      "placement": "after_header",
+      "bannerImage": "img/Pictures/Empire/Вооружение/Имперский флот/Main.jpg",
       "bannerFit": "full",
       "bannerHeightPx": 260,
       "bannerZoom": 100,
       "bannerPosX": 50,
       "bannerPosY": 50,
       "blocks": [],
-      "history": [
-        {
-          "savedAt": "2026-12-19T20:09:46.255Z",
-          "reason": "Публикация на GitHub",
-          "title": "",
-          "subtitle": "",
-          "widthMode": "auto",
-          "customWidthPx": 920,
-          "theme": "auto",
-          "placement": "auto",
-          "bannerImage": "",
-          "bannerFit": "full",
-          "bannerHeightPx": 260,
-          "bannerZoom": 100,
-          "bannerPosX": 50,
-          "bannerPosY": 50,
-          "blocks": [],
-          "sectionOrder": [],
-          "hiddenSections": [],
-          "navItemOrder": {},
-          "hiddenNavItems": [],
-          "navItemLabels": {},
-          "textOverrides": {},
-          "imageOverrides": {}
-        }
-      ],
+      "history": [],
       "sectionOrder": [],
       "hiddenSections": [],
       "navItemOrder": {},
@@ -989,48 +1157,33 @@
       "navItemLabels": {},
       "textOverrides": {},
       "imageOverrides": {},
-      "skillImage": "img/Database/Spacecraft/Spacecraft logo.jpg"
+      "fleetImages": {
+        "imp_fleet_heavy_line": "img/Pictures/Empire/Вооружение/Имперский флот/Подразделения/Line.jpg",
+        "imp_fleet_heavy_squadron": "img/Pictures/Empire/Вооружение/Имперский флот/Подразделения/Squadron.jpg",
+        "imp_fleet_heavy_sysforce": "img/Pictures/Empire/Вооружение/Имперский флот/Подразделения/Systemic force.jpg",
+        "imp_fleet_heavy_fleet": "img/Pictures/Empire/Вооружение/Имперский флот/Подразделения/Fleet.jpg",
+        "imp_fleet_heavy_secgroup": "img/Pictures/Empire/Вооружение/Имперский флот/Подразделения/Group of sectors.jpg",
+        "imp_fleet_fighter_element": "img/Pictures/Empire/Вооружение/Имперский флот/Подразделения/Link.jpg",
+        "imp_fleet_fighter_flight": "img/Pictures/Empire/Вооружение/Имперский флот/Подразделения/Group.jpg",
+        "imp_fleet_fighter_squadron": "img/Pictures/Empire/Вооружение/Имперский флот/Подразделения/Fighter squadron.jpg",
+        "imp_fleet_fighter_wing": "img/Pictures/Empire/Вооружение/Имперский флот/Подразделения/Wing.jpg"
+      }
     },
-    "database:vehicles": {
+    "faction:empire:military:army": {
       "widthMode": "auto",
-      "customWidthPx": 920,
+      "customWidthPx": 470,
       "title": "",
       "subtitle": "",
       "theme": "auto",
-      "placement": "auto",
-      "bannerImage": "",
+      "placement": "after_header",
+      "bannerImage": "img/Pictures/Empire/Вооружение/Наземные силы/Заглавная.jpg",
       "bannerFit": "full",
       "bannerHeightPx": 260,
       "bannerZoom": 100,
       "bannerPosX": 50,
       "bannerPosY": 50,
       "blocks": [],
-      "history": [
-        {
-          "savedAt": "2026-12-19T20:42:38.249Z",
-          "reason": "Публикация на GitHub",
-          "title": "",
-          "subtitle": "",
-          "widthMode": "auto",
-          "customWidthPx": 920,
-          "theme": "auto",
-          "placement": "auto",
-          "bannerImage": "",
-          "bannerFit": "full",
-          "bannerHeightPx": 260,
-          "bannerZoom": 100,
-          "bannerPosX": 50,
-          "bannerPosY": 50,
-          "blocks": [],
-          "sectionOrder": [],
-          "hiddenSections": [],
-          "navItemOrder": {},
-          "hiddenNavItems": [],
-          "navItemLabels": {},
-          "textOverrides": {},
-          "imageOverrides": {}
-        }
-      ],
+      "history": [],
       "sectionOrder": [],
       "hiddenSections": [],
       "navItemOrder": {},
@@ -1038,11 +1191,47 @@
       "navItemLabels": {},
       "textOverrides": {},
       "imageOverrides": {},
-      "skillImage": "img/Database/Planetary technology/Planetary technology logo.jpg"
+      "armyImages": {
+        "imp_army_tr_regular": "img/Pictures/Empire/Вооружение/Наземные силы/Виды штурмовиков/Базовый.jpg",
+        "imp_army_tr_snow": "img/Pictures/Empire/Вооружение/Наземные силы/Виды штурмовиков/Снежный.jpg",
+        "imp_army_tr_incinerator": "img/Pictures/Empire/Вооружение/Наземные силы/Виды штурмовиков/Огнемет.jpg",
+        "imp_army_tr_aquatic": "img/Pictures/Empire/Вооружение/Наземные силы/Виды штурмовиков/Подводный.jpg",
+        "imp_army_tr_shore": "img/Pictures/Empire/Вооружение/Наземные силы/Виды штурмовиков/Береговая оборона.jpg",
+        "imp_army_tr_forest": "img/Pictures/Empire/Вооружение/Наземные силы/Виды штурмовиков/Лесной.jpg",
+        "imp_army_tr_heavy": "img/Pictures/Empire/Вооружение/Наземные силы/Виды штурмовиков/Тяжелое вооружение.jpg",
+        "imp_army_tr_jumptrooper": "img/Pictures/Empire/Вооружение/Наземные силы/Виды штурмовиков/Реактивный штурмовик.jpg",
+        "imp_army_tr_magma": "img/Pictures/Empire/Вооружение/Наземные силы/Виды штурмовиков/Вулканический.jpg",
+        "imp_army_tr_sand": "img/Pictures/Empire/Вооружение/Наземные силы/Виды штурмовиков/Песчаный.jpg",
+        "imp_army_tr_scout": "img/Pictures/Empire/Вооружение/Наземные силы/Виды штурмовиков/Разведчик.jpg",
+        "imp_army_tr_shadow": "img/Pictures/Empire/Вооружение/Наземные силы/Виды штурмовиков/Тень.jpg",
+        "imp_army_tr_commando": "img/Pictures/Empire/Вооружение/Наземные силы/Виды штурмовиков/Коммандос.jpg",
+        "imp_army_tr_death": "img/Pictures/Empire/Вооружение/Наземные силы/Виды штурмовиков/Штурмовик смерти.jpg",
+        "imp_army_tr_purge": "img/Pictures/Empire/Вооружение/Наземные силы/Виды штурмовиков/Охотник.jpg",
+        "imp_army_off_assault": "img/Pictures/Empire/Вооружение/Наземные силы/Виды штурмовиков/Офицер штурмовой группы.jpg",
+        "imp_army_off_space": "img/Pictures/Empire/Вооружение/Наземные силы/Виды штурмовиков/Офицер флота.jpg",
+        "imp_army_sq_walker_arty": "img/Pictures/Empire/Вооружение/Наземные силы/Организация/Артиллерия.jpg",
+        "imp_army_sq_recon": "img/Pictures/Empire/Вооружение/Наземные силы/Организация/Разведотделение.jpg",
+        "imp_army_sq_heavy_repulsor": "img/Pictures/Empire/Вооружение/Наземные силы/Организация/Тяжелое репульсорное отделение.jpg",
+        "imp_army_sq_repulsor": "img/Pictures/Empire/Вооружение/Наземные силы/Организация/Репульсорное отделение.jpg",
+        "imp_army_sq_heavy": "img/Pictures/Empire/Вооружение/Наземные силы/Организация/Тяжелое отделение.jpg",
+        "imp_army_sq_sniper": "img/Pictures/Empire/Вооружение/Наземные силы/Организация/Снайперское отделение.jpg",
+        "imp_army_sq_line": "img/Pictures/Empire/Вооружение/Наземные силы/Организация/Линейное отделение.jpg",
+        "imp_army_sq_engineer": "img/Pictures/Empire/Вооружение/Наземные силы/Организация/Инженерное отделение.jpg",
+        "imp_army_form_sys_army": "img/Pictures/Empire/Вооружение/Наземные силы/Подразделения/Системная армия.jpg",
+        "imp_army_form_sec_army": "img/Pictures/Empire/Вооружение/Наземные силы/Подразделения/Секторальная армия.jpg",
+        "imp_army_form_company": "img/Pictures/Empire/Вооружение/Наземные силы/Подразделения/Рота.jpg",
+        "imp_army_form_regiment": "img/Pictures/Empire/Вооружение/Наземные силы/Подразделения/Полк.jpg",
+        "imp_army_form_squad": "img/Pictures/Empire/Вооружение/Наземные силы/Подразделения/Отряд.jpg",
+        "imp_army_form_corps": "img/Pictures/Empire/Вооружение/Наземные силы/Подразделения/Корпус.jpg",
+        "imp_army_form_platoon": "img/Pictures/Empire/Вооружение/Наземные силы/Подразделения/Взвод.jpg",
+        "imp_army_form_battlegroup": "img/Pictures/Empire/Вооружение/Наземные силы/Подразделения/Боевая группа.jpg",
+        "imp_army_form_battalion": "img/Pictures/Empire/Вооружение/Наземные силы/Подразделения/Батальон.jpg",
+        "imp_army_form_army": "img/Pictures/Empire/Вооружение/Наземные силы/Подразделения/Армия.jpg"
+      }
     },
-    "trade": {
-      "widthMode": "custom",
-      "customWidthPx": 750,
+    "faction:empire:heroes": {
+      "widthMode": "auto",
+      "customWidthPx": 660,
       "title": "",
       "subtitle": "",
       "theme": "auto",
@@ -1062,6 +1251,754 @@
       "navItemLabels": {},
       "textOverrides": {},
       "imageOverrides": {}
+    },
+    "faction:rebellion:chronicle": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "chronicleImages": {
+        "all_chron_0_hero": "img/Pictures/Rebels/Хроника/Заглавная.jpg",
+        "all_chron_1_delegation": "img/Pictures/Rebels/Хроника/Зарождение восстания.jpg",
+        "all_chron_2_temple_fire": "img/Pictures/Rebels/Хроника/Зарождение восстания 2.jpg",
+        "all_chron_4_dantooine_fleet": "img/Pictures/Rebels/Хроника/Вооруженное сопротивление 2.jpg",
+        "all_chron_3_naboo_fall": "img/Pictures/Rebels/Хроника/Вооруженное сопротивление.jpg"
+      }
+    },
+    "faction:rebellion:military:fleet": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "fleetImages": {
+        "all_fleet_hero": "img/Pictures/Rebels/Вооружение/Флот/Заглавная.jpg",
+        "all_fleet_heavy_line": "img/Pictures/Rebels/Вооружение/Флот/Подразделение/Линия_Тяж.jpg",
+        "all_fleet_heavy_squadron": "img/Pictures/Rebels/Вооружение/Флот/Подразделение/Эскадрилья_Тяж.jpg",
+        "all_fleet_heavy_taskforce": "img/Pictures/Rebels/Вооружение/Флот/Подразделение/Эскадра_Тяж.jpg",
+        "all_fleet_heavy_fleet": "img/Pictures/Rebels/Вооружение/Флот/Подразделение/Индивидуальный_флот_тяж.jpg",
+        "all_fleet_heavy_battlegroup": "img/Pictures/Rebels/Вооружение/Флот/Подразделение/Боевая_группа_Тяж.jpg",
+        "all_fleet_fighter_element": "img/Pictures/Rebels/Вооружение/Флот/Подразделение/Звено_МЛА.jpg",
+        "all_fleet_fighter_flight": "img/Pictures/Rebels/Вооружение/Флот/Подразделение/Группа_МЛА.jpg",
+        "all_fleet_fighter_squadron": "img/Pictures/Rebels/Вооружение/Флот/Подразделение/Эскадрилья_МЛА.jpg",
+        "all_fleet_fighter_wing": "img/Pictures/Rebels/Вооружение/Флот/Подразделение/Крыло_МЛА.jpg"
+      }
+    },
+    "faction:rebellion:military:army": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "armyImages": {
+        "all_army_hero": "img/Pictures/Rebels/Вооружение/Наземные/Заглавная.jpg",
+        "all_army_form_battalion": "img/Pictures/Rebels/Вооружение/Наземные/Структура/Батальон.jpg",
+        "all_army_form_battlegroup": "img/Pictures/Rebels/Вооружение/Наземные/Структура/Боевая группа.jpg",
+        "all_army_form_platoon": "img/Pictures/Rebels/Вооружение/Наземные/Структура/Взвод.jpg",
+        "all_army_form_squad": "img/Pictures/Rebels/Вооружение/Наземные/Структура/Отряд.jpg",
+        "all_army_form_regiment": "img/Pictures/Rebels/Вооружение/Наземные/Структура/Полк.jpg",
+        "all_army_form_company": "img/Pictures/Rebels/Вооружение/Наземные/Структура/Рота.jpg",
+        "all_army_form_sec_army": "img/Pictures/Rebels/Вооружение/Наземные/Структура/Секторальная армия.jpg",
+        "all_army_form_sys_army": "img/Pictures/Rebels/Вооружение/Наземные/Структура/Системная армия.jpg",
+        "all_army_tr_infantry": "img/Pictures/Rebels/Вооружение/Наземные/Рода войск/Пехота.jpg",
+        "all_army_off_field": "img/Pictures/Rebels/Вооружение/Наземные/Рода войск/Пехотный офицер.jpg",
+        "all_army_tr_pilot": "img/Pictures/Rebels/Вооружение/Наземные/Рода войск/Пилот.jpg",
+        "all_army_tr_artillery": "img/Pictures/Rebels/Вооружение/Наземные/Рода войск/АРтиллерия.jpg",
+        "all_army_tr_commando": "img/Pictures/Rebels/Вооружение/Наземные/Рода войск/Коммандос.jpg",
+        "all_army_off_fleet": "img/Pictures/Rebels/Вооружение/Наземные/Рода войск/Офицер флота.jpg",
+        "all_army_tr_desert": "img/Pictures/Rebels/Вооружение/Наземные/Рода войск/Пустыня.jpg",
+        "all_army_tr_scout": "img/Pictures/Rebels/Вооружение/Наземные/Рода войск/Разведчик.jpg",
+        "all_army_tr_specforce": "img/Pictures/Rebels/Вооружение/Наземные/Рода войск/Спецназ.jpg",
+        "all_army_tr_heavy": "img/Pictures/Rebels/Вооружение/Наземные/Рода войск/Тяжелый пехотинец.jpg",
+        "all_army_tr_heavy_spec": "img/Pictures/Rebels/Вооружение/Наземные/Рода войск/Тяжелая поддержка.jpg"
+      }
+    },
+    "faction:crimson_dawn:forces": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "forcesImages": {
+        "armyCardBg": "img/Pictures/Syndicates/Наземные/БР/Army 2 Crimson Dawn  .png",
+        "fleetCardBg": "img/Pictures/Syndicates/Art for factions/Crimson Dawn Flot.jpg"
+      }
+    },
+    "faction:crimson_dawn": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {}
+    },
+    "faction:black_sun:forces": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "forcesImages": {
+        "fleetCardBg": "img/Pictures/Syndicates/Art for factions/Black Sun Flot.jpg",
+        "armyCardBg": "img/Pictures/Syndicates/Art for factions/Army Black Sun .jpg"
+      }
+    },
+    "faction:pyke:forces": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "forcesImages": {
+        "fleetCardBg": "img/Pictures/Syndicates/Art for factions/Pike Flot.jpg",
+        "armyCardBg": "img/Pictures/Syndicates/Art for factions/Pike Syndicate Army.png"
+      }
+    },
+    "faction:zann:forces": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "forcesImages": {
+        "armyCardBg": "img/Pictures/Syndicates/Chronicles of the Syndicates/Zann Consortium/6.jpeg",
+        "fleetCardBg": "img/Pictures/Syndicates/Art for factions/The Zana Flot Consortium.jpeg"
+      }
+    },
+    "faction:hutt:forces": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "forcesImages": {
+        "fleetCardBg": "img/Pictures/Syndicates/Art for factions/The Hutt Cartel Flot.jpg",
+        "armyCardBg": "img/Pictures/Syndicates/Наземные/Заглавная.jpg"
+      }
+    },
+    "faction:crimson_dawn:forces:fleet": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "fleetImages": {
+        "hero": "img/Pictures/Syndicates/Art for factions/Crimson Dawn Flot 2.jpg"
+      }
+    },
+    "faction:zann:chronicle": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "deletedTexts": [
+        "txt_48",
+        "txt_47",
+        "txt_43",
+        "txt_44",
+        "txt_45",
+        "txt_46"
+      ],
+      "chronicleImages": {
+        "zann_chron_era_1": "img/Pictures/Syndicates/Chronicles of the Syndicates/Zann Consortium/11.jpeg",
+        "zann_chron_era_2": "img/Pictures/Syndicates/Chronicles of the Syndicates/Zann Consortium/5.jpeg",
+        "zann_chron_era_3": "img/Pictures/Syndicates/Chronicles of the Syndicates/Zann Consortium/8.jpeg",
+        "zann_chron_era_4": "img/Pictures/Syndicates/Chronicles of the Syndicates/Zann Consortium/12.jpeg",
+        "zann_chron_0_hero": "img/Pictures/Syndicates/Chronicles of the Syndicates/Zann Consortium/13.jpg"
+      }
+    },
+    "faction:rebellion:military": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {}
+    },
+    "faction:hutt:chronicle": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {
+        "txt_52": "Среди контрабандистов Джаббы ярче всех сияет звезда капитана Хана Соло на Тысячелетнем соколе. Но роковой перехват имперским крейсером вынудил кореллианца сбросить партию спайса в вакуум. Джабба потребовал компенсации с грабительскими процентами. Счётчик тикает, долг растёт, и тени первых наёмников уже ложатся на след Соло."
+      },
+      "imageOverrides": {},
+      "deletedTexts": [
+        "txt_52",
+        "txt_51"
+      ],
+      "chronicleImages": {
+        "hutt_chron_0_hero": "img/Pictures/Syndicates/Chronicles of the Syndicates/Hutt Cartel/8.jpg",
+        "hutt_chron_prologue": "img/Pictures/Syndicates/Chronicles of the Syndicates/Hutt Cartel/9.jpg",
+        "hutt_chron_era_1": "img/Pictures/Syndicates/Chronicles of the Syndicates/Hutt Cartel/4.jpeg",
+        "hutt_chron_era_2": "img/Pictures/Syndicates/Chronicles of the Syndicates/Hutt Cartel/17.jpg",
+        "hutt_chron_era_3": "img/Pictures/Syndicates/Джабба.jpg",
+        "hutt_chron_era_4": "img/Pictures/Syndicates/Chronicles of the Syndicates/Hutt Cartel/2.jpg",
+        "hutt_chron_era_5": "img/Pictures/Syndicates/Chronicles of the Syndicates/Hutt Cartel/10.jpg"
+      }
+    },
+    "faction:crimson_dawn:chronicle": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "chronicleImages": {
+        "cd_chron_era_1": "img/Pictures/Syndicates/Chronicles of the Syndicates/Crimson Dawn/7.jpeg",
+        "cd_chron_era_2": "img/Pictures/Syndicates/Chronicles of the Syndicates/Crimson Dawn/2.jpg",
+        "cd_chron_era_3": "img/Pictures/Syndicates/Chronicles of the Syndicates/Crimson Dawn/1.png",
+        "cd_chron_era_4": "img/Pictures/Syndicates/Chronicles of the Syndicates/Crimson Dawn/5.jpg",
+        "cd_chron_era_5": "img/Pictures/Syndicates/Chronicles of the Syndicates/Crimson Dawn/3.jpg",
+        "cd_chron_0_hero": "img/Pictures/Syndicates/Chronicles of the Syndicates/Crimson Dawn/art.jpg"
+      }
+    },
+    "syndicate:army:shared": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "armyImages": {
+        "hero": "img/Pictures/Syndicates/Chronicles of the Syndicates/Black Sun/4.jpg"
+      }
+    },
+    "faction:black_sun:chronicle": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {
+        "txt_35": "Эвакуация с Мустафара: После строительства на Мустафаре замка Дарта Вейдера и ввода имперского гарнизона Чёрное Солнце окончательно покинуло планету. "
+      },
+      "imageOverrides": {},
+      "chronicleImages": {
+        "bs_chron_era_1": "img/Pictures/Syndicates/Chronicles of the Syndicates/Black Sun/1.jpeg",
+        "bs_chron_era_3": "img/Pictures/Syndicates/Chronicles of the Syndicates/Black Sun/3.jpg",
+        "bs_chron_era_4": "img/Pictures/Syndicates/Chronicles of the Syndicates/Black Sun/5.jpg",
+        "bs_chron_era_2": "img/Pictures/Syndicates/Chronicles of the Syndicates/Black Sun/7.jpg",
+        "bs_chron_0_hero": "img/Pictures/Syndicates/Chronicles of the Syndicates/Black Sun/2.jpeg"
+      }
+    },
+    "faction:black_sun:forces:fleet": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "fleetImages": {
+        "hero": "img/Pictures/Syndicates/Art for factions/Black Sun Flot.jpg"
+      }
+    },
+    "faction:pyke:chronicle": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "chronicleImages": {
+        "pyke_chron_era_1": "img/Pictures/Syndicates/Chronicles of the Syndicates/Pike Syndicate/1.jpg",
+        "pyke_chron_era_2": "img/Pictures/Syndicates/Chronicles of the Syndicates/Pike Syndicate/5.jpg",
+        "pyke_chron_era_3": "img/Pictures/Syndicates/Chronicles of the Syndicates/Pike Syndicate/9.jpg",
+        "pyke_chron_era_4": "img/Pictures/Syndicates/Chronicles of the Syndicates/Pike Syndicate/10.jpg",
+        "pyke_chron_era_5": "img/Pictures/Syndicates/Chronicles of the Syndicates/Pike.jpeg",
+        "pyke_chron_era_6": "img/Pictures/Syndicates/Chronicles of the Syndicates/Pike Syndicate/2.jpg",
+        "pyke_chron_0_hero": "img/Pictures/Syndicates/Chronicles of the Syndicates/Pike Syndicate/8.jpg"
+      }
+    },
+    "faction:crimson_dawn:forces:army": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "armyImages": {
+        "hero": "img/Pictures/Syndicates/Наземные/БР/Army Crimson Dawn .png"
+      }
+    },
+    "faction:black_sun:forces:army": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "armyImages": {
+        "hero": "img/Pictures/Syndicates/Chronicles of the Syndicates/Black Sun/4.jpg"
+      }
+    },
+    "faction:pyke:forces:fleet": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "fleetImages": {
+        "hero": "img/Pictures/Syndicates/Art for factions/Pike Flot.jpg"
+      }
+    },
+    "faction:pyke:forces:army": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "armyImages": {
+        "hero": "img/Pictures/Syndicates/Chronicles of the Syndicates/Pike Syndicate/11.jpg"
+      }
+    },
+    "faction:zann:forces:fleet": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "fleetImages": {
+        "hero": "img/Pictures/Syndicates/Art for factions/The Zana Flot Consortium.jpeg"
+      }
+    },
+    "faction:zann:forces:army": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "armyImages": {
+        "hero": "img/Pictures/Syndicates/Chronicles of the Syndicates/Zann Consortium/6.jpeg"
+      }
+    },
+    "faction:hutt:forces:fleet": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "fleetImages": {
+        "hero": "img/Pictures/Syndicates/Art for factions/The Hutt Cartel Flot.jpg"
+      }
+    },
+    "faction:hutt:forces:army": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {},
+      "armyImages": {
+        "hero": "img/Pictures/Syndicates/Наземные/Заглавная.jpg"
+      }
     }
   },
   "customTabs": [
@@ -1133,12 +2070,12 @@
     {
       "id": "custom:veh_haak_z95",
       "parentRoute": "dossier:p_haak_tfu",
-      "title": "Ударный истребитель Z-95",
+      "title": "Z-95",
       "subtitle": "КОСМИЧЕСКИЙ КОРАБЛЬ // Хаак Тфу",
       "theme": "rebellion",
       "icon": "rocket",
       "cardStyle": "row",
-      "cardImage": "",
+      "cardImage": "=",
       "order": 99,
       "hidden": false,
       "hiddenFromParentList": true
@@ -1224,7 +2161,7 @@
     {
       "id": "custom:veh_pu_do_mei_barloz",
       "parentRoute": "dossier:p_pu_do_mei",
-      "title": "Транспортное судно типа «Барлоз»",
+      "title": "Транспортное судно  Аттраск",
       "subtitle": "КОСМИЧЕСКИЙ КОРАБЛЬ // Пу До Мэй",
       "theme": "neutral",
       "icon": "rocket",
@@ -1263,7 +2200,7 @@
     {
       "id": "custom:veh_tsok_lucrehulk",
       "parentRoute": "dossier:p_tsok_ushwol_traa",
-      "title": "Линейный корабль типа «Лукрехалк»",
+      "title": "Аварийный контролер «Лукрехалк»",
       "subtitle": "КОСМИЧЕСКИЙ КОРАБЛЬ // Цок-Ушвол Траа",
       "theme": "neutral",
       "icon": "rocket",
@@ -1276,7 +2213,7 @@
     {
       "id": "custom:veh_tsok_g9_rigger",
       "parentRoute": "dossier:p_tsok_ushwol_traa",
-      "title": "Лёгкий грузовой корабль G9 типа «Такелажник»",
+      "title": "Базз «Такелажник»",
       "subtitle": "КОСМИЧЕСКИЙ КОРАБЛЬ // Цок-Ушвол Траа",
       "theme": "neutral",
       "icon": "rocket",
@@ -1302,7 +2239,7 @@
     {
       "id": "custom:veh_chia_hwk290_hawk",
       "parentRoute": "dossier:p_chia_chichi",
-      "title": "Лёгкий транспортник HWK-290 «Ястреб»",
+      "title": "HWK-290 «Ястреб»",
       "subtitle": "КОСМИЧЕСКИЙ КОРАБЛЬ // Чия Чичи",
       "theme": "neutral",
       "icon": "rocket",
@@ -1323,7 +2260,7 @@
       "order": 10,
       "hidden": false,
       "name": "Император Шив Палпатин",
-      "portrait": "",
+      "portrait": "img/Pictures/Empire/ПалПалыч.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Галактическая Империя",
@@ -1620,7 +2557,7 @@
       "order": 20,
       "hidden": false,
       "name": "Дарт Вейдер",
-      "portrait": "",
+      "portrait": "img/Pictures/Empire/ДартВейдет.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Галактическая Империя",
@@ -1926,7 +2863,7 @@
       "order": 30,
       "hidden": false,
       "name": "Уилхафф Таркин",
-      "portrait": "",
+      "portrait": "img/Pictures/Empire/Таркин.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Галактическая Империя",
@@ -2061,7 +2998,7 @@
       "order": 10,
       "hidden": false,
       "name": "Янис Монтана",
-      "portrait": "",
+      "portrait": "img/Players/Janis Montana.jpg",
       "referrals": "20",
       "rating": "15",
       "factionName": "Галактическая Империя",
@@ -2346,15 +3283,15 @@
       "order": 20,
       "hidden": false,
       "name": "Децимус Горделандст",
-      "portrait": "",
+      "portrait": "img/Players/Decimus Gordelandst.jpg",
       "referrals": "0",
       "rating": "10",
       "factionName": "Галактическая Империя",
       "organization": "Дипломат Имперского Дипломатического Корпуса",
       "specialization": "Гражданский",
       "subclass": "Политик",
-      "rankName": "Дипломат ИДК (Лейтенант)",
-      "rankImage": "",
+      "rankName": "Лейтенант",
+      "rankImage": "img/Ranks/Empire/Army/11_leytenant.png",
       "birthDate": "24 ДБЯ (22 года)",
       "birthPlace": "Регион Внешнее Кольцо, Сектор Эсстран, Система Орд-Радама",
       "race": "Человек",
@@ -2491,7 +3428,7 @@
       "order": 10,
       "hidden": false,
       "name": "Джелла",
-      "portrait": "",
+      "portrait": "img/Players/NPS/Jella.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Галактическая Империя",
@@ -2626,7 +3563,7 @@
       "order": 10,
       "hidden": false,
       "name": "Мон Мотма",
-      "portrait": "",
+      "portrait": "img/Pictures/Rebels/Мотма.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Альянс за восстановление Республики",
@@ -2761,7 +3698,7 @@
       "order": 20,
       "hidden": false,
       "name": "Гарм Бел Иблис",
-      "portrait": "",
+      "portrait": "img/Pictures/Rebels/Бел Иблис.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Альянс за восстановление Республики",
@@ -2896,7 +3833,7 @@
       "order": 30,
       "hidden": false,
       "name": "Бейл Престор Органа",
-      "portrait": "",
+      "portrait": "img/Pictures/Rebels/Бейл Органа.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Альянс за восстановление Республики",
@@ -3031,7 +3968,7 @@
       "order": 40,
       "hidden": false,
       "name": "Дэвитс Дравен",
-      "portrait": "",
+      "portrait": "img/Pictures/Rebels/Девитс Дравен.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Альянс за восстановление Республики",
@@ -3166,7 +4103,7 @@
       "order": 50,
       "hidden": false,
       "name": "Рам Кота",
-      "portrait": "",
+      "portrait": "img/Pictures/Rebels/Рам Кота.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Альянс за восстановление Республики",
@@ -3442,7 +4379,7 @@
       "order": 10,
       "hidden": false,
       "name": "Хаак Тфу",
-      "portrait": "",
+      "portrait": "img/Players/Haak Tfu.jpg",
       "referrals": "10",
       "rating": "25",
       "factionName": "Альянс за восстановление Республики",
@@ -3946,7 +4883,7 @@
           "id": "veh_haak_z95",
           "kind": "ship",
           "routeId": "custom:veh_haak_z95",
-          "name": "Ударный истребитель Z-95",
+          "name": "Z-95",
           "category": "Истребитель",
           "photo": "",
           "description": "Модель: Z-95 «Охотник за головами».",
@@ -4021,7 +4958,7 @@
       "order": 10,
       "hidden": false,
       "name": "НК-51",
-      "portrait": "",
+      "portrait": "img/Players/NPS/NK-51.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Альянс за восстановление Республики",
@@ -4280,13 +5217,13 @@
     {
       "id": "dossier:n_xizor",
       "kind": "npc",
-      "parentRoute": "faction:black_sun:chronicle",
+      "parentRoute": "faction:black_sun:figures",
       "theme": "black_sun",
       "status": "active",
       "order": 10,
       "hidden": false,
       "name": "Ксизор",
-      "portrait": "",
+      "portrait": "img/Pictures/Syndicates/Ксизор.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Чёрное Солнце",
@@ -4538,13 +5475,13 @@
     {
       "id": "dossier:n_kalt",
       "kind": "npc",
-      "parentRoute": "faction:pyke:chronicle",
+      "parentRoute": "faction:pyke:figures",
       "theme": "pyke",
       "status": "active",
       "order": 10,
       "hidden": false,
       "name": "Кальт",
-      "portrait": "",
+      "portrait": "img/Pictures/Syndicates/Chronicles of the Syndicates/Pike.jpeg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Синдикат Пайков",
@@ -4843,13 +5780,13 @@
     {
       "id": "dossier:n_jabba",
       "kind": "npc",
-      "parentRoute": "faction:hutt:chronicle",
+      "parentRoute": "faction:hutt:figures",
       "theme": "hutt",
       "status": "active",
       "order": 10,
       "hidden": false,
       "name": "Джабба Десилиджик Тиуре",
-      "portrait": "",
+      "portrait": "img/Pictures/Syndicates/Джабба.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Картель хаттов",
@@ -4979,13 +5916,13 @@
     {
       "id": "dossier:n_qira",
       "kind": "npc",
-      "parentRoute": "faction:crimson_dawn:chronicle",
+      "parentRoute": "faction:crimson_dawn:figures",
       "theme": "crimson",
       "status": "active",
       "order": 10,
       "hidden": false,
       "name": "Ки'ра",
-      "portrait": "",
+      "portrait": "img/Pictures/Syndicates/КиРа.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Багровый рассвет",
@@ -5269,13 +6206,13 @@
     {
       "id": "dossier:n_tyber_zann",
       "kind": "npc",
-      "parentRoute": "faction:zann:chronicle",
+      "parentRoute": "faction:zann:figures",
       "theme": "zann",
       "status": "active",
       "order": 10,
       "hidden": false,
       "name": "Тайбер Занн",
-      "portrait": "",
+      "portrait": "img/Pictures/Syndicates/Тайбер Занн.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Криминальный синдикат «Консорциум Занна»",
@@ -5559,13 +6496,13 @@
     {
       "id": "dossier:n_urai_fen",
       "kind": "npc",
-      "parentRoute": "faction:zann:chronicle",
+      "parentRoute": "faction:zann:figures",
       "theme": "zann",
       "status": "active",
       "order": 20,
       "hidden": false,
       "name": "Ураи Фен",
-      "portrait": "",
+      "portrait": "img/Pictures/Syndicates/Ураи Фен.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Криминальный синдикат «Консорциум Занна»",
@@ -5831,7 +6768,7 @@
       "order": 10,
       "hidden": false,
       "name": "IG-88",
-      "portrait": "",
+      "portrait": "img/Pictures/Neutralists/IG‑88.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Независимый охотник за головами",
@@ -6090,7 +7027,7 @@
       "order": 20,
       "hidden": false,
       "name": "Кэд Бэйн",
-      "portrait": "",
+      "portrait": "img/Pictures/Neutralists/Ked Bane.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Независимый охотник за головами",
@@ -6349,7 +7286,7 @@
       "order": 30,
       "hidden": false,
       "name": "Орра Синг",
-      "portrait": "",
+      "portrait": "img/Pictures/Neutralists/Orra Sing.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Независимый наёмник",
@@ -6610,7 +7547,7 @@
       "order": 40,
       "hidden": false,
       "name": "Бэйлан Сколл",
-      "portrait": "",
+      "portrait": "img/Pictures/Neutralists/Belan Skoll.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Независимый наёмник",
@@ -6824,7 +7761,7 @@
       "order": 50,
       "hidden": false,
       "name": "Феннек Шэнд",
-      "portrait": "",
+      "portrait": "img/Pictures/Neutralists/Fennek Shade.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Независимый наёмник",
@@ -7087,7 +8024,7 @@
       "order": 60,
       "hidden": false,
       "name": "Боба Фетт",
-      "portrait": "",
+      "portrait": "img/Pictures/Neutralists/Boba Fett.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Независимый наёмник",
@@ -7338,7 +8275,7 @@
       "order": 70,
       "hidden": false,
       "name": "Босск",
-      "portrait": "",
+      "portrait": "img/Pictures/Neutralists/Bosk.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Независимый наёмник",
@@ -7560,7 +8497,7 @@
       "order": 80,
       "hidden": false,
       "name": "Денгар",
-      "portrait": "",
+      "portrait": "img/Pictures/Neutralists/Dengar.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Независимый наёмник",
@@ -7818,7 +8755,7 @@
       "order": 90,
       "hidden": false,
       "name": "Хан Соло",
-      "portrait": "",
+      "portrait": "img/Pictures/Neutralists/Han Solo.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Независимый контрабандист",
@@ -8024,7 +8961,7 @@
       "order": 10,
       "hidden": false,
       "name": "Уотто",
-      "portrait": "",
+      "portrait": "img/Players/Watto.jpg",
       "referrals": "60",
       "rating": "20",
       "factionName": "Нет",
@@ -8416,7 +9353,7 @@
       "order": 10,
       "hidden": false,
       "name": "Г'Рут",
-      "portrait": "",
+      "portrait": "img/Players/NPS/G'rut.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Нейтралы",
@@ -8677,7 +9614,7 @@
       "order": 70,
       "hidden": false,
       "name": "Бальтазар Кравус",
-      "portrait": "",
+      "portrait": "img/Players/Balthazar Kravus.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Нет",
@@ -8852,7 +9789,7 @@
       "order": 50,
       "hidden": false,
       "name": "Врайт Виндикариан",
-      "portrait": "",
+      "portrait": "img/Players/Wright Vindicarian.jpg",
       "referrals": "10",
       "rating": "15",
       "factionName": "Нет",
@@ -9256,7 +10193,7 @@
       "order": 10,
       "hidden": false,
       "name": "OWL-Mk I",
-      "portrait": "",
+      "portrait": "img/Players/NPS/Lou.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Нейтрал",
@@ -9391,7 +10328,7 @@
       "order": 60,
       "hidden": false,
       "name": "Зира Корр",
-      "portrait": "",
+      "portrait": "img/Players/Zira Corr.jpg",
       "referrals": "20",
       "rating": "15",
       "factionName": "Нет",
@@ -9690,7 +10627,7 @@
       "order": 30,
       "hidden": false,
       "name": "Пу До Мэй",
-      "portrait": "",
+      "portrait": "img/Players/Pu Do Mei.jpg",
       "referrals": "30",
       "rating": "5",
       "factionName": "Нет",
@@ -10016,9 +10953,9 @@
           "id": "veh_pu_barloz",
           "kind": "ship",
           "routeId": "custom:veh_pu_do_mei_barloz",
-          "name": "Транспортное судно типа «Барлоз»",
+          "name": "Транспортное судно  Аттраск",
           "category": "Грузовое судно",
-          "photo": "",
+          "photo": "img/Database/Spacecraft/Transports and shuttles/Transport vessel of the “Barloz” type.jpg",
           "description": "Модель: «Барлоз» (транспортное судно Пу До Мэя).",
           "values": {
             "crew": "6 (2 пилота (минимальный 1), 4 пассажира/десанта)",
@@ -10083,7 +11020,7 @@
       "order": 20,
       "hidden": false,
       "name": "Цок-Ушвол Траа",
-      "portrait": "",
+      "portrait": "img/Players/Tsok‑Ushvol Traa.jpeg",
       "referrals": "40",
       "rating": "20",
       "factionName": "Нет",
@@ -10230,7 +11167,7 @@
           "id": "veh_tsok_lucrehulk",
           "kind": "ship",
           "routeId": "custom:veh_tsok_lucrehulk",
-          "name": "Линейный корабль типа «Лукрехалк»",
+          "name": "Аварийный контролер «Лукрехалк»",
           "category": "Линкор",
           "photo": "",
           "description": "Модифицированный грузовой корабль LH-3210 класса «Лукрехалк» (модификация «Лукрехалк»). Повреждения охватывают 76% площади корабля; доступ возможен к мостику корабля, одному из ангаров и нескольким отсекам с дроидами.",
@@ -10293,7 +11230,7 @@
           "id": "veh_tsok_g9_rigger",
           "kind": "ship",
           "routeId": "custom:veh_tsok_g9_rigger",
-          "name": "Лёгкий грузовой корабль G9 типа «Такелажник»",
+          "name": "Базз «Такелажник»",
           "category": "Грузовое судно",
           "photo": "",
           "description": "Модель: G9 типа «Такелажник». Захваченный у пиратов корабль с гиперприводом.",
@@ -10400,7 +11337,7 @@
       "order": 10,
       "hidden": false,
       "name": "Дана Срат",
-      "portrait": "",
+      "portrait": "img/Players/NPS/Dana Srat.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Нейтралы",
@@ -10560,7 +11497,7 @@
       "order": 80,
       "hidden": false,
       "name": "Чия Чичи",
-      "portrait": "",
+      "portrait": "img/Players/Chiya Chichi.jpg",
       "referrals": "0",
       "rating": "0",
       "factionName": "Нет",
@@ -10716,9 +11653,9 @@
           "id": "veh_chia_hwk290",
           "kind": "ship",
           "routeId": "custom:veh_chia_hwk290_hawk",
-          "name": "Лёгкий транспортник HWK-290 «Ястреб»",
+          "name": "HWK-290 «Ястреб»",
           "category": "Лёгкий грузовой корабль",
-          "photo": "",
+          "photo": "img/Database/Spacecraft/Transports and shuttles/Light transport aircraft HWK-290 “Hawk”.jpg",
           "description": "Модель: HWK-290.",
           "values": {
             "crew": "6 (2 пилота (минимальный 1), 4 пассажира/десанта)",
@@ -10776,37 +11713,219 @@
     }
   ],
   "imageFrames": {
-    "skill:database:skills": {
+    "dossier:dossier:p_decimus_gordelandst:portrait": {
+      "fit": "3/4",
+      "heightPx": 640,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 50
+    },
+    "all_chron:all_chron_0_hero": {
+      "fit": "full",
+      "heightPx": 400,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 50
+    },
+    "allf:all_fleet_hero": {
       "fit": "full",
       "heightPx": 360,
       "zoom": 100,
       "posX": 50,
       "posY": 50
     },
-    "skill:database:abilities": {
+    "synhub:faction:crimson_dawn:armyCardBg": {
+      "fit": "16/9",
+      "heightPx": 140,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 48
+    },
+    "synhub:faction:black_sun:armyCardBg": {
+      "fit": "full",
+      "heightPx": 140,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 20
+    },
+    "synhub:faction:black_sun:fleetCardBg": {
+      "fit": "full",
+      "heightPx": 140,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 56
+    },
+    "synhub:faction:pyke:fleetCardBg": {
+      "fit": "custom",
+      "heightPx": 140,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 28
+    },
+    "synhub:faction:pyke:armyCardBg": {
+      "fit": "custom",
+      "heightPx": 140,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 74
+    },
+    "synhub:faction:zann:armyCardBg": {
+      "fit": "custom",
+      "heightPx": 140,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 20
+    },
+    "synhub:faction:zann:fleetCardBg": {
+      "fit": "custom",
+      "heightPx": 140,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 12
+    },
+    "synhub:faction:hutt:fleetCardBg": {
+      "fit": "custom",
+      "heightPx": 140,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 26
+    },
+    "synhub:faction:hutt:armyCardBg": {
+      "fit": "custom",
+      "heightPx": 140,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 68
+    },
+    "synf:faction:crimson_dawn:forces:fleet:hero": {
+      "fit": "full",
+      "heightPx": 380,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 90
+    },
+    "all_chron:all_chron_2_temple_fire": {
+      "fit": "full",
+      "heightPx": 440,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 50
+    },
+    "cd_chron:cd_chron_era_1": {
+      "fit": "16/9",
+      "heightPx": 440,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 18
+    },
+    "cd_chron:cd_chron_era_2": {
+      "fit": "16/9",
+      "heightPx": 440,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 28
+    },
+    "cd_chron:cd_chron_era_3": {
+      "fit": "3/4",
+      "heightPx": 440,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 52
+    },
+    "cd_chron:cd_chron_0_hero": {
+      "fit": "full",
+      "heightPx": 440,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 50
+    },
+    "syna:faction:crimson_dawn:forces:army:hero": {
+      "fit": "16/9",
+      "heightPx": 380,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 48
+    },
+    "bs_chron:bs_chron_era_1": {
+      "fit": "16/9",
+      "heightPx": 440,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 38
+    },
+    "bs_chron:bs_chron_era_3": {
+      "fit": "full",
+      "heightPx": 350,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 50
+    },
+    "bs_chron:bs_chron_era_4": {
+      "fit": "16/9",
+      "heightPx": 440,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 50
+    },
+    "bs_chron:bs_chron_era_2": {
+      "fit": "full",
+      "heightPx": 440,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 0
+    },
+    "syna:faction:black_sun:forces:army:hero": {
       "fit": "full",
       "heightPx": 360,
       "zoom": 100,
       "posX": 50,
       "posY": 50
     },
-    "skill:database:gear": {
+    "syna:faction:pyke:forces:army:hero": {
       "fit": "full",
-      "heightPx": 360,
+      "heightPx": 380,
       "zoom": 100,
       "posX": 50,
       "posY": 50
     },
-    "skill:database:conditions": {
-      "fit": "full",
-      "heightPx": 360,
+    "syna:faction:zann:forces:army:hero": {
+      "fit": "16/9",
+      "heightPx": 380,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 0
+    },
+    "synf:faction:zann:forces:fleet:hero": {
+      "fit": "16/9",
+      "heightPx": 380,
       "zoom": 100,
       "posX": 50,
       "posY": 50
     },
-    "s16:vehicles:veh_atdp": {
+    "pyke_chron:pyke_chron_0_hero": {
       "fit": "full",
-      "heightPx": 360,
+      "heightPx": 440,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 50
+    },
+    "bs_chron:bs_chron_0_hero": {
+      "fit": "16/9",
+      "heightPx": 440,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 8
+    },
+    "dossier:dossier:p_watto:portrait": {
+      "fit": "full",
+      "heightPx": 340,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 50
+    },
+    "cms_dossier:custom:comp_zira_porg:Порг Счастливчик": {
+      "fit": "9/16",
+      "heightPx": 260,
       "zoom": 100,
       "posX": 50,
       "posY": 50
@@ -10814,49 +11933,15 @@
   },
   "deletedSeedIds": [],
   "requestsConfig": {
-    "scriptUrl": "https://script.google.com/macros/s/AKfycbzE4LvMdwq0d1ibL94scJ0OwclfRnD-BiMmPKI4J9XRqkk-JruhaFLeVTJN8C6lE-m1/exec"
+    "scriptUrl": ""
   },
-  "customStarshipCategories": [
-    {
-      "id": "fighters",
-      "label": "Истребители и бомбардировщики",
-      "fullLabel": "Истребители и бомбардировщики (Доступные после первого квеста)",
-      "icon": "✈️",
-      "color": "#38bdf8",
-      "defaultTpl": "fighter"
-    },
-    {
-      "id": "transports",
-      "label": "Транспортники и челноки",
-      "fullLabel": "Транспортники и челноки",
-      "icon": "🚐",
-      "color": "#34d399",
-      "defaultTpl": "fighter"
-    },
-    {
-      "id": "corvettes",
-      "label": "Корветы, фрегаты и лёгкие крейсеры",
-      "fullLabel": "Корветы, фрегаты и лёгкие крейсеры",
-      "icon": "🛸",
-      "color": "#f59e0b",
-      "defaultTpl": "capital"
-    },
-    {
-      "id": "capitals",
-      "label": "Крейсеры и Линкоры",
-      "fullLabel": "Крейсеры и Линкоры",
-      "icon": "🚀",
-      "color": "#ef3b2d",
-      "defaultTpl": "capital"
-    }
-  ],
   "customStarshipsDb": [
     {
       "id": "ship_belbullab22",
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Тяжёлый истребитель «Белбуллаб 22»",
-      "photo": "img/Database/Spacecraft/Fighters and bombers/Heavy fighter “Belbullab 22”.jpg",
+      "photo": "",
       "description": "Тяжёлый истребитель Белбуллаб-22 разработки FOSA имел недостатки: большую массу, плохую манёвренность и неудачное расположение кабины. Слабая защита требовала постоянного контроля за задней полусферой, так как один выстрел мог привести к гибели.",
       "values": {
         "crew": "1 пилот",
@@ -10875,7 +11960,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Тяжёлый истребитель «NovaSword»",
-      "photo": "img/Database/Spacecraft/Fighters and bombers/Heavy fighter “NovaSword”.jpg",
+      "photo": "",
       "description": "Тяжёлый истребитель NovaSword получился весьма удачным аппаратом — он был хорошо защищён и вооружён, имел неплохую скорость и манёвренность как для аппарата своего класса.",
       "values": {
         "crew": "1 пилот, 1 пассажир.",
@@ -10894,7 +11979,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Истребитель «Поракс-38»",
-      "photo": "img/Database/Spacecraft/Fighters and bombers/Fighter “Porax-38”.jpg",
+      "photo": "",
       "description": "Данная модель обладает хорошей автономностью и, благодаря установленному мощному гипердвигателю, имела большую дальность полёта. P-38 имел простую, но достаточно надёжную конструкцию.",
       "values": {
         "crew": "1 пилот",
@@ -10913,7 +11998,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Истребитель-бомбардировщик «ARC-170»",
-      "photo": "img/Database/Spacecraft/Fighters and bombers/Fighter‑bomber “ARC-170”.jpg",
+      "photo": "",
       "description": "Истребитель-бомбардировщик ARC-170 был результатом совместной разработки корпораций Инком и Субпро. Он был разработан в начале Войны Клонов и начал поступать в республиканский флот в первый год войны, став первым многофункциональным истребителем в ВАР.",
       "values": {
         "crew": "3 (пилот, оператор вооружения, стрелок), 1 астромеханический дроид.",
@@ -10932,7 +12017,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "СИД Разведчик",
-      "photo": "img/Database/Spacecraft/Fighters and bombers/CID Scout.jpg",
+      "photo": "",
       "description": "СИД Разведчик заметно выделяется на их фоне своими размерами, формой корпуса и предназначением. СИДом его можно назвать только с большой натяжкой. От привычного дизайна остались только плоскости характерной формы и остекление кокпита. Во всём остальном, разведывательное судно имело мало общего со своими истребительными сородичами.",
       "values": {
         "crew": "3 (1 пилот), 2 (Десант)",
@@ -10951,7 +12036,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Ударный истребитель «Z-95»",
-      "photo": "img/Database/Spacecraft/Fighters and bombers/Strike fighter “Z-95”.jpg",
+      "photo": "",
       "description": "Морально и тактически устаревший истребитель, однако весьма популярный среди гражданских слоёв населения.",
       "values": {
         "crew": "1 пилот",
@@ -10970,7 +12055,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Истребитель «R-41 Звёздная гончая»",
-      "photo": "img/Database/Spacecraft/Fighters and bombers/Fighter “R-41 Star Hound”.jpg",
+      "photo": "",
       "description": "R-41 — довольно распространённый тяжёлый истребитель. Его можно часто встретить на вооружении как в высокоразвитых центральных секторах Галактики, так и в периферийных мирах Внешнего кольца. Невысокая цена, надёжность и неприхотливость в обслуживании сделали «Звёздную Гончую» любимцем среди пиратов и наёмников.",
       "values": {
         "crew": "1 пилот",
@@ -10989,7 +12074,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Тяжёлый истребитель-бомбардировщик «BTL-S3»",
-      "photo": "img/Database/Spacecraft/Fighters and bombers/Heavy fighter–bomber “BTL-S3”.jpg",
+      "photo": "",
       "description": "Тяжёлые истребители-бомбардировщики BTL-A4 и BTL-S3 были уменьшенной и облегчённой версией бомбардировщика BTL-B, активно использовавшегося во флоте Старой Республики во время Войны Клонов.",
       "values": {
         "crew": "2 (пилот и оператор вооружения) и 1 астромеханический дроид",
@@ -11008,7 +12093,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Истребитель «N-1»",
-      "photo": "img/Database/Spacecraft/Fighters and bombers/Fighter “N-1”.jpg",
+      "photo": "",
       "description": "Истребитель N-1 был разработан королевским конструкторским бюро без значительной иностранной поддержки, став истинным воплощением местной философии и искусства.",
       "values": {
         "crew": "1 пилот и 1 астродроид.",
@@ -11027,7 +12112,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Разведывательное судно E-9 «Исследователь»",
-      "photo": "img/Database/Spacecraft/Fighters and bombers/Reconnaissance vessel E-9 “Explorer”.jpg",
+      "photo": "",
       "description": "Судно E-9 «Исследователь» производства корпорации «Лоронар» предлагалось на рынке как перспективный разведывательный транспорт, для полноценного управления которым было достаточно всего лишь несколько членов экипажа.",
       "values": {
         "crew": "8 (1 пилот, 1 второй пилот и 2 стрелка), 4 (Десант)",
@@ -11046,7 +12131,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Разведывательное судно «JM-5K»",
-      "photo": "img/Database/Spacecraft/Fighters and bombers/Reconnaissance vessel “JM-5K”.jpg",
+      "photo": "",
       "description": "JM-5K использовались для дальней разведки, прокладки новых гиперкосмических маршрутов, картографирования недавно обнаруженных звёздных систем и других научно-исследовательских миссий.",
       "values": {
         "crew": "1 пилот, 1 пассажир",
@@ -11065,7 +12150,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Разведывательный корабль VT-49 «Дециматор»",
-      "photo": "img/Database/Spacecraft/Fighters and bombers/Reconnaissance ship VT-49 “Decimator”.jpg",
+      "photo": "",
       "description": "«Дециматор» — быстрый и очень манёвренный разведывательный корабль, используемый Империей для ближней и дальней разведки, патрулирования и рейдовых операций.",
       "values": {
         "crew": "4 (2 пилота, 2 стрелка), 6 (Десант)",
@@ -11084,7 +12169,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Патрульный корабль «Огневержец-31»",
-      "photo": "img/Database/Spacecraft/Fighters and bombers/Patrol ship “Firebrand-31”.jpg",
+      "photo": "",
       "description": "Предназначенный для перевозки пленников и внутрисистемного патрулирования, «Огневержец-31» представляет собой отлично настраиваемый корабль, ценимый как сотрудниками правоохранительных органов, так и охотниками за головами.",
       "values": {
         "crew": "1 (Пилот), 6 (Пассажиры)",
@@ -11103,7 +12188,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Лёгкий грузовой корабль «YT-1300»",
-      "photo": "img/Database/Spacecraft/Transports and shuttles/Light cargo ship “YT-1300”.jpg",
+      "photo": "",
       "description": "Один из самых успешных дизайнов грузовых кораблей Кореллианской машиностроительной корпорации.",
       "values": {
         "crew": "4 (2 пилота, 2 стрелка, минимум 1 пилот), 11 пассажиров.",
@@ -11122,7 +12207,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Лёгкое транспортное судно «G9»",
-      "photo": "img/Database/Spacecraft/Transports and shuttles/Light transport vessel “G9”.jpg",
+      "photo": "",
       "description": "Лёгкий транспортник G9 можно назвать «судном для малоимущих». Оно было создано кореллианской судостроительной корпорацией специально для мелких торговцев, только-только начинающих свой бизнес и ещё не успевших обзавестись приличным состоянием для приобретения более достойного звездолёта.",
       "values": {
         "crew": "4 (2 пилота и 2 бортмеханика, минимум 1 пилот), 6 (Десант)",
@@ -11141,7 +12226,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Лёгкий транспортник HWK-290 «Ястреб»",
-      "photo": "img/Database/Spacecraft/Transports and shuttles/Light transport aircraft HWK-290 “Hawk”.jpg",
+      "photo": "",
       "description": "Известная на всю галактику Кореллианская Инженерная Корпорация за несколько десятилетий до Войны Клонов создала лёгкие транспортные суда серии «Ястреб» (Hawk) в попытке упрочить свои позиции на рынке небольших быстроходных транспортных судов.",
       "values": {
         "crew": "2 (2 пилота, минимум 1 пилот), 6 (Десант)",
@@ -11160,7 +12245,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Средний грузовой транспорт «YZ-775»",
-      "photo": "img/Database/Spacecraft/Transports and shuttles/Medium cargo transport “YZ-775”.jpg",
+      "photo": "",
       "description": "Транспортник YZ-775 производства «Кореллианской Инженерной Корпорации» являлся, наверное, самым крупным из судов, который мог бы классифицироваться как лёгкое грузовое судно.",
       "values": {
         "crew": "8 (из них 3 стрелка, минимум 1 стрелок, 1 пилот), 14 (Десант)",
@@ -11179,7 +12264,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Транспортное судно типа «Барлоз»",
-      "photo": "img/Database/Spacecraft/Transports and shuttles/Transport vessel of the “Barloz” type.jpg",
+      "photo": "",
       "description": "Транспортные варианты «Барлозов» активно использовались торговцами во всей галактике. Чаще всего их можно было встретить в секторах Внешнего Кольца.",
       "values": {
         "crew": "2 (2 пилота, минимум 1 пилот), 4 (Десант)",
@@ -11198,7 +12283,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Среднее транспортное судно «HT-2200»",
-      "photo": "img/Database/Spacecraft/Transports and shuttles/Medium transport vessel “HT-2200”.jpg",
+      "photo": "",
       "description": "Достоинство HT-2200 — это хорошая вместительность трюмов. Четыре независимых грузовых отсека позволяли перевозить до 800 метрических тонн самых разнообразных грузов, что уже выгодно выделяло HT-2200 на фоне YT-1300, чья грузовместимость ограничивалась всего лишь 100 тоннами.",
       "values": {
         "crew": "4 (2 пилота, 1 бортинженер, 1 оператор вооружения и щитов, минимум 1 пилот), 8 (Десант)",
@@ -11217,7 +12302,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Транспорт «AEG-77»",
-      "photo": "img/Database/Spacecraft/Transports and shuttles/Transport “AEG-77”.jpg",
+      "photo": "",
       "description": "Лёгкий транспортник AEG-77, получивший прозвище «Виго», — это основа малотоннажного транспортного флота самой могущественной криминальной организации в Галактике — «Чёрного Солнца».",
       "values": {
         "crew": "8 (2 пилота, 6 стрелков, минимум 1 пилот), 6 (Десант)",
@@ -11236,7 +12321,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Транспортное судно «YV-929»",
-      "photo": "img/Database/Spacecraft/Transports and shuttles/Transport vessel “YV-929”.jpg",
+      "photo": "",
       "description": "Вооружённое транспортное судно модели YV-929 было одним из последних звездолётов серии YV, созданных корабелами «Кореллианской Инженерной Корпорации». В отличие от большинства кореллианских транспортных судов, сходивших с конвейера с минимальным вооружением, YV-929 изначально создавался как тяжеловооружённый транспортник, способный не только доставить груз в опасный регион, но и вести полноценный космический бой.",
       "values": {
         "crew": "4 (1 пилот, 3 стрелка), 6 (Десант)",
@@ -11255,7 +12340,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Канонерка «GAT-12»",
-      "photo": "img/Database/Spacecraft/Transports and shuttles/Gunboat “GAT-12”.jpg",
+      "photo": "",
       "description": "Многоцелевая канонерка GAT-12 — один из лучших малых кораблей имперского флота. Первая канонерка типа GAT-12 была запущена в серию в последние годы Старой Республики.",
       "values": {
         "crew": "5 (2 пилота, 1 локаторщик и 2 стрелка, минимум 1 пилот)",
@@ -11274,7 +12359,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Канонерка «X4»",
-      "photo": "img/Database/Spacecraft/Transports and shuttles/Gunboat “X4”.jpg",
+      "photo": "",
       "description": "Канонерка X4 — один из наиболее крупных и хорошо вооружённых военных кораблей, какие производила корпорация Инком.",
       "values": {
         "crew": "8 (2 пилота и 6 стрелков, минимум 1 пилот), 6 (Десант)",
@@ -11293,7 +12378,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Канонерка «Ye-4»",
-      "photo": "img/Database/Spacecraft/Transports and shuttles/Gunboat “Ye-4”.jpg",
+      "photo": "",
       "description": "Ye-4 обладает хорошей скоростью и манёвренностью, сравнимой с некоторыми моделями тяжёлых истребителей.",
       "values": {
         "crew": "8 (2 пилота и 6 стрелков, минимум 1 пилот), 6 (Десант)",
@@ -11312,7 +12397,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Челнок типа «Тета»",
-      "photo": "img/Database/Spacecraft/Transports and shuttles/“Theta”‑type shuttle.jpg",
+      "photo": "",
       "description": "Челноки типа «Тета» являются редким случаем удачного дизайна с большим модернизационным потенциалом, который, без значительных изменений, продержался на рынке более тысячи лет.",
       "values": {
         "crew": "5 (1 пилот, 4 члена экипажа), 16 (Десант)",
@@ -11331,7 +12416,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Челнок типа «Страж»",
-      "photo": "img/Database/Spacecraft/Transports and shuttles/“Guardian”‑type shuttle.jpg",
+      "photo": "",
       "description": "Десантный челнок типа «Страж» — основной малый десантный челнок Империи. Его конструкция основана на челноке типа «Лямбда». От своего предшественника сохранил общие концепции дизайна, складывающиеся крылья и модульность десантно-грузового отделения, позволяющего трансформировать машину под предстоящую задачу.",
       "values": {
         "crew": "5 (2 пилота и 3 стрелка, минимум 1 пилот), 85 (Десант), 66 (Единиц бронетехники)",
@@ -11350,7 +12435,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Челнок типа «Лямбда»",
-      "photo": "img/Database/Spacecraft/Transports and shuttles/“Lambda”‑type shuttle.jpg",
+      "photo": "",
       "description": "Челнок типа «Лямбда» — основной малый транспортный корабль в имперском флоте и многих проимперских правительствах.",
       "values": {
         "crew": "6 (2 пилота и 3 стрелка, минимум 1 пилот), 20 (Десант)",
@@ -11369,7 +12454,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Челнок типа «Каппа»",
-      "photo": "img/Database/Spacecraft/Transports and shuttles/“Kappa”‑type shuttle.jpg",
+      "photo": "",
       "description": "На момент создания «Каппа» могла по праву считаться десантным челноком нового поколения, повлекшей за собой появление целой плеяды десантно-высадочных средств, выполненных по схожей компоновке.",
       "values": {
         "crew": "4 (2 пилота и 2 стрелка, минимум 1 пилот), 40 (Десант), 4 (Единицы бронетехники)",
@@ -11388,7 +12473,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Десантно-абордажный челнок DX-9 типа «Дельта»",
-      "photo": "img/Database/Spacecraft/Transports and shuttles/DX‑9 assault and boarding shuttle, “Delta”‑type.jpg",
+      "photo": "",
       "description": "DX-9 — сравнительно немолодой десантно-абордажный челнок имперского флота. Первые модели «девятки» были приняты на вооружение флота в первые годы существования Галактической Империи.",
       "values": {
         "crew": "5 (2 пилота и 3 стрелка), 40 (Десант)",
@@ -11407,7 +12492,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Корвет типа «Мародёр»",
-      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Marauder-class corvette.jpg",
+      "photo": "",
       "description": "Корвет типа «Мародёр» был разработан для министерства юстиции Старой Республики. Мародёры должны были осуществлять патрулирование проблемных регионов и бороться с пиратами. Существует несколько вариантов модификации этого корвета.",
       "values": {
         "broadside": "Да",
@@ -11426,7 +12511,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Кореллианская канонерка «DP20»",
-      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Corellian gunboat “DP20”.jpg",
+      "photo": "",
       "description": "Канонерка DP20, хотя и основанная на дизайне корвета CR-90 — редкое исключение из этого правила, являясь сугубо военным проектом, не терпящим модульности, ослабляющей конструкцию.",
       "values": {
         "broadside": "Да",
@@ -11445,7 +12530,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Корвет «CR70»",
-      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Corvette “CR70”.jpg",
+      "photo": "",
       "description": "Данный корвет был создан и серийно строился за десятилетия до начала Войны Клонов и, к началу конфликта, уже считался устаревшей моделью, хотя и продолжал производиться в больших количествах.",
       "values": {
         "broadside": "Нет",
@@ -11464,7 +12549,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Корвет «CR90»",
-      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Corvette “CR90”.jpg",
+      "photo": "",
       "description": "Кореллианский корвет модели CR90 мог по праву считаться одним из лучших кораблей своего класса в последние десятилетия Старой Республики и во время Галактической Гражданской войны.",
       "values": {
         "broadside": "Нет",
@@ -11483,7 +12568,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Корвет CR90 тип «Убийца»",
-      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Corvette CR90 type “Killer”.jpg",
+      "photo": "",
       "description": "CR90 тип «Убийца» были лучше вооружены, бронированы и имели небольшой внутренний ангар, предназначенный для транспортировки шести небольших истребителей или бомбардировщиков.",
       "values": {
         "broadside": "Нет",
@@ -11502,7 +12587,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Патрульно-сторожевой корабль «IPV-1»",
-      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Patrol and patrol ship “IPV-1”.jpg",
+      "photo": "",
       "description": "IPV-1 — представитель многочисленного семейства имперских таможенных и патрульно-сторожевых кораблей, предназначенных для борьбы с пиратами, контрабандистами и прочими нарушителями закона, а также для охраны планетарных орбит и космических станций.",
       "values": {
         "broadside": "Нет",
@@ -11521,7 +12606,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Корвет типа «Крестоносец»",
-      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/The “Crusader”‑type corvette.jpg",
+      "photo": "",
       "description": "«Крестоносец» был создан через несколько лет после окончания Войны Клонов и предложен Галактической Империи на роль корвета малой дальности для усиления планетарных гарнизонов, обеспечения обороны планет и патрулирования звёздных систем.",
       "values": {
         "broadside": "Да",
@@ -11540,7 +12625,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Лёгкий крейсер типа «Гозанти»",
-      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Light cruiser-class “Gozanti”.jpg",
+      "photo": "",
       "description": "Крейсер, который уместнее относить к классу корветов, был создан Кореллианской Инженерной Корпорацией в поздний республиканский период.",
       "values": {
         "broadside": "Да",
@@ -11559,7 +12644,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Транспортное судно «GR-75»",
-      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Transport vessel “GR‑75”.jpg",
+      "photo": "",
       "description": "Первые средние транспортники модели GR-75 поступили в серийное производство и появились на рынке ещё во времена Старой Республики. Их с большим удовольствием приобретали как вольные торговцы, так и крупные транспортные компании, занимавшиеся перевозкой самых разнообразных грузов.",
       "values": {
         "broadside": "Нет",
@@ -11578,7 +12663,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Фрегат типа «Щедрость»",
-      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/A frigate of the “Generosity” class..jpg",
+      "photo": "",
       "description": "Фрегат типа «Щедрый» — универсальный корабль, разработанный и строившийся ещё до Войн Клонов. Морально устарел.",
       "values": {
         "broadside": "Да",
@@ -11597,7 +12682,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Ударный фрегат «Марк I»",
-      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Frigate Mark I.jpg",
+      "photo": "",
       "description": "Ударный фрегат Марк I — это модификация тяжёлого крейсера типа «Дредноут».",
       "values": {
         "broadside": "Да",
@@ -11616,7 +12701,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Ударный фрегат «Марк II»",
-      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Frigate Mark II.jpg",
+      "photo": "",
       "description": "Данный ударный фрегат, получивший обозначение модель 2 (mk II), является дальнейшим развитием проекта переделки старых тяжёлых крейсеров типа «Дредноут».",
       "values": {
         "broadside": "Да",
@@ -11635,7 +12720,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Фрегат «MC30c»",
-      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Frigate “MC30c”.jpg",
+      "photo": "",
       "description": "Фрегаты MC30c были основными и одними из самых крупных боевых кораблей оборонительного флота Мон Каламари, фрегаты MC30c уже основательно устарели.",
       "values": {
         "broadside": "Да",
@@ -11654,7 +12739,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Эскортный фрегат типа «Небулон-Б»",
-      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Escort frigate of the “Nebulon‑B” type.jpg",
+      "photo": "",
       "description": "Первые эскортные фрегаты вступили во флот Галактической Империи спустя несколько месяцев после окончания Войны Клонов.",
       "values": {
         "broadside": "Да",
@@ -11673,7 +12758,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Эскортный фрегат «Небулон-Б2»",
-      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Escort frigate “Nebulon‑B2”.jpg",
+      "photo": "",
       "description": "Эскортный фрегат «Небулон-Б», при всех явных достоинствах, имел и свои недостатки. Для защиты крупных конвоев была создана новая версия фрегата.",
       "values": {
         "broadside": "Да",
@@ -11692,7 +12777,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Фрегат типа «Улан»",
-      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Frigate of the “Ulan” type.jpg",
+      "photo": "",
       "description": "Впервые фрегат типа «Улан» появился на галактической арене в первые месяцы существования Галактической Империи.",
       "values": {
         "broadside": "Да",
@@ -11711,7 +12796,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Патрульный крейсер типа «Тартан»",
-      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Patrol cruiser of the “Tartan” type.jpg",
+      "photo": "",
       "description": "Лёгкий крейсер типа «Тартан» стал одним из первых патрульно-сторожевых кораблей, спроектированных и построенных в Империи, и первым антиистребительным кораблём нового флота.",
       "values": {
         "broadside": "Да",
@@ -11730,7 +12815,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Лёгкий крейсер типа «Страж 344»",
-      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Light cruiser of the “Stryzh 344” type.jpg",
+      "photo": "",
       "description": "Лёгкий крейсер типа «Страж» был великолепным кораблём для борьбы с пиратами, контрабандистами и мятежниками.",
       "values": {
         "broadside": "Да",
@@ -11749,7 +12834,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Лёгкий крейсер типа «Каррак»",
-      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Light cruiser of the “Karrack” class..jpg",
+      "photo": "",
       "description": "Лёгкий крейсер типа «Каррак» был разработан и вступил в строй республиканского флота ещё во времена Войны Клонов.",
       "values": {
         "broadside": "Да",
@@ -11768,7 +12853,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Лёгкий крейсер типа «Штык»",
-      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Легкий крейсер типа «Штык».jpg",
+      "photo": "",
       "description": "Лёгкий крейсер типа «Штык» был создан в первые годы существования Нового Порядка. Крейсер использовался Империей в мирах Среднего и Внешнего кольца для крейсерско-сторожевой службы.",
       "values": {
         "broadside": "Да",
@@ -11787,7 +12872,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Десантный корабль типа «Аккламатор»",
-      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Amphibious assault ship of the “Acclamator” class..jpg",
+      "photo": "",
       "description": "«Аккламаторы» были первыми транспортно-боевыми трансгалактическими кораблями за многие поколения.",
       "values": {
         "broadside": "Да",
@@ -11806,7 +12891,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Крейсер типа «Аккламатор-II»",
-      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Cruiser of the “Acclamator‑II” class..jpg",
+      "photo": "",
       "description": "«Аккламатор-II» был дальнейшим развитием десантного корабля, превратившись из средства доставки войск в оружие их огневой поддержки.",
       "values": {
         "broadside": "Да",
@@ -11825,7 +12910,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Эскортный авианесущий крейсер «Огонь Квазара»",
-      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Escort aircraft‑carrying cruiser “Fire of the Quasar”..jpg",
+      "photo": "",
       "description": "Первоначально «Квазары» создавались суллустианами как многоцелевые транспортные суда с возможностью быстрой и дешёвой модернизации путём установки на судно сменных грузовых модулей. Но этим звездолётам не суждено было вечно возить исключительно мирные грузы.",
       "values": {
         "broadside": "Нет",
@@ -11844,7 +12929,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Крейсер типа «Нова»",
-      "photo": "img/Database/Spacecraft/Cruisers and battleships/Nova-class cruiser.jpg",
+      "photo": "",
       "description": "",
       "values": {
         "broadside": "Да",
@@ -11863,7 +12948,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Тяжёлый крейсер типа «Дредноут»",
-      "photo": "img/Database/Spacecraft/Cruisers and battleships/Dreadnought-class heavy cruiser.jpg",
+      "photo": "",
       "description": "Тяжёлый крейсер типа «Дредноут» впервые сошёл со стапелей приблизительно в 60 г. ДБЯ. И... тотчас же вызвал серьёзный переполох в военных министерствах многих систем, военные корабли которых мгновенно устарели. Эти корабли не потеряли свой шарм и годы спустя.",
       "values": {
         "broadside": "Да",
@@ -11882,7 +12967,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Средний крейсер типа «Удар»",
-      "photo": "img/Database/Spacecraft/Cruisers and battleships/Medium cruiser of the “Strike” class.jpg",
+      "photo": "",
       "description": "Лоронарский средний крейсер типа «Удар» — частое явление во флоте Империи и её союзников.",
       "values": {
         "broadside": "Да",
@@ -11901,7 +12986,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Крейсер Мон Каламари МС-40a",
-      "photo": "img/Database/Spacecraft/Cruisers and battleships/Mon Calamari cruiser MC-40a.jpg",
+      "photo": "",
       "description": "Как и множество кораблей флота Мон Каламари, МС40а первоначально не являлся боевым кораблём и был разработан как лайнер (хотя и вооружённый) и транспортный корабль.",
       "values": {
         "broadside": "Да",
@@ -11920,7 +13005,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Ракетный крейсер типа «Залп»",
-      "photo": "img/Database/Spacecraft/Cruisers and battleships/Zalp.jpeg",
+      "photo": "",
       "description": "Крейсер считается весьма эффективным средством огневой поддержки крупных кораблей. Его пусковые установки накрывают вражеские корабли настоящим ракетным «ливнем».",
       "values": {
         "broadside": "Нет",
@@ -11939,7 +13024,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Крейсер-заградитель типа «Воспрещающий»",
-      "photo": "img/Fractions/Galactic Empire/Imperial Armed Forces/Imperial Starfleet/Battleships and Cruisers/The “Vospreshchayushchiy”‑class barrier cruiser.jpg",
+      "photo": "",
       "description": "Основным назначением крейсера было предотвращение ухода вражеских кораблей в гиперпространство во время инспекции, засады или сражения.",
       "values": {
         "broadside": "Да",
@@ -11958,7 +13043,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Тяжёлый крейсер типа «Мститель»",
-      "photo": "img/Database/Spacecraft/Cruisers and battleships/The “Avenger”-class heavy cruiser..jpg",
+      "photo": "",
       "description": "«Мстители» были большой редкостью в имперском флоте. Как правило, их использовали тогда, когда «под рукой» не было ИЗР или ПЗР, а огневой мощи малых кораблей не хватало для выполнения боевой задачи.",
       "values": {
         "broadside": "Да",
@@ -11977,7 +13062,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Звёздный Разрушитель типа «Победа-I»",
-      "photo": "img/Database/Spacecraft/Cruisers and battleships/The “Victory‑I”-class Star Destroyer..jpg",
+      "photo": "",
       "description": "Победа-I сошла со стапелей Рендили и вступила в строй незадолго до окончания Войны Клонов, в 19.6 г. ДБЯ. Реалии войны ежедневно требовали отправки в горнило войны всё новых и новых кораблей. Ещё до того, как на корабле обсохла краска, корабельные орудия новых линкоров начали вносить свой вклад в общую победу.",
       "values": {
         "broadside": "Да",
@@ -11996,7 +13081,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Звёздный Разрушитель тип «Победа-II»",
-      "photo": "img/Database/Spacecraft/Cruisers and battleships/The “Victory‑II”-class Star Destroyer..jpg",
+      "photo": "",
       "description": "«Победа-II» значительно быстрее своего предшественника, они входили в состав секторальных и ударных флотов и часто применялись для патрулирования опасных систем.",
       "values": {
         "broadside": "Да",
@@ -12015,7 +13100,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Звёздный Разрушитель типа «Гладиатор»",
-      "photo": "img/Database/Spacecraft/Cruisers and battleships/The “Gladiator”-class Star Destroyer..jpg",
+      "photo": "",
       "description": "«Гладиаторы», в первые годы Нового Порядка, символизировали имперский режим, осуществляя патрулирование в удалённых уголках Империи.",
       "values": {
         "broadside": "Да",
@@ -12034,7 +13119,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Хейпанский Боевой Дракон",
-      "photo": "img/Database/Spacecraft/Cruisers and battleships/The Hapan War Dragon.jpg",
+      "photo": "",
       "description": "Эти необычные и пёстро раскрашенные корабли — основа мощи флота Хейпанского Консорциума. Хейпанцы всегда серьёзно относились к охране своих границ, и этот корабль является наглядным тому подтверждением.",
       "values": {
         "broadside": "Да",
@@ -12053,7 +13138,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Звёздный Разрушитель типа «Венатор»",
-      "photo": "img/Database/Spacecraft/Cruisers and battleships/Star Destroyer of the Venator class.jpg",
+      "photo": "",
       "description": "Звёздный Разрушитель типа «Венатор», удачно совмещавший в себе функции ударного авианосца и линейного крейсера, он был больше авианосцем, чем линейным кораблём, дополняя пушки главного калибра своей многочисленной авиагруппой.",
       "values": {
         "broadside": "Да",
@@ -12072,7 +13157,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Звёздный Разрушитель типа Император-1 (ИЗР-1)",
-      "photo": "img/Database/Spacecraft/Cruisers and battleships/Star Destroyer of the Emperor-1 class (ISD-1).jpg",
+      "photo": "",
       "description": "Впервые звёздные разрушители были развёрнуты в секторах и системах, где применялись для ликвидации последствий Войн клонов, сокрушая любые признаки неповиновения. В то время это был один из крупнейших классов боевых кораблей в Республиканском флоте. Позже он стал главной опорой Имперского флота.",
       "values": {
         "broadside": "Да",
@@ -12091,7 +13176,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Тяжёлый крейсер МС-80 типа «Свобода»",
-      "photo": "img/Database/Spacecraft/Cruisers and battleships/Heavy cruiser MC-80 of the Freedom class.jpg",
+      "photo": "",
       "description": "Именно крейсеры МС80 стали основой флота Повстанцев в Гражданской войне. Только с появлением этих кораблей повстанцы получили шанс в противостоянии с непобедимыми ранее Звёздными Разрушителями.",
       "values": {
         "broadside": "Да",
@@ -12110,7 +13195,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Тяжёлый крейсер МС80 тип «Дом Один»",
-      "photo": "img/Database/Spacecraft/Cruisers and battleships/Heavy cruiser MC80 of the House One class.jpg",
+      "photo": "",
       "description": "МС80 тип «Дом Один» — ещё один корабль в многоликой серии тяжёлых крейсеров постройки Мон Каламари и самый редкий из них. Даже бывалые имперские флотоводцы, прошедшие множество боёв, редко видели их на своих тактических дисплеях.",
       "values": {
         "broadside": "Да",
@@ -12125,35 +13210,12 @@
       "customFields": []
     }
   ],
-  "customVehicleCategories": [
-    {
-      "id": "speeders",
-      "label": "Спидеры и мотоспидеры",
-      "shortLabel": "Спидеры и мотоспидеры",
-      "icon": "🏍️",
-      "color": "#38bdf8"
-    },
-    {
-      "id": "tanks",
-      "label": "Репульсорные, колёсные и гусеничные танки и бронемашины",
-      "shortLabel": "Танки и бронемашины",
-      "icon": "🛡️",
-      "color": "#f59e0b"
-    },
-    {
-      "id": "walkers",
-      "label": "Шагоходы",
-      "shortLabel": "Шагоходы",
-      "icon": "🦾",
-      "color": "#ef3b2d"
-    }
-  ],
   "customVehiclesDb": [
     {
       "id": "veh_ck6",
       "category": "speeders",
       "name": "Мотоспидер «СК-6»",
-      "photo": "img/Database/Planetary technology/Speeders and motor speeders/The “CK-6” speeder bike..jpg",
+      "photo": "",
       "description": "СК-6 был разработан специально для использования в специализированных климатических условиях, в данном случае для планет с холодным климатом.",
       "values": {
         "crew": "1",
@@ -12170,7 +13232,7 @@
       "id": "veh_barc",
       "category": "speeders",
       "name": "Мотоспидер «BARC»",
-      "photo": "img/Database/Planetary technology/Speeders and motor speeders/The “BARC” speeder bike..jpg",
+      "photo": "",
       "description": "Первоначально мотоспидер BARC создавался для республиканского спецназа с целью придания отрядам коммандос высокой мобильности при проведении разведки и рейдовых операций по тылам противника.",
       "values": {
         "crew": "1",
@@ -12187,7 +13249,7 @@
       "id": "veh_74z",
       "category": "speeders",
       "name": "Мотоспидер «74-Z»",
-      "photo": "img/Database/Planetary technology/Speeders and motor speeders/The “74-Z” speeder bike..jpg",
+      "photo": "",
       "description": "74-Z — один из наиболее распространённых военных мотоспидеров в Галактике со времён Войн Клонов.",
       "values": {
         "crew": "1 пилот, 1 пассажир",
@@ -12204,7 +13266,7 @@
       "id": "veh_x34",
       "category": "speeders",
       "name": "Спидер «X-34»",
-      "photo": "img/Database/Planetary technology/Speeders and motor speeders/The “X-34” speeder..jpg",
+      "photo": "",
       "description": "Простой и прочный спидер X-34 начал производиться корпорацией SoroSuub ещё до становления Империи и спустя десятилетия успел разойтись по галактике большим тиражом.",
       "values": {
         "crew": "1",
@@ -12221,7 +13283,7 @@
       "id": "veh_scout_rep",
       "category": "speeders",
       "name": "Лёгкий репульсорный спидер «Разведчик»",
-      "photo": "img/Fractions/Galactic Empire/Imperial Armed Forces/The Empire's ground forces/Technic/The Scout light repulsorlift speeder..jpg",
+      "photo": "",
       "description": "В годы ГГВ лёгкие репульсорные спидеры состояли на вооружении имперской армии и штурмового корпуса и использовались для патрулирования и разведки.",
       "values": {
         "crew": "2 (Пилот и Стрелок)",
@@ -12238,7 +13300,7 @@
       "id": "veh_msp100",
       "category": "speeders",
       "name": "Аэроспидер «MSP100»",
-      "photo": "img/Database/Planetary technology/Speeders and motor speeders/Aerspeeder “MSP100”.jpg",
+      "photo": "",
       "description": "На основе MSP80 была создана его улучшенная модель MSP100. Новый спидер был идеально приспособлен для проведения исследовательских экспедиций на небольшие расстояния и поисково-спасательных работ.",
       "values": {
         "crew": "3 (Пилот и два стрелка)",
@@ -12255,7 +13317,7 @@
       "id": "veh_isp",
       "category": "speeders",
       "name": "Спидер «ISP»",
-      "photo": "img/Database/Planetary technology/Speeders and motor speeders/Speeder “ISP”.jpg",
+      "photo": "",
       "description": "ISP стал массово появляться в войсках во второй половине Войны Клонов. Подобно другой военной технике тех времён, списанные, проданные и украденные ISP после Войны Клонов стали появляться на чёрном рынке, где их уже давно ждал покупатель.",
       "values": {
         "crew": "2 (Пилот и Стрелок)",
@@ -12272,7 +13334,7 @@
       "id": "veh_haet221",
       "category": "speeders",
       "name": "Высотный разведывательно-боевой спидер «HAET-221»",
-      "photo": "img/Database/Planetary technology/Speeders and motor speeders/High‑altitude reconnaissance and combat speeder “HAET‑221”.jpg",
+      "photo": "",
       "description": "HAET-221 — лёгкий разведывательно-боевой спидер-канонерка, состоявший на вооружении в Великой Армии Республики. После окончания Войны Клонов HAET-221, как и вся другая техника ВАР, достались «по наследству» Галактической Империи.",
       "values": {
         "crew": "1",
@@ -12289,7 +13351,7 @@
       "id": "veh_vwing_air",
       "category": "speeders",
       "name": "Атмосферный истребитель «V-Wing»",
-      "photo": "img/Database/Planetary technology/Speeders and motor speeders/Atmospheric fighter “V-Wing”.jpg",
+      "photo": "",
       "description": "Атмосферный истребитель V-Wing был разработан корпорацией «Слайн и Корпил» для замены устаревшего во флоте и армии Новой Республики спидера T-47, использовавшегося для атмосферных боёв с вражескими летательными аппаратами и осуществлявшего поддержку наземных сил.",
       "values": {
         "crew": "1",
@@ -12306,7 +13368,7 @@
       "id": "veh_scs19",
       "category": "speeders",
       "name": "Бронированный спидер «SCS-19»",
-      "photo": "img/Database/Planetary technology/Speeders and motor speeders/Armored speeder “SCS-19.jpeg",
+      "photo": "",
       "description": "Компания семейства Таггов занималась производством техники в самых разных сферах. Не обошли они вниманием и бронированные персональные транспортные средства. Столь же изящный, сколь и огромный, SCS-19 активно использовался знаменитостями, планетарными правителями, криминальными лордами и другими состоятельными лицами галактики.",
       "values": {
         "crew": "5 (1 пилот), 4 (Десант)",
@@ -12323,7 +13385,7 @@
       "id": "veh_aa5",
       "category": "speeders",
       "name": "Тяжёлый грузовой спидер «A-A5»",
-      "photo": "img/Database/Planetary technology/Speeders and motor speeders/Heavy cargo speeder “A-A5”.jpg",
+      "photo": "",
       "description": "A-A5 — очень распространённая модель грузовика в галактике, ставшая популярной благодаря своей надёжности и неприхотливости к условиям эксплуатации. Компания Trast запустила грузовик в производство задолго до Войны Клонов.",
       "values": {
         "crew": "3 (3 пилота, минимальный 1), 25 (Десант)",
@@ -12340,7 +13402,7 @@
       "id": "veh_arrow23",
       "category": "speeders",
       "name": "Транспортный спидер «Стрела-23»",
-      "photo": "img/Database/Planetary technology/Speeders and motor speeders/Transport speeder “Strela-23”.jpg",
+      "photo": "",
       "description": "Грузовой спидер Arrow-23 был разработан корпорацией Aratech и выпускался в больших количествах. Популярность спидера была обусловлена тем, что он мог быть легко модернизирован под текущие нужды.",
       "values": {
         "crew": "2 (Пилот, стрелок), 5 (Десант)",
@@ -12357,7 +13419,7 @@
       "id": "veh_aac1",
       "category": "speeders",
       "name": "Спидер-танк «AAC-1»",
-      "photo": "img/Database/Planetary technology/Speeders and motor speeders/Speeder tank “AAC-1”.jpg",
+      "photo": "",
       "description": "Этот вооружённый спидер, неоправданно названный танком, был разработан корпорацией SoroSuub и использовался рядом планетарных правительств.",
       "values": {
         "crew": "2 (Пилот, стрелок)",
@@ -12374,7 +13436,7 @@
       "id": "veh_t47",
       "category": "speeders",
       "name": "Военный спидер мятежников «T-47»",
-      "photo": "img/Database/Planetary technology/Speeders and motor speeders/Rebel military speeder “T-47”.jpg",
+      "photo": "",
       "description": "За неимением средств и производственных возможностей повстанцам часто приходилось использовать для военных нужд гражданскую технику, вооружая гражданские спидеры или повышая огневую мощь и броню полицейских спидеров. T-47 — одна из многих моделей спидеров, адаптированных повстанцами для военных нужд.",
       "values": {
         "crew": "2 (Пилот, стрелок)",
@@ -12391,7 +13453,7 @@
       "id": "veh_wlo5",
       "category": "speeders",
       "name": "Спидер-танк «WLO-5»",
-      "photo": "img/Database/Planetary technology/Speeders and motor speeders/Speeder tank “WLO-5”.jpg",
+      "photo": "",
       "description": "Спидер-танк WLO-5 — одна из многих бронемашин, доступных в свободной продаже в последние десятилетия существования Старой Республики.",
       "values": {
         "crew": "2 (Пилот, стрелок)",
@@ -12408,7 +13470,7 @@
       "id": "veh_atrt",
       "category": "speeders",
       "name": "Разведывательный шагоход «AT-RT»",
-      "photo": "img/Database/Planetary technology/Speeders and motor speeders/Reconnaissance walker “AT-RT”.jpg",
+      "photo": "",
       "description": "Шагоход AT-RT — лёгкая мобильная платформа, предназначенная для ведения ближней разведки, патрулирования, прикрытия флангов и рейдовых действий по позициям противника.",
       "values": {
         "crew": "1",
@@ -12425,7 +13487,7 @@
       "id": "veh_f9tz",
       "category": "speeders",
       "name": "Транспорт «F9-TZ»",
-      "photo": "img/Database/Planetary technology/Speeders and motor speeders/Transport “F9-TZ.jpeg",
+      "photo": "",
       "description": "F9-TZ — лёгкий военный лэндспидер, предназначенный для транспортировки солдат и грузов.",
       "values": {
         "crew": "2 (Пилот и командир), 40 (Десант)",
@@ -12442,7 +13504,7 @@
       "id": "veh_k79s80",
       "category": "tanks",
       "name": "Имперский пехотный транспорт «K79-S80»",
-      "photo": "img/Database/Planetary technology/Repulsor, wheeled, and tracked tanks and armored vehicles/Imperial infantry transport “K79-S80”.jpg",
+      "photo": "",
       "description": "Имперский пехотный транспорт или, сокращённо, ИПТ — многофункциональный тяжёлый бронетранспортёр, состоявший на вооружении имперской армии, штурмового корпуса и специальных служб.",
       "values": {
         "crew": "2 (Пилот, стрелок), 15 (Десант)",
@@ -12459,7 +13521,7 @@
       "id": "veh_mdu",
       "category": "tanks",
       "name": "Мобильная оборонительная платформа «MDU»",
-      "photo": "img/Database/Planetary technology/Repulsor, wheeled, and tracked tanks and armored vehicles/Mobile defensive platform “MDU.jpeg",
+      "photo": "",
       "description": "MDU — универсальная модульная репульсорная транспортно-боевая платформа, состоявшая на вооружении многих организаций и некоторых государств. Конструктивные особенности машины позволяли за короткий срок устанавливать на неё различные модули, как военного, так и двойного назначения, адаптируя MDU для выполнения предстоящей задачи.",
       "values": {
         "crew": "1 (Пилот, определённый экипаж на построенный модуль)",
@@ -12476,7 +13538,7 @@
       "id": "veh_px4",
       "category": "tanks",
       "name": "Командно-штабная машина «PX-4»",
-      "photo": "img/Fractions/Galactic Empire/Imperial Armed Forces/The Empire's ground forces/Technic/The PX-4 command and staff vehicle..jpg",
+      "photo": "",
       "description": "PX-4 — мобильный командный пункт. Именно на этих машинах ведут наблюдение и контроль за своими войсками имперские офицеры.",
       "values": {
         "crew": "3 (пилот, оператор электроники и стрелок), 7 (Десант)",
@@ -12493,7 +13555,7 @@
       "id": "veh_px10",
       "category": "tanks",
       "name": "Компактная штурмовая бронемашина «PX-10»",
-      "photo": "img/Database/Planetary technology/Repulsor, wheeled, and tracked tanks and armored vehicles/Compact assault armored vehicle “PX-10”.jpg",
+      "photo": "",
       "description": "КШМ — очень быстрая бронемашина, имевшая отличную манёвренность, управляемость и дававшая одному солдату огневую мощь стрелкового отделения.",
       "values": {
         "crew": "1",
@@ -12510,7 +13572,7 @@
       "id": "veh_heavy_tracker",
       "category": "tanks",
       "name": "Тяжёлый трекер",
-      "photo": "img/Database/Planetary technology/Repulsor, wheeled, and tracked tanks and armored vehicles/Heavy tracker.jpg",
+      "photo": "",
       "description": "Эта машина используется повстанцами для информационной поддержки войск и в качестве мобильного командного пункта.",
       "values": {
         "crew": "2 (Пилот, стрелок), 5 (Десант)",
@@ -12527,7 +13589,7 @@
       "id": "veh_freerunner",
       "category": "tanks",
       "name": "Фрираннер",
-      "photo": "img/Database/Planetary technology/Repulsor, wheeled, and tracked tanks and armored vehicles/Freerunner.jpg",
+      "photo": "",
       "description": "Фрираннер был разработан во время Войны Клонов и был предложен сперва республиканским, а затем и имперским войскам. В Галактической Империи не заинтересовались проектом, так как основной упор делали на развитие шагоходов и тяжёлых репульсорных танков.",
       "values": {
         "crew": "5 (2 пилота и 3 стрелка), 6 (Десант)",
@@ -12544,7 +13606,7 @@
       "id": "veh_mptl2a",
       "category": "tanks",
       "name": "Мобильная пусковая установка протонных торпед «MPTL-2a»",
-      "photo": "img/Fractions/Alliance for the Restoration of the Republic/Armed Forces of the Alliance/The Alliance's Ground Forces/Technic/Mobile proton torpedo launcher “MPTL-2a”.jpg",
+      "photo": "",
       "description": "MPTL-2a — улучшенный вариант мобильной пусковой установки залпового огня MPTL-2, использовавшейся с первых дней Галактической Гражданской войны.",
       "values": {
         "crew": "3 (Пилот, два стрелка) и 1 дроид-корректировщик L-38",
@@ -12561,7 +13623,7 @@
       "id": "veh_htt26",
       "category": "tanks",
       "name": "Тяжёлый пехотный транспорт «HTT-26»",
-      "photo": "img/Fractions/Alliance for the Restoration of the Republic/Armed Forces of the Alliance/The Alliance's Ground Forces/Technic/Heavy infantry transport “HTT-26”.jpg",
+      "photo": "",
       "description": "HTT-26 — разработка времён заката Старой Республики. Почти все локальные вооружённые силы и военизированные организации не заинтересовались этим военным транспортом.",
       "values": {
         "crew": "2 (Пилот, стрелок), 16 (Десант)",
@@ -12578,7 +13640,7 @@
       "id": "veh_tie_ap1",
       "category": "tanks",
       "name": "СИД-Мучитель «TIE ap-1»",
-      "photo": "img/Fractions/Galactic Empire/Imperial Armed Forces/The Empire's ground forces/Technic/TIE pilot “TIE ap-1”.jpg",
+      "photo": "",
       "description": "От СИД-Истребителя была главным образом позаимствована кабина и её внутренняя компоновка. Танк получился предельно простым и дешёвым в производстве, а освоиться с его управлением мог любой солдат буквально за несколько часов.",
       "values": {
         "crew": "1",
@@ -12595,7 +13657,7 @@
       "id": "veh_tx130s",
       "category": "tanks",
       "name": "Репульсорный танк TX-130S «Сабля»",
-      "photo": "img/Fractions/Alliance for the Restoration of the Republic/Armed Forces of the Alliance/The Alliance's Ground Forces/Technic/Repulsor tank TX-130S “Sabre”.jpg",
+      "photo": "",
       "description": "Лёгкий репульсорный танк TX-130 «Сабля», известный также как IFT-X, был основным лёгким танком Армии Клонов.",
       "values": {
         "crew": "2 (Пилот и Стрелок)",
@@ -12612,7 +13674,7 @@
       "id": "veh_2m_saber",
       "category": "tanks",
       "name": "Штурмовой танк типа «2-M Сабля»",
-      "photo": "img/Fractions/Galactic Empire/Imperial Armed Forces/The Empire's ground forces/Technic/Assault tank type “2-M Sabre”.jpg",
+      "photo": "",
       "description": "Танк 2-M «Сабля» был разработан и запущен в производство вскоре после Войны Клонов для замены устаревших к тому моменту танков TX-130S и TX-130T.",
       "values": {
         "crew": "2 (Пилот и Стрелок)",
@@ -12629,7 +13691,7 @@
       "id": "veh_1l",
       "category": "tanks",
       "name": "Лёгкий имперский репульсорный танк «1-L»",
-      "photo": "img/Fractions/Galactic Empire/Imperial Armed Forces/The Empire's ground forces/Technic/Light Imperial repulsor tank “1-L”.jpg",
+      "photo": "",
       "description": "Сразу стоит сказать, что лёгким танк был только по вооружению и общей массе. Бронирование 1-L ничем не уступало броне тяжёлых танков 1-H и S-1, из-за чего данная машина обладала неплохой живучестью на поле боя.",
       "values": {
         "crew": "2 (Пилот и Стрелок)",
@@ -12646,7 +13708,7 @@
       "id": "veh_1m",
       "category": "tanks",
       "name": "Средний имперский репульсорный танк «1-M»",
-      "photo": "img/Fractions/Galactic Empire/Imperial Armed Forces/The Empire's ground forces/Technic/Medium Imperial repulsor tank “1-M”.jpg",
+      "photo": "",
       "description": "От лёгких и тяжёлых танков «убриккианской серии» 1-M отличался только составом вооружения и стоимостью. Шасси, бронирование и габариты танка были такими же, как и у других машин, созданных компанией «Убриккианский Транспорт».",
       "values": {
         "crew": "3 (Пилот и 2 Стрелка)",
@@ -12663,7 +13725,7 @@
       "id": "veh_1h",
       "category": "tanks",
       "name": "Тяжёлый имперский репульсорный танк «1-H»",
-      "photo": "img/Fractions/Galactic Empire/Imperial Armed Forces/The Empire's ground forces/Technic/Heavy Imperial repulsor tank “1-H”.jpg",
+      "photo": "",
       "description": "Этот тяжёлый репульсорный танк был одним из наиболее распространённых тяжёлых танков имперской армии, соседствуя в этой тактической нише с тяжёлым танком S-1.",
       "values": {
         "crew": "5 (Пилот и 4 Стрелка)",
@@ -12680,7 +13742,7 @@
       "id": "veh_rx200",
       "category": "tanks",
       "name": "Штурмовой танк типа «RX-200»",
-      "photo": "img/Fractions/Galactic Empire/Imperial Armed Forces/The Empire's ground forces/Technic/Assault tank of the “RX-200” type..jpg",
+      "photo": "",
       "description": "Танк 2-M «Сабля» был разработан и запущен в производство вскоре после Войны Клонов для замены устаревших к тому моменту танков TX-130S и TX-130T.",
       "values": {
         "crew": "2 (Пилот и Стрелок)",
@@ -12697,7 +13759,7 @@
       "id": "veh_s1_firehawk",
       "category": "tanks",
       "name": "Тяжёлый танк S-1 «Файрхок»",
-      "photo": "img/Fractions/Galactic Empire/Imperial Armed Forces/The Empire's ground forces/Technic/Heavy tank S-1 “Firehawk”..jpg",
+      "photo": "",
       "description": "S-1 — основной репульсорный танк имперской армии, который по своей подвижности и огневой мощи не уступал шагоходам AT-ST и созданным на его базе модификациям.",
       "values": {
         "crew": "5 (командир танка, стрелок-наводчик главного орудия, стрелок-наводчик бластерной пушки, пилот, радист)",
@@ -12714,7 +13776,7 @@
       "id": "veh_t2b",
       "category": "tanks",
       "name": "Репульсорный танк «T2-B»",
-      "photo": "img/Fractions/Alliance for the Restoration of the Republic/Armed Forces of the Alliance/The Alliance's Ground Forces/Technic/Repulsor tank “T2-B”.jpg",
+      "photo": "",
       "description": "При отсутствии на поле боя имперской техники или средств противотанковой обороны танки T2-B становятся настоящей грозой пехоты. Но так как танк имеет только лёгкое вооружение, любая имперская бронемашина становится для него смертельным противником, совладать с которым нет никаких шансов.",
       "values": {
         "crew": "3 (Пилот, Стрелок, Командир Танка)",
@@ -12731,7 +13793,7 @@
       "id": "veh_utat",
       "category": "tanks",
       "name": "Военно-транспортное штурмовое средство «UT-AT»",
-      "photo": "img/Database/Planetary technology/Repulsor, wheeled, and tracked tanks and armored vehicles/Military transport assault vehicle “UT-AT”.jpg",
+      "photo": "",
       "description": "Хотя танк был хорошо бронирован и обладал неплохой боевой живучестью, его ходовая часть была не очень надёжной.",
       "values": {
         "crew": "6 (пилот, оператор основного вооружения и 4 стрелка), 20 (Десант)",
@@ -12748,7 +13810,7 @@
       "id": "veh_t4b",
       "category": "tanks",
       "name": "Тяжёлый танк «T4-B»",
-      "photo": "img/Fractions/Alliance for the Restoration of the Republic/Armed Forces of the Alliance/The Alliance's Ground Forces/Technic/Heavy tank “T4-B”.jpg",
+      "photo": "",
       "description": "Этот хорошо вооружённый и неплохо бронированный танк был одной из лучших бронемашин на вооружении Альянса. Мощности его лазерных пушек было вполне достаточно для пробития брони большинства типов имперской бронетехники, а наличие ракет позволяло эффективно подавлять огневые точки и опорные пункты имперцев на большом расстоянии.",
       "values": {
         "crew": "3 (Пилот, Стрелок и командир Танка)",
@@ -12765,7 +13827,7 @@
       "id": "veh_t1b",
       "category": "tanks",
       "name": "Репульсорный танк «T1-B»",
-      "photo": "img/Fractions/Alliance for the Restoration of the Republic/Armed Forces of the Alliance/The Alliance's Ground Forces/Technic/Repulsor tank “T1-B”.jpg",
+      "photo": "",
       "description": "Танк обладал хорошей скоростью и великолепной проходимостью, что было особенно важно для повстанцев, часто создававших свои базы в труднопроходимой местности. Танк не мог похвастаться толстой и прочной бронёй. Её пробивали даже маломощные пушки шагоходов AT-ST.",
       "values": {
         "crew": "4 (2 пилота, 2 стрелка)",
@@ -12782,7 +13844,7 @@
       "id": "veh_jugg_a5",
       "category": "tanks",
       "name": "Тяжёлый штурмовой бронеавтомобиль «Джаггернаут» A5",
-      "photo": "img/Database/Planetary technology/Repulsor, wheeled, and tracked tanks and armored vehicles/Heavy assault armored car “Juggernaut” A5.jpg",
+      "photo": "",
       "description": "«Джаггернаут» A5, получивший среди солдат прозвище «катящийся брусок», был создан в последние десятилетия Старой Республики и являлся глубокой модернизацией предыдущей модели серии — «Джаггернаута» A4.",
       "values": {
         "crew": "7 (Пилот, командир, 5 стрелков), 50 (Десант)",
@@ -12799,7 +13861,7 @@
       "id": "veh_jugg_a6",
       "category": "tanks",
       "name": "Тяжёлый штурмовой бронеавтомобиль «Джаггернаут A6»",
-      "photo": "img/Database/Planetary technology/Repulsor, wheeled, and tracked tanks and armored vehicles/Heavy assault armored car “Juggernaut A6”.jpg",
+      "photo": "",
       "description": "Полноприводный тяжёлый штурмовой бронеавтомобиль «Джаггернаут» A6 был крупнейшим представителем бронемашин семейства «Джаггернаут» и одной из самых огромных боевых машин на вооружении Великой Армии Республики в годы Войны Клонов.",
       "values": {
         "crew": "20 (из них 8 стрелков), 300 (Десант)",
@@ -12816,7 +13878,7 @@
       "id": "veh_canderous",
       "category": "tanks",
       "name": "Штурмовой танк типа «Кандерос»",
-      "photo": "img/Database/Planetary technology/Repulsor, wheeled, and tracked tanks and armored vehicles/Assault tank of the “Canderos.jpeg",
+      "photo": "",
       "description": "Танк тихоходен, но хорошо защищён и тяжело вооружён. Его броня не уступает броне имперских шагоходов, а мощности двух лазерных пушек и ракет достаточно, чтобы пробить броню большинства имперской бронетехники.",
       "values": {
         "crew": "3 (Пилот, Стрелок и командир)",
@@ -12833,7 +13895,7 @@
       "id": "veh_mrp",
       "category": "tanks",
       "name": "Мобильная ракетная платформа",
-      "photo": "img/Database/Planetary technology/Repulsor, wheeled, and tracked tanks and armored vehicles/Mobile missile platform.jpeg",
+      "photo": "",
       "description": "МРП была универсальной машиной, способной поражать как наземные, так и воздушные цели.",
       "values": {
         "crew": "3 (Пилот, Стрелок и командир)",
@@ -12850,7 +13912,7 @@
       "id": "veh_atpt",
       "category": "walkers",
       "name": "Лёгкий боевой шагоход «AT-PT»",
-      "photo": "img/Database/Planetary technology/Walkers/Lightweight combat walker “AT-PT”.jpg",
+      "photo": "",
       "description": "Первые экспериментальные модели шагохода появились за несколько десятилетий до Войны Клонов. Тогда же начался и первый этап серийного производства.",
       "values": {
         "crew": "1",
@@ -12867,7 +13929,7 @@
       "id": "veh_atap",
       "category": "walkers",
       "name": "Вездеходная Штурмовая Платформа «AT-AP»",
-      "photo": "img/Database/Planetary technology/Walkers/All‑terrain Assault Platform “AT-AP”.jpg",
+      "photo": "",
       "description": "Появлению AT-AP в немалой степени способствовала успешность применения AT-PT — первого полноценного двуногого боевого шагохода ВАР. Собственно, AT-AP можно справедливо считать увеличенным «родственником» AT-PT.",
       "values": {
         "crew": "3 (1 пилот, 2 стрелка)",
@@ -12884,7 +13946,7 @@
       "id": "veh_atte",
       "category": "walkers",
       "name": "Тяжёлый шагоход «AT-TE»",
-      "photo": "img/Database/Planetary technology/Walkers/Heavy walker “AT-TE”.jpg",
+      "photo": "",
       "description": "После триумфального завершения Войны Клонов и преобразования Старой Республики в Галактическую Империю танки AT-TE продолжали состоять на вооружении новых вооружённых сил.",
       "values": {
         "crew": "7 (пилот, наводчик-координатор и 5 стрелков), 20 (Десант)",
@@ -12901,7 +13963,7 @@
       "id": "veh_atot",
       "category": "walkers",
       "name": "Вездеходный открытый транспорт «AT-OT»",
-      "photo": "img/Database/Planetary technology/Walkers/All‑terrain open transport “AT-OT”.jpg",
+      "photo": "",
       "description": "Необходимость создания транспортного варианта шагохода, не уступающего по проходимости военным моделям, привела Куат к разработке и AT-OT.",
       "values": {
         "crew": "1 (Пилот), 34 (Десант)",
@@ -12918,7 +13980,7 @@
       "id": "veh_atdp",
       "category": "walkers",
       "name": "Вездеходная оборонительная платформа «AT-DP»",
-      "photo": "img/Database/Planetary technology/Walkers/All‑terrain defensive platform “AT-DP”.jpg",
+      "photo": "",
       "description": "После триумфального завершения Войны Клонов и преобразования Старой Республики в Галактическую Империю шагоходы продолжали состоять на вооружении новых вооружённых сил.",
       "values": {
         "crew": "2 (пилот и стрелок)",
@@ -12935,7 +13997,7 @@
       "id": "veh_atst",
       "category": "walkers",
       "name": "Вездеходный разведывательный транспорт «AT-ST»",
-      "photo": "img/Database/Planetary technology/Walkers/All‑terrain reconnaissance transport “AT‑ST”.jpg",
+      "photo": "",
       "description": "AT-ST — боевая машина Империи, созданная для проведения разведки боем, ближней разведки, патрулирования периметра базы и усиления атакующих порядков пехоты и тяжёлой техники (танков и тяжёлых шагоходов AT-AT).",
       "values": {
         "crew": "2 (пилот и стрелок)",
@@ -12952,7 +14014,7 @@
       "id": "veh_ataa",
       "category": "walkers",
       "name": "Вездеходная войсковая система ПВО «AT-AA»",
-      "photo": "img/Database/Planetary technology/Walkers/All‑terrain military air defence system “AT‑AA”.jpg",
+      "photo": "",
       "description": "AT-AA — основной самоходный зенитно-ракетный комплекс имперской армии и штурмового корпуса, предназначенный для прикрытия подразделений на марше, в наступлении и обороне.",
       "values": {
         "crew": "3 (пилот и два оператора ЗРК)",
@@ -12969,7 +14031,7 @@
       "id": "veh_atat",
       "category": "walkers",
       "name": "Вездеходный бронированный транспорт «AT-AT»",
-      "photo": "img/Database/Planetary technology/Walkers/All‑terrain armoured transport “AT‑AT”.jpg",
+      "photo": "",
       "description": "Всеповерхностный транспорт AT-AT вполне заслуженно является одним из символов Империи и Нового Порядка. Появившись во времена великой войны, ранний вариант AT-AT не сумел заменить более распространённые и оправдавшие себя в боях Джаггернауты A-5 и A-6 и шагоходы AT-TE.",
       "values": {
         "crew": "3 (Пилот, Стрелок и командир экипажа)",
@@ -12986,7 +14048,7 @@
       "id": "veh_spha",
       "category": "walkers",
       "name": "Самоходная тяжёлая артиллерия «SPHA»",
-      "photo": "img/Database/Planetary technology/Walkers/Self‑propelled heavy artillery “SPHA”.jpg",
+      "photo": "",
       "description": "САУ SPHA была спроектирована инженерами «Ротаны» — дочерней компании корпорации Kuat Drive Yards — по заказу каминоанцев, создававших для Республики Армию Клонов.",
       "values": {
         "crew": "25, 30 (Десант)",
@@ -13003,7 +14065,7 @@
       "id": "veh_spma",
       "category": "walkers",
       "name": "Самоходная артиллерийская установка «SPMA»",
-      "photo": "img/Database/Planetary technology/Walkers/Self‑propelled artillery unit “SPMA”.jpg",
+      "photo": "",
       "description": "Самоходная артиллерийская установка SPMA была уменьшенным вариантом самоходки SPHA, использовавшейся Великой Армией Республики в Войне Клонов. Основным недостатком SPHA были её поистине титанические размеры, затруднявшие доставку самоходок к месту боя и оперативную их переброску в пределах самой планеты.",
       "values": {
         "crew": "10",
