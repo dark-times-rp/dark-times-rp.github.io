@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-19T20:09:46.255Z",
-  "cacheBust": "vtqb6oa",
+  "updatedAt": "2026-12-19T20:42:38.249Z",
+  "cacheBust": "vtqb872",
   "pages": {
     "dossier:p_yanis_montana": {
       "widthMode": "extended",
@@ -1005,7 +1005,32 @@
       "bannerPosX": 50,
       "bannerPosY": 50,
       "blocks": [],
-      "history": [],
+      "history": [
+        {
+          "savedAt": "2026-12-19T20:42:38.249Z",
+          "reason": "Публикация на GitHub",
+          "title": "",
+          "subtitle": "",
+          "widthMode": "auto",
+          "customWidthPx": 920,
+          "theme": "auto",
+          "placement": "auto",
+          "bannerImage": "",
+          "bannerFit": "full",
+          "bannerHeightPx": 260,
+          "bannerZoom": 100,
+          "bannerPosX": 50,
+          "bannerPosY": 50,
+          "blocks": [],
+          "sectionOrder": [],
+          "hiddenSections": [],
+          "navItemOrder": {},
+          "hiddenNavItems": [],
+          "navItemLabels": {},
+          "textOverrides": {},
+          "imageOverrides": {}
+        }
+      ],
       "sectionOrder": [],
       "hiddenSections": [],
       "navItemOrder": {},
@@ -11907,7 +11932,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Крейсер-заградитель типа «Воспрещающий»",
-      "photo": "img/Database/Spacecraft/Cruisers and battleships/The “Reproachful”-class interceptor cruiser..jpg",
+      "photo": "img/Fractions/Galactic Empire/Imperial Armed Forces/Imperial Starfleet/Battleships and Cruisers/The “Vospreshchayushchiy”‑class barrier cruiser.jpg",
       "description": "Основным назначением крейсера было предотвращение ухода вражеских кораблей в гиперпространство во время инспекции, засады или сражения.",
       "values": {
         "broadside": "Да",
@@ -12410,7 +12435,7 @@
       "id": "veh_k79s80",
       "category": "tanks",
       "name": "Имперский пехотный транспорт «K79-S80»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Repulsor, wheeled, and tracked tanks and armored vehicles/Imperial infantry transport “K79-S80”.jpg",
       "description": "Имперский пехотный транспорт или, сокращённо, ИПТ — многофункциональный тяжёлый бронетранспортёр, состоявший на вооружении имперской армии, штурмового корпуса и специальных служб.",
       "values": {
         "crew": "2 (Пилот, стрелок), 15 (Десант)",
@@ -12427,7 +12452,7 @@
       "id": "veh_mdu",
       "category": "tanks",
       "name": "Мобильная оборонительная платформа «MDU»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Repulsor, wheeled, and tracked tanks and armored vehicles/Mobile defensive platform “MDU.jpeg",
       "description": "MDU — универсальная модульная репульсорная транспортно-боевая платформа, состоявшая на вооружении многих организаций и некоторых государств. Конструктивные особенности машины позволяли за короткий срок устанавливать на неё различные модули, как военного, так и двойного назначения, адаптируя MDU для выполнения предстоящей задачи.",
       "values": {
         "crew": "1 (Пилот, определённый экипаж на построенный модуль)",
@@ -12444,7 +12469,7 @@
       "id": "veh_px4",
       "category": "tanks",
       "name": "Командно-штабная машина «PX-4»",
-      "photo": "",
+      "photo": "img/Fractions/Galactic Empire/Imperial Armed Forces/The Empire's ground forces/Technic/The PX-4 command and staff vehicle..jpg",
       "description": "PX-4 — мобильный командный пункт. Именно на этих машинах ведут наблюдение и контроль за своими войсками имперские офицеры.",
       "values": {
         "crew": "3 (пилот, оператор электроники и стрелок), 7 (Десант)",
@@ -12461,7 +12486,7 @@
       "id": "veh_px10",
       "category": "tanks",
       "name": "Компактная штурмовая бронемашина «PX-10»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Repulsor, wheeled, and tracked tanks and armored vehicles/Compact assault armored vehicle “PX-10”.jpg",
       "description": "КШМ — очень быстрая бронемашина, имевшая отличную манёвренность, управляемость и дававшая одному солдату огневую мощь стрелкового отделения.",
       "values": {
         "crew": "1",
@@ -12478,7 +12503,7 @@
       "id": "veh_heavy_tracker",
       "category": "tanks",
       "name": "Тяжёлый трекер",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Repulsor, wheeled, and tracked tanks and armored vehicles/Heavy tracker.jpg",
       "description": "Эта машина используется повстанцами для информационной поддержки войск и в качестве мобильного командного пункта.",
       "values": {
         "crew": "2 (Пилот, стрелок), 5 (Десант)",
@@ -12495,7 +12520,7 @@
       "id": "veh_freerunner",
       "category": "tanks",
       "name": "Фрираннер",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Repulsor, wheeled, and tracked tanks and armored vehicles/Freerunner.jpg",
       "description": "Фрираннер был разработан во время Войны Клонов и был предложен сперва республиканским, а затем и имперским войскам. В Галактической Империи не заинтересовались проектом, так как основной упор делали на развитие шагоходов и тяжёлых репульсорных танков.",
       "values": {
         "crew": "5 (2 пилота и 3 стрелка), 6 (Десант)",
@@ -12512,7 +12537,7 @@
       "id": "veh_mptl2a",
       "category": "tanks",
       "name": "Мобильная пусковая установка протонных торпед «MPTL-2a»",
-      "photo": "",
+      "photo": "img/Fractions/Alliance for the Restoration of the Republic/Armed Forces of the Alliance/The Alliance's Ground Forces/Technic/Mobile proton torpedo launcher “MPTL-2a”.jpg",
       "description": "MPTL-2a — улучшенный вариант мобильной пусковой установки залпового огня MPTL-2, использовавшейся с первых дней Галактической Гражданской войны.",
       "values": {
         "crew": "3 (Пилот, два стрелка) и 1 дроид-корректировщик L-38",
@@ -12529,7 +12554,7 @@
       "id": "veh_htt26",
       "category": "tanks",
       "name": "Тяжёлый пехотный транспорт «HTT-26»",
-      "photo": "",
+      "photo": "img/Fractions/Alliance for the Restoration of the Republic/Armed Forces of the Alliance/The Alliance's Ground Forces/Technic/Heavy infantry transport “HTT-26”.jpg",
       "description": "HTT-26 — разработка времён заката Старой Республики. Почти все локальные вооружённые силы и военизированные организации не заинтересовались этим военным транспортом.",
       "values": {
         "crew": "2 (Пилот, стрелок), 16 (Десант)",
@@ -12546,7 +12571,7 @@
       "id": "veh_tie_ap1",
       "category": "tanks",
       "name": "СИД-Мучитель «TIE ap-1»",
-      "photo": "",
+      "photo": "img/Fractions/Galactic Empire/Imperial Armed Forces/The Empire's ground forces/Technic/TIE pilot “TIE ap-1”.jpg",
       "description": "От СИД-Истребителя была главным образом позаимствована кабина и её внутренняя компоновка. Танк получился предельно простым и дешёвым в производстве, а освоиться с его управлением мог любой солдат буквально за несколько часов.",
       "values": {
         "crew": "1",
@@ -12563,7 +12588,7 @@
       "id": "veh_tx130s",
       "category": "tanks",
       "name": "Репульсорный танк TX-130S «Сабля»",
-      "photo": "",
+      "photo": "img/Fractions/Alliance for the Restoration of the Republic/Armed Forces of the Alliance/The Alliance's Ground Forces/Technic/Repulsor tank TX-130S “Sabre”.jpg",
       "description": "Лёгкий репульсорный танк TX-130 «Сабля», известный также как IFT-X, был основным лёгким танком Армии Клонов.",
       "values": {
         "crew": "2 (Пилот и Стрелок)",
@@ -12580,7 +12605,7 @@
       "id": "veh_2m_saber",
       "category": "tanks",
       "name": "Штурмовой танк типа «2-M Сабля»",
-      "photo": "",
+      "photo": "img/Fractions/Galactic Empire/Imperial Armed Forces/The Empire's ground forces/Technic/Assault tank type “2-M Sabre”.jpg",
       "description": "Танк 2-M «Сабля» был разработан и запущен в производство вскоре после Войны Клонов для замены устаревших к тому моменту танков TX-130S и TX-130T.",
       "values": {
         "crew": "2 (Пилот и Стрелок)",
@@ -12597,7 +12622,7 @@
       "id": "veh_1l",
       "category": "tanks",
       "name": "Лёгкий имперский репульсорный танк «1-L»",
-      "photo": "",
+      "photo": "img/Fractions/Galactic Empire/Imperial Armed Forces/The Empire's ground forces/Technic/Light Imperial repulsor tank “1-L”.jpg",
       "description": "Сразу стоит сказать, что лёгким танк был только по вооружению и общей массе. Бронирование 1-L ничем не уступало броне тяжёлых танков 1-H и S-1, из-за чего данная машина обладала неплохой живучестью на поле боя.",
       "values": {
         "crew": "2 (Пилот и Стрелок)",
@@ -12614,7 +12639,7 @@
       "id": "veh_1m",
       "category": "tanks",
       "name": "Средний имперский репульсорный танк «1-M»",
-      "photo": "",
+      "photo": "img/Fractions/Galactic Empire/Imperial Armed Forces/The Empire's ground forces/Technic/Medium Imperial repulsor tank “1-M”.jpg",
       "description": "От лёгких и тяжёлых танков «убриккианской серии» 1-M отличался только составом вооружения и стоимостью. Шасси, бронирование и габариты танка были такими же, как и у других машин, созданных компанией «Убриккианский Транспорт».",
       "values": {
         "crew": "3 (Пилот и 2 Стрелка)",
@@ -12631,7 +12656,7 @@
       "id": "veh_1h",
       "category": "tanks",
       "name": "Тяжёлый имперский репульсорный танк «1-H»",
-      "photo": "",
+      "photo": "img/Fractions/Galactic Empire/Imperial Armed Forces/The Empire's ground forces/Technic/Heavy Imperial repulsor tank “1-H”.jpg",
       "description": "Этот тяжёлый репульсорный танк был одним из наиболее распространённых тяжёлых танков имперской армии, соседствуя в этой тактической нише с тяжёлым танком S-1.",
       "values": {
         "crew": "5 (Пилот и 4 Стрелка)",
@@ -12648,7 +12673,7 @@
       "id": "veh_rx200",
       "category": "tanks",
       "name": "Штурмовой танк типа «RX-200»",
-      "photo": "",
+      "photo": "img/Fractions/Galactic Empire/Imperial Armed Forces/The Empire's ground forces/Technic/Assault tank of the “RX-200” type..jpg",
       "description": "Танк 2-M «Сабля» был разработан и запущен в производство вскоре после Войны Клонов для замены устаревших к тому моменту танков TX-130S и TX-130T.",
       "values": {
         "crew": "2 (Пилот и Стрелок)",
@@ -12665,7 +12690,7 @@
       "id": "veh_s1_firehawk",
       "category": "tanks",
       "name": "Тяжёлый танк S-1 «Файрхок»",
-      "photo": "",
+      "photo": "img/Fractions/Galactic Empire/Imperial Armed Forces/The Empire's ground forces/Technic/Heavy tank S-1 “Firehawk”..jpg",
       "description": "S-1 — основной репульсорный танк имперской армии, который по своей подвижности и огневой мощи не уступал шагоходам AT-ST и созданным на его базе модификациям.",
       "values": {
         "crew": "5 (командир танка, стрелок-наводчик главного орудия, стрелок-наводчик бластерной пушки, пилот, радист)",
@@ -12682,7 +12707,7 @@
       "id": "veh_t2b",
       "category": "tanks",
       "name": "Репульсорный танк «T2-B»",
-      "photo": "",
+      "photo": "img/Fractions/Alliance for the Restoration of the Republic/Armed Forces of the Alliance/The Alliance's Ground Forces/Technic/Repulsor tank “T2-B”.jpg",
       "description": "При отсутствии на поле боя имперской техники или средств противотанковой обороны танки T2-B становятся настоящей грозой пехоты. Но так как танк имеет только лёгкое вооружение, любая имперская бронемашина становится для него смертельным противником, совладать с которым нет никаких шансов.",
       "values": {
         "crew": "3 (Пилот, Стрелок, Командир Танка)",
@@ -12699,7 +12724,7 @@
       "id": "veh_utat",
       "category": "tanks",
       "name": "Военно-транспортное штурмовое средство «UT-AT»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Repulsor, wheeled, and tracked tanks and armored vehicles/Military transport assault vehicle “UT-AT”.jpg",
       "description": "Хотя танк был хорошо бронирован и обладал неплохой боевой живучестью, его ходовая часть была не очень надёжной.",
       "values": {
         "crew": "6 (пилот, оператор основного вооружения и 4 стрелка), 20 (Десант)",
@@ -12716,7 +12741,7 @@
       "id": "veh_t4b",
       "category": "tanks",
       "name": "Тяжёлый танк «T4-B»",
-      "photo": "",
+      "photo": "img/Fractions/Alliance for the Restoration of the Republic/Armed Forces of the Alliance/The Alliance's Ground Forces/Technic/Heavy tank “T4-B”.jpg",
       "description": "Этот хорошо вооружённый и неплохо бронированный танк был одной из лучших бронемашин на вооружении Альянса. Мощности его лазерных пушек было вполне достаточно для пробития брони большинства типов имперской бронетехники, а наличие ракет позволяло эффективно подавлять огневые точки и опорные пункты имперцев на большом расстоянии.",
       "values": {
         "crew": "3 (Пилот, Стрелок и командир Танка)",
@@ -12733,7 +12758,7 @@
       "id": "veh_t1b",
       "category": "tanks",
       "name": "Репульсорный танк «T1-B»",
-      "photo": "",
+      "photo": "img/Fractions/Alliance for the Restoration of the Republic/Armed Forces of the Alliance/The Alliance's Ground Forces/Technic/Repulsor tank “T1-B”.jpg",
       "description": "Танк обладал хорошей скоростью и великолепной проходимостью, что было особенно важно для повстанцев, часто создававших свои базы в труднопроходимой местности. Танк не мог похвастаться толстой и прочной бронёй. Её пробивали даже маломощные пушки шагоходов AT-ST.",
       "values": {
         "crew": "4 (2 пилота, 2 стрелка)",
@@ -12750,7 +12775,7 @@
       "id": "veh_jugg_a5",
       "category": "tanks",
       "name": "Тяжёлый штурмовой бронеавтомобиль «Джаггернаут» A5",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Repulsor, wheeled, and tracked tanks and armored vehicles/Heavy assault armored car “Juggernaut” A5.jpg",
       "description": "«Джаггернаут» A5, получивший среди солдат прозвище «катящийся брусок», был создан в последние десятилетия Старой Республики и являлся глубокой модернизацией предыдущей модели серии — «Джаггернаута» A4.",
       "values": {
         "crew": "7 (Пилот, командир, 5 стрелков), 50 (Десант)",
@@ -12767,7 +12792,7 @@
       "id": "veh_jugg_a6",
       "category": "tanks",
       "name": "Тяжёлый штурмовой бронеавтомобиль «Джаггернаут A6»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Repulsor, wheeled, and tracked tanks and armored vehicles/Heavy assault armored car “Juggernaut A6”.jpg",
       "description": "Полноприводный тяжёлый штурмовой бронеавтомобиль «Джаггернаут» A6 был крупнейшим представителем бронемашин семейства «Джаггернаут» и одной из самых огромных боевых машин на вооружении Великой Армии Республики в годы Войны Клонов.",
       "values": {
         "crew": "20 (из них 8 стрелков), 300 (Десант)",
@@ -12784,7 +12809,7 @@
       "id": "veh_canderous",
       "category": "tanks",
       "name": "Штурмовой танк типа «Кандерос»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Repulsor, wheeled, and tracked tanks and armored vehicles/Assault tank of the “Canderos.jpeg",
       "description": "Танк тихоходен, но хорошо защищён и тяжело вооружён. Его броня не уступает броне имперских шагоходов, а мощности двух лазерных пушек и ракет достаточно, чтобы пробить броню большинства имперской бронетехники.",
       "values": {
         "crew": "3 (Пилот, Стрелок и командир)",
@@ -12801,7 +12826,7 @@
       "id": "veh_mrp",
       "category": "tanks",
       "name": "Мобильная ракетная платформа",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Repulsor, wheeled, and tracked tanks and armored vehicles/Mobile missile platform.jpeg",
       "description": "МРП была универсальной машиной, способной поражать как наземные, так и воздушные цели.",
       "values": {
         "crew": "3 (Пилот, Стрелок и командир)",
