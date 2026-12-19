@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-19T18:45:44.967Z",
-  "cacheBust": "vtqb2s8",
+  "updatedAt": "2026-12-19T18:53:29.631Z",
+  "cacheBust": "vtqb355",
   "pages": {
     "dossier:p_yanis_montana": {
       "widthMode": "extended",
@@ -999,6 +999,30 @@
       "bannerImage": "",
       "blocks": [],
       "history": [
+        {
+          "savedAt": "2026-12-19T18:53:29.631Z",
+          "reason": "Публикация на GitHub",
+          "title": "",
+          "subtitle": "",
+          "widthMode": "auto",
+          "customWidthPx": 470,
+          "theme": "auto",
+          "placement": "auto",
+          "bannerImage": "",
+          "bannerFit": "full",
+          "bannerHeightPx": 260,
+          "bannerZoom": 100,
+          "bannerPosX": 50,
+          "bannerPosY": 50,
+          "blocks": [],
+          "sectionOrder": [],
+          "hiddenSections": [],
+          "navItemOrder": {},
+          "hiddenNavItems": [],
+          "navItemLabels": {},
+          "textOverrides": {},
+          "imageOverrides": {}
+        },
         {
           "savedAt": "2026-12-19T18:45:44.967Z",
           "reason": "Публикация на GitHub",
@@ -11933,7 +11957,7 @@
   },
   "deletedSeedIds": [],
   "requestsConfig": {
-    "scriptUrl": ""
+    "scriptUrl": "https://script.google.com/macros/s/AKfycbzE4LvMdwq0d1ibL94scJ0OwclfRnD-BiMmPKI4J9XRqkk-JruhaFLeVTJN8C6lE-m1/exec"
   },
   "customStarshipsDb": [
     {
