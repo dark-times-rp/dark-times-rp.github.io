@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-19T19:30:15.153Z",
-  "cacheBust": "vtqb4uf",
+  "updatedAt": "2026-12-19T20:09:46.255Z",
+  "cacheBust": "vtqb6oa",
   "pages": {
     "dossier:p_yanis_montana": {
       "widthMode": "extended",
@@ -956,7 +956,32 @@
       "bannerPosX": 50,
       "bannerPosY": 50,
       "blocks": [],
-      "history": [],
+      "history": [
+        {
+          "savedAt": "2026-12-19T20:09:46.255Z",
+          "reason": "Публикация на GitHub",
+          "title": "",
+          "subtitle": "",
+          "widthMode": "auto",
+          "customWidthPx": 920,
+          "theme": "auto",
+          "placement": "auto",
+          "bannerImage": "",
+          "bannerFit": "full",
+          "bannerHeightPx": 260,
+          "bannerZoom": 100,
+          "bannerPosX": 50,
+          "bannerPosY": 50,
+          "blocks": [],
+          "sectionOrder": [],
+          "hiddenSections": [],
+          "navItemOrder": {},
+          "hiddenNavItems": [],
+          "navItemLabels": {},
+          "textOverrides": {},
+          "imageOverrides": {}
+        }
+      ],
       "sectionOrder": [],
       "hiddenSections": [],
       "navItemOrder": {},
@@ -10799,7 +10824,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Тяжёлый истребитель «Белбуллаб 22»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Fighters and bombers/Heavy fighter “Belbullab 22”.jpg",
       "description": "Тяжёлый истребитель Белбуллаб-22 разработки FOSA имел недостатки: большую массу, плохую манёвренность и неудачное расположение кабины. Слабая защита требовала постоянного контроля за задней полусферой, так как один выстрел мог привести к гибели.",
       "values": {
         "crew": "1 пилот",
@@ -10818,7 +10843,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Тяжёлый истребитель «NovaSword»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Fighters and bombers/Heavy fighter “NovaSword”.jpg",
       "description": "Тяжёлый истребитель NovaSword получился весьма удачным аппаратом — он был хорошо защищён и вооружён, имел неплохую скорость и манёвренность как для аппарата своего класса.",
       "values": {
         "crew": "1 пилот, 1 пассажир.",
@@ -10837,7 +10862,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Истребитель «Поракс-38»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Fighters and bombers/Fighter “Porax-38”.jpg",
       "description": "Данная модель обладает хорошей автономностью и, благодаря установленному мощному гипердвигателю, имела большую дальность полёта. P-38 имел простую, но достаточно надёжную конструкцию.",
       "values": {
         "crew": "1 пилот",
@@ -10856,7 +10881,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Истребитель-бомбардировщик «ARC-170»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Fighters and bombers/Fighter‑bomber “ARC-170”.jpg",
       "description": "Истребитель-бомбардировщик ARC-170 был результатом совместной разработки корпораций Инком и Субпро. Он был разработан в начале Войны Клонов и начал поступать в республиканский флот в первый год войны, став первым многофункциональным истребителем в ВАР.",
       "values": {
         "crew": "3 (пилот, оператор вооружения, стрелок), 1 астромеханический дроид.",
@@ -10875,7 +10900,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "СИД Разведчик",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Fighters and bombers/CID Scout.jpg",
       "description": "СИД Разведчик заметно выделяется на их фоне своими размерами, формой корпуса и предназначением. СИДом его можно назвать только с большой натяжкой. От привычного дизайна остались только плоскости характерной формы и остекление кокпита. Во всём остальном, разведывательное судно имело мало общего со своими истребительными сородичами.",
       "values": {
         "crew": "3 (1 пилот), 2 (Десант)",
@@ -10894,7 +10919,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Ударный истребитель «Z-95»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Fighters and bombers/Strike fighter “Z-95”.jpg",
       "description": "Морально и тактически устаревший истребитель, однако весьма популярный среди гражданских слоёв населения.",
       "values": {
         "crew": "1 пилот",
@@ -10913,7 +10938,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Истребитель «R-41 Звёздная гончая»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Fighters and bombers/Fighter “R-41 Star Hound”.jpg",
       "description": "R-41 — довольно распространённый тяжёлый истребитель. Его можно часто встретить на вооружении как в высокоразвитых центральных секторах Галактики, так и в периферийных мирах Внешнего кольца. Невысокая цена, надёжность и неприхотливость в обслуживании сделали «Звёздную Гончую» любимцем среди пиратов и наёмников.",
       "values": {
         "crew": "1 пилот",
@@ -10932,7 +10957,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Тяжёлый истребитель-бомбардировщик «BTL-S3»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Fighters and bombers/Heavy fighter–bomber “BTL-S3”.jpg",
       "description": "Тяжёлые истребители-бомбардировщики BTL-A4 и BTL-S3 были уменьшенной и облегчённой версией бомбардировщика BTL-B, активно использовавшегося во флоте Старой Республики во время Войны Клонов.",
       "values": {
         "crew": "2 (пилот и оператор вооружения) и 1 астромеханический дроид",
@@ -10951,7 +10976,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Истребитель «N-1»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Fighters and bombers/Fighter “N-1”.jpg",
       "description": "Истребитель N-1 был разработан королевским конструкторским бюро без значительной иностранной поддержки, став истинным воплощением местной философии и искусства.",
       "values": {
         "crew": "1 пилот и 1 астродроид.",
@@ -10970,7 +10995,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Разведывательное судно E-9 «Исследователь»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Fighters and bombers/Reconnaissance vessel E-9 “Explorer”.jpg",
       "description": "Судно E-9 «Исследователь» производства корпорации «Лоронар» предлагалось на рынке как перспективный разведывательный транспорт, для полноценного управления которым было достаточно всего лишь несколько членов экипажа.",
       "values": {
         "crew": "8 (1 пилот, 1 второй пилот и 2 стрелка), 4 (Десант)",
@@ -10989,7 +11014,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Разведывательное судно «JM-5K»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Fighters and bombers/Reconnaissance vessel “JM-5K”.jpg",
       "description": "JM-5K использовались для дальней разведки, прокладки новых гиперкосмических маршрутов, картографирования недавно обнаруженных звёздных систем и других научно-исследовательских миссий.",
       "values": {
         "crew": "1 пилот, 1 пассажир",
@@ -11008,7 +11033,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Разведывательный корабль VT-49 «Дециматор»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Fighters and bombers/Reconnaissance ship VT-49 “Decimator”.jpg",
       "description": "«Дециматор» — быстрый и очень манёвренный разведывательный корабль, используемый Империей для ближней и дальней разведки, патрулирования и рейдовых операций.",
       "values": {
         "crew": "4 (2 пилота, 2 стрелка), 6 (Десант)",
@@ -11027,7 +11052,7 @@
       "templateKey": "fighter",
       "category": "fighters",
       "name": "Патрульный корабль «Огневержец-31»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Fighters and bombers/Patrol ship “Firebrand-31”.jpg",
       "description": "Предназначенный для перевозки пленников и внутрисистемного патрулирования, «Огневержец-31» представляет собой отлично настраиваемый корабль, ценимый как сотрудниками правоохранительных органов, так и охотниками за головами.",
       "values": {
         "crew": "1 (Пилот), 6 (Пассажиры)",
@@ -11046,7 +11071,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Лёгкий грузовой корабль «YT-1300»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Transports and shuttles/Light cargo ship “YT-1300”.jpg",
       "description": "Один из самых успешных дизайнов грузовых кораблей Кореллианской машиностроительной корпорации.",
       "values": {
         "crew": "4 (2 пилота, 2 стрелка, минимум 1 пилот), 11 пассажиров.",
@@ -11065,7 +11090,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Лёгкое транспортное судно «G9»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Transports and shuttles/Light transport vessel “G9”.jpg",
       "description": "Лёгкий транспортник G9 можно назвать «судном для малоимущих». Оно было создано кореллианской судостроительной корпорацией специально для мелких торговцев, только-только начинающих свой бизнес и ещё не успевших обзавестись приличным состоянием для приобретения более достойного звездолёта.",
       "values": {
         "crew": "4 (2 пилота и 2 бортмеханика, минимум 1 пилот), 6 (Десант)",
@@ -11084,7 +11109,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Лёгкий транспортник HWK-290 «Ястреб»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Transports and shuttles/Light transport aircraft HWK-290 “Hawk”.jpg",
       "description": "Известная на всю галактику Кореллианская Инженерная Корпорация за несколько десятилетий до Войны Клонов создала лёгкие транспортные суда серии «Ястреб» (Hawk) в попытке упрочить свои позиции на рынке небольших быстроходных транспортных судов.",
       "values": {
         "crew": "2 (2 пилота, минимум 1 пилот), 6 (Десант)",
@@ -11103,7 +11128,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Средний грузовой транспорт «YZ-775»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Transports and shuttles/Medium cargo transport “YZ-775”.jpg",
       "description": "Транспортник YZ-775 производства «Кореллианской Инженерной Корпорации» являлся, наверное, самым крупным из судов, который мог бы классифицироваться как лёгкое грузовое судно.",
       "values": {
         "crew": "8 (из них 3 стрелка, минимум 1 стрелок, 1 пилот), 14 (Десант)",
@@ -11122,7 +11147,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Транспортное судно типа «Барлоз»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Transports and shuttles/Transport vessel of the “Barloz” type.jpg",
       "description": "Транспортные варианты «Барлозов» активно использовались торговцами во всей галактике. Чаще всего их можно было встретить в секторах Внешнего Кольца.",
       "values": {
         "crew": "2 (2 пилота, минимум 1 пилот), 4 (Десант)",
@@ -11141,7 +11166,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Среднее транспортное судно «HT-2200»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Transports and shuttles/Medium transport vessel “HT-2200”.jpg",
       "description": "Достоинство HT-2200 — это хорошая вместительность трюмов. Четыре независимых грузовых отсека позволяли перевозить до 800 метрических тонн самых разнообразных грузов, что уже выгодно выделяло HT-2200 на фоне YT-1300, чья грузовместимость ограничивалась всего лишь 100 тоннами.",
       "values": {
         "crew": "4 (2 пилота, 1 бортинженер, 1 оператор вооружения и щитов, минимум 1 пилот), 8 (Десант)",
@@ -11160,7 +11185,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Транспорт «AEG-77»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Transports and shuttles/Transport “AEG-77”.jpg",
       "description": "Лёгкий транспортник AEG-77, получивший прозвище «Виго», — это основа малотоннажного транспортного флота самой могущественной криминальной организации в Галактике — «Чёрного Солнца».",
       "values": {
         "crew": "8 (2 пилота, 6 стрелков, минимум 1 пилот), 6 (Десант)",
@@ -11179,7 +11204,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Транспортное судно «YV-929»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Transports and shuttles/Transport vessel “YV-929”.jpg",
       "description": "Вооружённое транспортное судно модели YV-929 было одним из последних звездолётов серии YV, созданных корабелами «Кореллианской Инженерной Корпорации». В отличие от большинства кореллианских транспортных судов, сходивших с конвейера с минимальным вооружением, YV-929 изначально создавался как тяжеловооружённый транспортник, способный не только доставить груз в опасный регион, но и вести полноценный космический бой.",
       "values": {
         "crew": "4 (1 пилот, 3 стрелка), 6 (Десант)",
@@ -11198,7 +11223,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Канонерка «GAT-12»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Transports and shuttles/Gunboat “GAT-12”.jpg",
       "description": "Многоцелевая канонерка GAT-12 — один из лучших малых кораблей имперского флота. Первая канонерка типа GAT-12 была запущена в серию в последние годы Старой Республики.",
       "values": {
         "crew": "5 (2 пилота, 1 локаторщик и 2 стрелка, минимум 1 пилот)",
@@ -11217,7 +11242,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Канонерка «X4»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Transports and shuttles/Gunboat “X4”.jpg",
       "description": "Канонерка X4 — один из наиболее крупных и хорошо вооружённых военных кораблей, какие производила корпорация Инком.",
       "values": {
         "crew": "8 (2 пилота и 6 стрелков, минимум 1 пилот), 6 (Десант)",
@@ -11236,7 +11261,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Канонерка «Ye-4»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Transports and shuttles/Gunboat “Ye-4”.jpg",
       "description": "Ye-4 обладает хорошей скоростью и манёвренностью, сравнимой с некоторыми моделями тяжёлых истребителей.",
       "values": {
         "crew": "8 (2 пилота и 6 стрелков, минимум 1 пилот), 6 (Десант)",
@@ -11255,7 +11280,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Челнок типа «Тета»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Transports and shuttles/“Theta”‑type shuttle.jpg",
       "description": "Челноки типа «Тета» являются редким случаем удачного дизайна с большим модернизационным потенциалом, который, без значительных изменений, продержался на рынке более тысячи лет.",
       "values": {
         "crew": "5 (1 пилот, 4 члена экипажа), 16 (Десант)",
@@ -11274,7 +11299,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Челнок типа «Страж»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Transports and shuttles/“Guardian”‑type shuttle.jpg",
       "description": "Десантный челнок типа «Страж» — основной малый десантный челнок Империи. Его конструкция основана на челноке типа «Лямбда». От своего предшественника сохранил общие концепции дизайна, складывающиеся крылья и модульность десантно-грузового отделения, позволяющего трансформировать машину под предстоящую задачу.",
       "values": {
         "crew": "5 (2 пилота и 3 стрелка, минимум 1 пилот), 85 (Десант), 66 (Единиц бронетехники)",
@@ -11293,7 +11318,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Челнок типа «Лямбда»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Transports and shuttles/“Lambda”‑type shuttle.jpg",
       "description": "Челнок типа «Лямбда» — основной малый транспортный корабль в имперском флоте и многих проимперских правительствах.",
       "values": {
         "crew": "6 (2 пилота и 3 стрелка, минимум 1 пилот), 20 (Десант)",
@@ -11312,7 +11337,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Челнок типа «Каппа»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Transports and shuttles/“Kappa”‑type shuttle.jpg",
       "description": "На момент создания «Каппа» могла по праву считаться десантным челноком нового поколения, повлекшей за собой появление целой плеяды десантно-высадочных средств, выполненных по схожей компоновке.",
       "values": {
         "crew": "4 (2 пилота и 2 стрелка, минимум 1 пилот), 40 (Десант), 4 (Единицы бронетехники)",
@@ -11331,7 +11356,7 @@
       "templateKey": "fighter",
       "category": "transports",
       "name": "Десантно-абордажный челнок DX-9 типа «Дельта»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Transports and shuttles/DX‑9 assault and boarding shuttle, “Delta”‑type.jpg",
       "description": "DX-9 — сравнительно немолодой десантно-абордажный челнок имперского флота. Первые модели «девятки» были приняты на вооружение флота в первые годы существования Галактической Империи.",
       "values": {
         "crew": "5 (2 пилота и 3 стрелка), 40 (Десант)",
@@ -11350,7 +11375,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Корвет типа «Мародёр»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Marauder-class corvette.jpg",
       "description": "Корвет типа «Мародёр» был разработан для министерства юстиции Старой Республики. Мародёры должны были осуществлять патрулирование проблемных регионов и бороться с пиратами. Существует несколько вариантов модификации этого корвета.",
       "values": {
         "broadside": "Да",
@@ -11369,7 +11394,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Кореллианская канонерка «DP20»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Corellian gunboat “DP20”.jpg",
       "description": "Канонерка DP20, хотя и основанная на дизайне корвета CR-90 — редкое исключение из этого правила, являясь сугубо военным проектом, не терпящим модульности, ослабляющей конструкцию.",
       "values": {
         "broadside": "Да",
@@ -11388,7 +11413,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Корвет «CR70»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Corvette “CR70”.jpg",
       "description": "Данный корвет был создан и серийно строился за десятилетия до начала Войны Клонов и, к началу конфликта, уже считался устаревшей моделью, хотя и продолжал производиться в больших количествах.",
       "values": {
         "broadside": "Нет",
@@ -11407,7 +11432,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Корвет «CR90»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Corvette “CR90”.jpg",
       "description": "Кореллианский корвет модели CR90 мог по праву считаться одним из лучших кораблей своего класса в последние десятилетия Старой Республики и во время Галактической Гражданской войны.",
       "values": {
         "broadside": "Нет",
@@ -11426,7 +11451,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Корвет CR90 тип «Убийца»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Corvette CR90 type “Killer”.jpg",
       "description": "CR90 тип «Убийца» были лучше вооружены, бронированы и имели небольшой внутренний ангар, предназначенный для транспортировки шести небольших истребителей или бомбардировщиков.",
       "values": {
         "broadside": "Нет",
@@ -11445,7 +11470,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Патрульно-сторожевой корабль «IPV-1»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Patrol and patrol ship “IPV-1”.jpg",
       "description": "IPV-1 — представитель многочисленного семейства имперских таможенных и патрульно-сторожевых кораблей, предназначенных для борьбы с пиратами, контрабандистами и прочими нарушителями закона, а также для охраны планетарных орбит и космических станций.",
       "values": {
         "broadside": "Нет",
@@ -11464,7 +11489,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Корвет типа «Крестоносец»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/The “Crusader”‑type corvette.jpg",
       "description": "«Крестоносец» был создан через несколько лет после окончания Войны Клонов и предложен Галактической Империи на роль корвета малой дальности для усиления планетарных гарнизонов, обеспечения обороны планет и патрулирования звёздных систем.",
       "values": {
         "broadside": "Да",
@@ -11483,7 +11508,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Лёгкий крейсер типа «Гозанти»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Light cruiser-class “Gozanti”.jpg",
       "description": "Крейсер, который уместнее относить к классу корветов, был создан Кореллианской Инженерной Корпорацией в поздний республиканский период.",
       "values": {
         "broadside": "Да",
@@ -11502,7 +11527,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Транспортное судно «GR-75»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Transport vessel “GR‑75”.jpg",
       "description": "Первые средние транспортники модели GR-75 поступили в серийное производство и появились на рынке ещё во времена Старой Республики. Их с большим удовольствием приобретали как вольные торговцы, так и крупные транспортные компании, занимавшиеся перевозкой самых разнообразных грузов.",
       "values": {
         "broadside": "Нет",
@@ -11521,7 +11546,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Фрегат типа «Щедрость»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/A frigate of the “Generosity” class..jpg",
       "description": "Фрегат типа «Щедрый» — универсальный корабль, разработанный и строившийся ещё до Войн Клонов. Морально устарел.",
       "values": {
         "broadside": "Да",
@@ -11540,7 +11565,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Ударный фрегат «Марк I»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Frigate Mark I.jpg",
       "description": "Ударный фрегат Марк I — это модификация тяжёлого крейсера типа «Дредноут».",
       "values": {
         "broadside": "Да",
@@ -11559,7 +11584,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Ударный фрегат «Марк II»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Frigate Mark II.jpg",
       "description": "Данный ударный фрегат, получивший обозначение модель 2 (mk II), является дальнейшим развитием проекта переделки старых тяжёлых крейсеров типа «Дредноут».",
       "values": {
         "broadside": "Да",
@@ -11578,7 +11603,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Фрегат «MC30c»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Frigate “MC30c”.jpg",
       "description": "Фрегаты MC30c были основными и одними из самых крупных боевых кораблей оборонительного флота Мон Каламари, фрегаты MC30c уже основательно устарели.",
       "values": {
         "broadside": "Да",
@@ -11597,7 +11622,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Эскортный фрегат типа «Небулон-Б»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Escort frigate of the “Nebulon‑B” type.jpg",
       "description": "Первые эскортные фрегаты вступили во флот Галактической Империи спустя несколько месяцев после окончания Войны Клонов.",
       "values": {
         "broadside": "Да",
@@ -11616,7 +11641,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Эскортный фрегат «Небулон-Б2»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Escort frigate “Nebulon‑B2”.jpg",
       "description": "Эскортный фрегат «Небулон-Б», при всех явных достоинствах, имел и свои недостатки. Для защиты крупных конвоев была создана новая версия фрегата.",
       "values": {
         "broadside": "Да",
@@ -11635,7 +11660,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Фрегат типа «Улан»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Frigate of the “Ulan” type.jpg",
       "description": "Впервые фрегат типа «Улан» появился на галактической арене в первые месяцы существования Галактической Империи.",
       "values": {
         "broadside": "Да",
@@ -11654,7 +11679,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Патрульный крейсер типа «Тартан»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Patrol cruiser of the “Tartan” type.jpg",
       "description": "Лёгкий крейсер типа «Тартан» стал одним из первых патрульно-сторожевых кораблей, спроектированных и построенных в Империи, и первым антиистребительным кораблём нового флота.",
       "values": {
         "broadside": "Да",
@@ -11673,7 +11698,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Лёгкий крейсер типа «Страж 344»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Light cruiser of the “Stryzh 344” type.jpg",
       "description": "Лёгкий крейсер типа «Страж» был великолепным кораблём для борьбы с пиратами, контрабандистами и мятежниками.",
       "values": {
         "broadside": "Да",
@@ -11692,7 +11717,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Лёгкий крейсер типа «Каррак»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Light cruiser of the “Karrack” class..jpg",
       "description": "Лёгкий крейсер типа «Каррак» был разработан и вступил в строй республиканского флота ещё во времена Войны Клонов.",
       "values": {
         "broadside": "Да",
@@ -11711,7 +11736,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Лёгкий крейсер типа «Штык»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Легкий крейсер типа «Штык».jpg",
       "description": "Лёгкий крейсер типа «Штык» был создан в первые годы существования Нового Порядка. Крейсер использовался Империей в мирах Среднего и Внешнего кольца для крейсерско-сторожевой службы.",
       "values": {
         "broadside": "Да",
@@ -11730,7 +11755,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Десантный корабль типа «Аккламатор»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Amphibious assault ship of the “Acclamator” class..jpg",
       "description": "«Аккламаторы» были первыми транспортно-боевыми трансгалактическими кораблями за многие поколения.",
       "values": {
         "broadside": "Да",
@@ -11749,7 +11774,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Крейсер типа «Аккламатор-II»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Cruiser of the “Acclamator‑II” class..jpg",
       "description": "«Аккламатор-II» был дальнейшим развитием десантного корабля, превратившись из средства доставки войск в оружие их огневой поддержки.",
       "values": {
         "broadside": "Да",
@@ -11768,7 +11793,7 @@
       "templateKey": "capital",
       "category": "corvettes",
       "name": "Эскортный авианесущий крейсер «Огонь Квазара»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Corvettes, frigates, and light cruisers/Escort aircraft‑carrying cruiser “Fire of the Quasar”..jpg",
       "description": "Первоначально «Квазары» создавались суллустианами как многоцелевые транспортные суда с возможностью быстрой и дешёвой модернизации путём установки на судно сменных грузовых модулей. Но этим звездолётам не суждено было вечно возить исключительно мирные грузы.",
       "values": {
         "broadside": "Нет",
@@ -11787,7 +11812,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Крейсер типа «Нова»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Cruisers and battleships/Nova-class cruiser.jpg",
       "description": "",
       "values": {
         "broadside": "Да",
@@ -11806,7 +11831,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Тяжёлый крейсер типа «Дредноут»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Cruisers and battleships/Dreadnought-class heavy cruiser.jpg",
       "description": "Тяжёлый крейсер типа «Дредноут» впервые сошёл со стапелей приблизительно в 60 г. ДБЯ. И... тотчас же вызвал серьёзный переполох в военных министерствах многих систем, военные корабли которых мгновенно устарели. Эти корабли не потеряли свой шарм и годы спустя.",
       "values": {
         "broadside": "Да",
@@ -11825,7 +11850,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Средний крейсер типа «Удар»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Cruisers and battleships/Medium cruiser of the “Strike” class.jpg",
       "description": "Лоронарский средний крейсер типа «Удар» — частое явление во флоте Империи и её союзников.",
       "values": {
         "broadside": "Да",
@@ -11844,7 +11869,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Крейсер Мон Каламари МС-40a",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Cruisers and battleships/Mon Calamari cruiser MC-40a.jpg",
       "description": "Как и множество кораблей флота Мон Каламари, МС40а первоначально не являлся боевым кораблём и был разработан как лайнер (хотя и вооружённый) и транспортный корабль.",
       "values": {
         "broadside": "Да",
@@ -11863,7 +11888,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Ракетный крейсер типа «Залп»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Cruisers and battleships/Zalp.jpeg",
       "description": "Крейсер считается весьма эффективным средством огневой поддержки крупных кораблей. Его пусковые установки накрывают вражеские корабли настоящим ракетным «ливнем».",
       "values": {
         "broadside": "Нет",
@@ -11882,7 +11907,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Крейсер-заградитель типа «Воспрещающий»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Cruisers and battleships/The “Reproachful”-class interceptor cruiser..jpg",
       "description": "Основным назначением крейсера было предотвращение ухода вражеских кораблей в гиперпространство во время инспекции, засады или сражения.",
       "values": {
         "broadside": "Да",
@@ -11901,7 +11926,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Тяжёлый крейсер типа «Мститель»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Cruisers and battleships/The “Avenger”-class heavy cruiser..jpg",
       "description": "«Мстители» были большой редкостью в имперском флоте. Как правило, их использовали тогда, когда «под рукой» не было ИЗР или ПЗР, а огневой мощи малых кораблей не хватало для выполнения боевой задачи.",
       "values": {
         "broadside": "Да",
@@ -11920,7 +11945,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Звёздный Разрушитель типа «Победа-I»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Cruisers and battleships/The “Victory‑I”-class Star Destroyer..jpg",
       "description": "Победа-I сошла со стапелей Рендили и вступила в строй незадолго до окончания Войны Клонов, в 19.6 г. ДБЯ. Реалии войны ежедневно требовали отправки в горнило войны всё новых и новых кораблей. Ещё до того, как на корабле обсохла краска, корабельные орудия новых линкоров начали вносить свой вклад в общую победу.",
       "values": {
         "broadside": "Да",
@@ -11939,7 +11964,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Звёздный Разрушитель тип «Победа-II»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Cruisers and battleships/The “Victory‑II”-class Star Destroyer..jpg",
       "description": "«Победа-II» значительно быстрее своего предшественника, они входили в состав секторальных и ударных флотов и часто применялись для патрулирования опасных систем.",
       "values": {
         "broadside": "Да",
@@ -11958,7 +11983,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Звёздный Разрушитель типа «Гладиатор»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Cruisers and battleships/The “Gladiator”-class Star Destroyer..jpg",
       "description": "«Гладиаторы», в первые годы Нового Порядка, символизировали имперский режим, осуществляя патрулирование в удалённых уголках Империи.",
       "values": {
         "broadside": "Да",
@@ -11977,7 +12002,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Хейпанский Боевой Дракон",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Cruisers and battleships/The Hapan War Dragon.jpg",
       "description": "Эти необычные и пёстро раскрашенные корабли — основа мощи флота Хейпанского Консорциума. Хейпанцы всегда серьёзно относились к охране своих границ, и этот корабль является наглядным тому подтверждением.",
       "values": {
         "broadside": "Да",
@@ -11996,7 +12021,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Звёздный Разрушитель типа «Венатор»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Cruisers and battleships/Star Destroyer of the Venator class.jpg",
       "description": "Звёздный Разрушитель типа «Венатор», удачно совмещавший в себе функции ударного авианосца и линейного крейсера, он был больше авианосцем, чем линейным кораблём, дополняя пушки главного калибра своей многочисленной авиагруппой.",
       "values": {
         "broadside": "Да",
@@ -12015,7 +12040,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Звёздный Разрушитель типа Император-1 (ИЗР-1)",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Cruisers and battleships/Star Destroyer of the Emperor-1 class (ISD-1).jpg",
       "description": "Впервые звёздные разрушители были развёрнуты в секторах и системах, где применялись для ликвидации последствий Войн клонов, сокрушая любые признаки неповиновения. В то время это был один из крупнейших классов боевых кораблей в Республиканском флоте. Позже он стал главной опорой Имперского флота.",
       "values": {
         "broadside": "Да",
@@ -12034,7 +12059,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Тяжёлый крейсер МС-80 типа «Свобода»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Cruisers and battleships/Heavy cruiser MC-80 of the Freedom class.jpg",
       "description": "Именно крейсеры МС80 стали основой флота Повстанцев в Гражданской войне. Только с появлением этих кораблей повстанцы получили шанс в противостоянии с непобедимыми ранее Звёздными Разрушителями.",
       "values": {
         "broadside": "Да",
@@ -12053,7 +12078,7 @@
       "templateKey": "capital",
       "category": "capitals",
       "name": "Тяжёлый крейсер МС80 тип «Дом Один»",
-      "photo": "",
+      "photo": "img/Database/Spacecraft/Cruisers and battleships/Heavy cruiser MC80 of the House One class.jpg",
       "description": "МС80 тип «Дом Один» — ещё один корабль в многоликой серии тяжёлых крейсеров постройки Мон Каламари и самый редкий из них. Даже бывалые имперские флотоводцы, прошедшие множество боёв, редко видели их на своих тактических дисплеях.",
       "values": {
         "broadside": "Да",
