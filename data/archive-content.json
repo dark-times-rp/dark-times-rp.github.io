@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-19T20:42:38.249Z",
-  "cacheBust": "vtqb872",
+  "updatedAt": "2026-12-19T20:56:30.629Z",
+  "cacheBust": "vtqb8u6",
   "pages": {
     "dossier:p_yanis_montana": {
       "widthMode": "extended",
@@ -10803,6 +10803,13 @@
       "zoom": 100,
       "posX": 50,
       "posY": 50
+    },
+    "s16:vehicles:veh_atdp": {
+      "fit": "full",
+      "heightPx": 360,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 50
     }
   },
   "deletedSeedIds": [],
@@ -12146,7 +12153,7 @@
       "id": "veh_ck6",
       "category": "speeders",
       "name": "Мотоспидер «СК-6»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Speeders and motor speeders/The “CK-6” speeder bike..jpg",
       "description": "СК-6 был разработан специально для использования в специализированных климатических условиях, в данном случае для планет с холодным климатом.",
       "values": {
         "crew": "1",
@@ -12163,7 +12170,7 @@
       "id": "veh_barc",
       "category": "speeders",
       "name": "Мотоспидер «BARC»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Speeders and motor speeders/The “BARC” speeder bike..jpg",
       "description": "Первоначально мотоспидер BARC создавался для республиканского спецназа с целью придания отрядам коммандос высокой мобильности при проведении разведки и рейдовых операций по тылам противника.",
       "values": {
         "crew": "1",
@@ -12180,7 +12187,7 @@
       "id": "veh_74z",
       "category": "speeders",
       "name": "Мотоспидер «74-Z»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Speeders and motor speeders/The “74-Z” speeder bike..jpg",
       "description": "74-Z — один из наиболее распространённых военных мотоспидеров в Галактике со времён Войн Клонов.",
       "values": {
         "crew": "1 пилот, 1 пассажир",
@@ -12197,7 +12204,7 @@
       "id": "veh_x34",
       "category": "speeders",
       "name": "Спидер «X-34»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Speeders and motor speeders/The “X-34” speeder..jpg",
       "description": "Простой и прочный спидер X-34 начал производиться корпорацией SoroSuub ещё до становления Империи и спустя десятилетия успел разойтись по галактике большим тиражом.",
       "values": {
         "crew": "1",
@@ -12214,7 +12221,7 @@
       "id": "veh_scout_rep",
       "category": "speeders",
       "name": "Лёгкий репульсорный спидер «Разведчик»",
-      "photo": "",
+      "photo": "img/Fractions/Galactic Empire/Imperial Armed Forces/The Empire's ground forces/Technic/The Scout light repulsorlift speeder..jpg",
       "description": "В годы ГГВ лёгкие репульсорные спидеры состояли на вооружении имперской армии и штурмового корпуса и использовались для патрулирования и разведки.",
       "values": {
         "crew": "2 (Пилот и Стрелок)",
@@ -12231,7 +12238,7 @@
       "id": "veh_msp100",
       "category": "speeders",
       "name": "Аэроспидер «MSP100»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Speeders and motor speeders/Aerspeeder “MSP100”.jpg",
       "description": "На основе MSP80 была создана его улучшенная модель MSP100. Новый спидер был идеально приспособлен для проведения исследовательских экспедиций на небольшие расстояния и поисково-спасательных работ.",
       "values": {
         "crew": "3 (Пилот и два стрелка)",
@@ -12248,7 +12255,7 @@
       "id": "veh_isp",
       "category": "speeders",
       "name": "Спидер «ISP»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Speeders and motor speeders/Speeder “ISP”.jpg",
       "description": "ISP стал массово появляться в войсках во второй половине Войны Клонов. Подобно другой военной технике тех времён, списанные, проданные и украденные ISP после Войны Клонов стали появляться на чёрном рынке, где их уже давно ждал покупатель.",
       "values": {
         "crew": "2 (Пилот и Стрелок)",
@@ -12265,7 +12272,7 @@
       "id": "veh_haet221",
       "category": "speeders",
       "name": "Высотный разведывательно-боевой спидер «HAET-221»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Speeders and motor speeders/High‑altitude reconnaissance and combat speeder “HAET‑221”.jpg",
       "description": "HAET-221 — лёгкий разведывательно-боевой спидер-канонерка, состоявший на вооружении в Великой Армии Республики. После окончания Войны Клонов HAET-221, как и вся другая техника ВАР, достались «по наследству» Галактической Империи.",
       "values": {
         "crew": "1",
@@ -12282,7 +12289,7 @@
       "id": "veh_vwing_air",
       "category": "speeders",
       "name": "Атмосферный истребитель «V-Wing»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Speeders and motor speeders/Atmospheric fighter “V-Wing”.jpg",
       "description": "Атмосферный истребитель V-Wing был разработан корпорацией «Слайн и Корпил» для замены устаревшего во флоте и армии Новой Республики спидера T-47, использовавшегося для атмосферных боёв с вражескими летательными аппаратами и осуществлявшего поддержку наземных сил.",
       "values": {
         "crew": "1",
@@ -12299,7 +12306,7 @@
       "id": "veh_scs19",
       "category": "speeders",
       "name": "Бронированный спидер «SCS-19»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Speeders and motor speeders/Armored speeder “SCS-19.jpeg",
       "description": "Компания семейства Таггов занималась производством техники в самых разных сферах. Не обошли они вниманием и бронированные персональные транспортные средства. Столь же изящный, сколь и огромный, SCS-19 активно использовался знаменитостями, планетарными правителями, криминальными лордами и другими состоятельными лицами галактики.",
       "values": {
         "crew": "5 (1 пилот), 4 (Десант)",
@@ -12316,7 +12323,7 @@
       "id": "veh_aa5",
       "category": "speeders",
       "name": "Тяжёлый грузовой спидер «A-A5»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Speeders and motor speeders/Heavy cargo speeder “A-A5”.jpg",
       "description": "A-A5 — очень распространённая модель грузовика в галактике, ставшая популярной благодаря своей надёжности и неприхотливости к условиям эксплуатации. Компания Trast запустила грузовик в производство задолго до Войны Клонов.",
       "values": {
         "crew": "3 (3 пилота, минимальный 1), 25 (Десант)",
@@ -12333,7 +12340,7 @@
       "id": "veh_arrow23",
       "category": "speeders",
       "name": "Транспортный спидер «Стрела-23»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Speeders and motor speeders/Transport speeder “Strela-23”.jpg",
       "description": "Грузовой спидер Arrow-23 был разработан корпорацией Aratech и выпускался в больших количествах. Популярность спидера была обусловлена тем, что он мог быть легко модернизирован под текущие нужды.",
       "values": {
         "crew": "2 (Пилот, стрелок), 5 (Десант)",
@@ -12350,7 +12357,7 @@
       "id": "veh_aac1",
       "category": "speeders",
       "name": "Спидер-танк «AAC-1»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Speeders and motor speeders/Speeder tank “AAC-1”.jpg",
       "description": "Этот вооружённый спидер, неоправданно названный танком, был разработан корпорацией SoroSuub и использовался рядом планетарных правительств.",
       "values": {
         "crew": "2 (Пилот, стрелок)",
@@ -12367,7 +12374,7 @@
       "id": "veh_t47",
       "category": "speeders",
       "name": "Военный спидер мятежников «T-47»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Speeders and motor speeders/Rebel military speeder “T-47”.jpg",
       "description": "За неимением средств и производственных возможностей повстанцам часто приходилось использовать для военных нужд гражданскую технику, вооружая гражданские спидеры или повышая огневую мощь и броню полицейских спидеров. T-47 — одна из многих моделей спидеров, адаптированных повстанцами для военных нужд.",
       "values": {
         "crew": "2 (Пилот, стрелок)",
@@ -12384,7 +12391,7 @@
       "id": "veh_wlo5",
       "category": "speeders",
       "name": "Спидер-танк «WLO-5»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Speeders and motor speeders/Speeder tank “WLO-5”.jpg",
       "description": "Спидер-танк WLO-5 — одна из многих бронемашин, доступных в свободной продаже в последние десятилетия существования Старой Республики.",
       "values": {
         "crew": "2 (Пилот, стрелок)",
@@ -12401,7 +12408,7 @@
       "id": "veh_atrt",
       "category": "speeders",
       "name": "Разведывательный шагоход «AT-RT»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Speeders and motor speeders/Reconnaissance walker “AT-RT”.jpg",
       "description": "Шагоход AT-RT — лёгкая мобильная платформа, предназначенная для ведения ближней разведки, патрулирования, прикрытия флангов и рейдовых действий по позициям противника.",
       "values": {
         "crew": "1",
@@ -12418,7 +12425,7 @@
       "id": "veh_f9tz",
       "category": "speeders",
       "name": "Транспорт «F9-TZ»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Speeders and motor speeders/Transport “F9-TZ.jpeg",
       "description": "F9-TZ — лёгкий военный лэндспидер, предназначенный для транспортировки солдат и грузов.",
       "values": {
         "crew": "2 (Пилот и командир), 40 (Десант)",
@@ -12843,7 +12850,7 @@
       "id": "veh_atpt",
       "category": "walkers",
       "name": "Лёгкий боевой шагоход «AT-PT»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Walkers/Lightweight combat walker “AT-PT”.jpg",
       "description": "Первые экспериментальные модели шагохода появились за несколько десятилетий до Войны Клонов. Тогда же начался и первый этап серийного производства.",
       "values": {
         "crew": "1",
@@ -12860,7 +12867,7 @@
       "id": "veh_atap",
       "category": "walkers",
       "name": "Вездеходная Штурмовая Платформа «AT-AP»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Walkers/All‑terrain Assault Platform “AT-AP”.jpg",
       "description": "Появлению AT-AP в немалой степени способствовала успешность применения AT-PT — первого полноценного двуногого боевого шагохода ВАР. Собственно, AT-AP можно справедливо считать увеличенным «родственником» AT-PT.",
       "values": {
         "crew": "3 (1 пилот, 2 стрелка)",
@@ -12877,7 +12884,7 @@
       "id": "veh_atte",
       "category": "walkers",
       "name": "Тяжёлый шагоход «AT-TE»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Walkers/Heavy walker “AT-TE”.jpg",
       "description": "После триумфального завершения Войны Клонов и преобразования Старой Республики в Галактическую Империю танки AT-TE продолжали состоять на вооружении новых вооружённых сил.",
       "values": {
         "crew": "7 (пилот, наводчик-координатор и 5 стрелков), 20 (Десант)",
@@ -12894,7 +12901,7 @@
       "id": "veh_atot",
       "category": "walkers",
       "name": "Вездеходный открытый транспорт «AT-OT»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Walkers/All‑terrain open transport “AT-OT”.jpg",
       "description": "Необходимость создания транспортного варианта шагохода, не уступающего по проходимости военным моделям, привела Куат к разработке и AT-OT.",
       "values": {
         "crew": "1 (Пилот), 34 (Десант)",
@@ -12911,7 +12918,7 @@
       "id": "veh_atdp",
       "category": "walkers",
       "name": "Вездеходная оборонительная платформа «AT-DP»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Walkers/All‑terrain defensive platform “AT-DP”.jpg",
       "description": "После триумфального завершения Войны Клонов и преобразования Старой Республики в Галактическую Империю шагоходы продолжали состоять на вооружении новых вооружённых сил.",
       "values": {
         "crew": "2 (пилот и стрелок)",
@@ -12928,7 +12935,7 @@
       "id": "veh_atst",
       "category": "walkers",
       "name": "Вездеходный разведывательный транспорт «AT-ST»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Walkers/All‑terrain reconnaissance transport “AT‑ST”.jpg",
       "description": "AT-ST — боевая машина Империи, созданная для проведения разведки боем, ближней разведки, патрулирования периметра базы и усиления атакующих порядков пехоты и тяжёлой техники (танков и тяжёлых шагоходов AT-AT).",
       "values": {
         "crew": "2 (пилот и стрелок)",
@@ -12945,7 +12952,7 @@
       "id": "veh_ataa",
       "category": "walkers",
       "name": "Вездеходная войсковая система ПВО «AT-AA»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Walkers/All‑terrain military air defence system “AT‑AA”.jpg",
       "description": "AT-AA — основной самоходный зенитно-ракетный комплекс имперской армии и штурмового корпуса, предназначенный для прикрытия подразделений на марше, в наступлении и обороне.",
       "values": {
         "crew": "3 (пилот и два оператора ЗРК)",
@@ -12962,7 +12969,7 @@
       "id": "veh_atat",
       "category": "walkers",
       "name": "Вездеходный бронированный транспорт «AT-AT»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Walkers/All‑terrain armoured transport “AT‑AT”.jpg",
       "description": "Всеповерхностный транспорт AT-AT вполне заслуженно является одним из символов Империи и Нового Порядка. Появившись во времена великой войны, ранний вариант AT-AT не сумел заменить более распространённые и оправдавшие себя в боях Джаггернауты A-5 и A-6 и шагоходы AT-TE.",
       "values": {
         "crew": "3 (Пилот, Стрелок и командир экипажа)",
@@ -12979,7 +12986,7 @@
       "id": "veh_spha",
       "category": "walkers",
       "name": "Самоходная тяжёлая артиллерия «SPHA»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Walkers/Self‑propelled heavy artillery “SPHA”.jpg",
       "description": "САУ SPHA была спроектирована инженерами «Ротаны» — дочерней компании корпорации Kuat Drive Yards — по заказу каминоанцев, создававших для Республики Армию Клонов.",
       "values": {
         "crew": "25, 30 (Десант)",
@@ -12996,7 +13003,7 @@
       "id": "veh_spma",
       "category": "walkers",
       "name": "Самоходная артиллерийская установка «SPMA»",
-      "photo": "",
+      "photo": "img/Database/Planetary technology/Walkers/Self‑propelled artillery unit “SPMA”.jpg",
       "description": "Самоходная артиллерийская установка SPMA была уменьшенным вариантом самоходки SPHA, использовавшейся Великой Армией Республики в Войне Клонов. Основным недостатком SPHA были её поистине титанические размеры, затруднявшие доставку самоходок к месту боя и оперативную их переброску в пределах самой планеты.",
       "values": {
         "crew": "10",
