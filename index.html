@@ -14042,9 +14042,30 @@
                 price: chId === 'holonet' ? '40 очков' : '5.000 ₭'
             };
             TRADE_CATALOG_V6.unshift(newItem);
+            persistTradeV6ToCms();
             tradeV6State.editingItemId = newItem.id;
             renderTradeV6Container();
             renderEditorDrawer();
+        }
+
+        function persistTradeV6ToCms() {
+            if (typeof CMS_DATA === 'object' && CMS_DATA) {
+                CMS_DATA.tradeV6 = { items: JSON.parse(JSON.stringify(TRADE_CATALOG_V6)) };
+                if (typeof rtCachedCatalog !== 'undefined') rtCachedCatalog = null;
+                if (typeof markCmsDirty === 'function') markCmsDirty();
+            }
+        }
+
+        function syncTradeV6FromCms() {
+            if (typeof CMS_DATA !== 'object' || !CMS_DATA) return;
+            if (CMS_DATA.tradeV6 && Array.isArray(CMS_DATA.tradeV6.items) && CMS_DATA.tradeV6.items.length) {
+                TRADE_CATALOG_V6.splice(0, TRADE_CATALOG_V6.length, ...JSON.parse(JSON.stringify(CMS_DATA.tradeV6.items)));
+                if (typeof rtCachedCatalog !== 'undefined') rtCachedCatalog = null;
+            }
+            const cmsBanner = CMS_DATA.pages && CMS_DATA.pages.trade && CMS_DATA.pages.trade.tradeBannerImage;
+            if (cmsBanner && typeof CUSTOM_ASSETS !== 'undefined') {
+                CUSTOM_ASSETS.tradeBannerImage = cmsBanner;
+            }
         }
 
         function openEditor(id) {
@@ -14061,6 +14082,7 @@
             const it = TRADE_CATALOG_V6.find(x => x.id === id);
             if (!it) return;
             it[prop] = val;
+            persistTradeV6ToCms();
             renderTradeV6Container();
         }
 
@@ -14068,6 +14090,7 @@
             const idx = TRADE_CATALOG_V6.findIndex(x => x.id === id);
             if (idx === -1) return;
             TRADE_CATALOG_V6.splice(idx, 1);
+            persistTradeV6ToCms();
             if (tradeV6State.editingItemId === id) closeEditor();
             renderTradeV6Container();
         }
@@ -14367,9 +14390,11 @@
         }
 
         function getTradeV6BannerUrl() {
+            const cmsVal = (typeof CMS_DATA === 'object' && CMS_DATA && CMS_DATA.pages && CMS_DATA.pages.trade && CMS_DATA.pages.trade.tradeBannerImage)
+                ? String(CMS_DATA.pages.trade.tradeBannerImage).trim() : '';
             const customVal = (typeof CUSTOM_ASSETS !== 'undefined' && CUSTOM_ASSETS.tradeBannerImage) ? String(CUSTOM_ASSETS.tradeBannerImage).trim() : '';
             const savedVal = (typeof tradeBannerPath !== 'undefined' && tradeBannerPath) ? String(tradeBannerPath).trim() : '';
-            const activePath = savedVal || customVal;
+            const activePath = cmsVal || savedVal || customVal;
             if (!activePath) return '';
             if (typeof buildAssetUrl === 'function') return buildAssetUrl(activePath);
             if (/^(data:|blob:|https?:\/\/)/i.test(activePath)) return activePath;
@@ -14379,6 +14404,7 @@
             if (typeof uploadImageWithCallback === 'function') {
                 uploadImageWithCallback(path => {
                     if (typeof CUSTOM_ASSETS !== 'undefined') CUSTOM_ASSETS.tradeBannerImage = path;
+                    if (typeof ensurePageConfig === 'function') ensurePageConfig('trade').tradeBannerImage = path;
                     try { localStorage.setItem('dt_trade_terminal_banner_v1', path); } catch (e) {}
                     if (typeof markCmsDirty === 'function') markCmsDirty();
                     renderTradeV6Container();
@@ -14405,6 +14431,7 @@
         function setTradeV6RepoPath(val) {
             const clean = (val || '').trim();
             if (typeof CUSTOM_ASSETS !== 'undefined') CUSTOM_ASSETS.tradeBannerImage = clean;
+            if (typeof ensurePageConfig === 'function') ensurePageConfig('trade').tradeBannerImage = clean;
             try {
                 if (clean) localStorage.setItem('dt_trade_terminal_banner_v1', clean);
                 else localStorage.removeItem('dt_trade_terminal_banner_v1');
@@ -39796,6 +39823,7 @@
             const tPats = titlePats[sk] || [];
             const isNotableSubpage = function(rk, obj) {
                 const rkl = String(rk || "").toLowerCase();
+                if (/:(chronicle|forces|heroes|ranks|military)(:|$)/.test(rkl)) return false;
                 if (/:(notables|notable|personalities|persons|people|famous|characters|figures|leaders|canons|vip|vips)$/.test(rkl)) return true;
                 let txt = "";
                 try { txt = JSON.stringify(obj || {}).toLowerCase(); } catch (e) {}
@@ -39967,7 +39995,7 @@
                     if (seedDos.syndicateKey && resolvedRoute && existing.parentRoute !== resolvedRoute) {
                         const oldValid = (typeof SYNDICATE_SUBPAGES_MAP === "object" && SYNDICATE_SUBPAGES_MAP && Boolean(SYNDICATE_SUBPAGES_MAP[existing.parentRoute]));
                         const newValid = (typeof SYNDICATE_SUBPAGES_MAP === "object" && SYNDICATE_SUBPAGES_MAP && Boolean(SYNDICATE_SUBPAGES_MAP[resolvedRoute]));
-                        if (!oldValid && newValid) {
+                        if ((!oldValid || /:chronicle$/.test(String(existing.parentRoute || ""))) && newValid) {
                             existing.parentRoute = resolvedRoute;
                             existing.theme = resolvedTheme;
                             addedCount++;
@@ -40021,6 +40049,7 @@
             userLogin: '',
             userAvatar: '',
             dirty: false,
+            serverDataLoaded: false,
             publishing: false,
             uploadCallback: null,
             pageEditorTab: 'blocks', // 'blocks' | 'structure' | 'appearance' | 'subtabs' | 'history'
@@ -41481,6 +41510,17 @@
             neutral:   { name: 'Нейтральный (Пепельный)',    border: 'rgba(168,176,188,0.48)',accent: '#c7ab88' }
         };
 
+        function normalizeCmsThemeKey(key) {
+            if (key === 'rebellion') return 'alliance';
+            if (key === 'crimson_dawn') return 'crimson';
+            return key;
+        }
+
+        function getCmsTheme(key) {
+            const norm = normalizeCmsThemeKey(key);
+            return CMS_THEMES[norm] || CMS_THEMES.holo;
+        }
+
         function inferRouteThemeKey(route) {
             if (route.startsWith('faction:empire')) return 'empire';
             if (route.startsWith('faction:rebellion')) return 'alliance';
@@ -41562,6 +41602,8 @@
                         }
                         /* === SEED_MERGE_CALL_END === */
                         if (CMS_DATA.cacheBust) ASSET_CACHE_BUST = CMS_DATA.cacheBust;
+                    if (typeof syncTradeV6FromCms === 'function') syncTradeV6FromCms();
+                    adminState.serverDataLoaded = true;
                     adminState.dirty = true;
                 }
             } catch (e) {}
@@ -41596,6 +41638,8 @@
                         }
                         /* === SEED_MERGE_CALL_END === */
                         if (CMS_DATA.cacheBust) ASSET_CACHE_BUST = CMS_DATA.cacheBust;
+                        if (typeof syncTradeV6FromCms === 'function') syncTradeV6FromCms();
+                        adminState.serverDataLoaded = true;
                         render();
                     }
                 }
@@ -42850,7 +42894,7 @@
             return `
             <div class="space-y-2.5">
                 ${tabs.map(tab => {
-                    const th = CMS_THEMES[tab.theme] || CMS_THEMES.holo;
+                    const th = getCmsTheme(tab.theme);
                     const hiddenBadge = tab.hidden ? `<span class="ml-2 px-1.5 py-0.5 rounded bg-amber-500/20 border border-amber-400/50 text-[9px] font-mono-tech text-amber-300">ЧЕРНОВИК</span>` : '';
                     if (tab.cardStyle === 'banner') {
                         const bgUrl = buildAssetUrl(tab.cardImage || '');
@@ -42893,7 +42937,7 @@
         function renderCustomTabPage(tab) {
             const pageCfg = (CMS_DATA.pages && CMS_DATA.pages[tab.id]) || {};
             const themeKey = (pageCfg.theme && pageCfg.theme !== 'auto') ? pageCfg.theme : (tab.theme || 'holo');
-            const th = CMS_THEMES[themeKey] || CMS_THEMES.holo;
+            const th = getCmsTheme(themeKey);
             const title = pageCfg.title || tab.title;
             const subtitle = (pageCfg.subtitle !== undefined && pageCfg.subtitle !== '') ? pageCfg.subtitle : (tab.subtitle || 'АРХИВНАЯ ВКЛАДКА');
             const bannerUrl = buildAssetUrl(pageCfg.bannerImage || '');
@@ -44006,7 +44050,7 @@
             if (!allInRoute.length && !isPlayersSection && !isNpcSection) return '';
 
             const themeKey = inferRouteThemeKey(route);
-            const th = CMS_THEMES[themeKey] || CMS_THEMES.holo;
+            const th = getCmsTheme(themeKey);
 
             const players = allInRoute.filter(d => d.kind === 'player');
             const npcs = allInRoute.filter(d => d.kind === 'npc');
@@ -44469,7 +44513,7 @@
             const dos = ensureDossierShape(rawDos);
             const pageCfg = (CMS_DATA.pages && CMS_DATA.pages[dos.id]) || {};
             const themeKey = (pageCfg.theme && pageCfg.theme !== 'auto') ? pageCfg.theme : (dos.theme || 'holo');
-            const th = CMS_THEMES[themeKey] || CMS_THEMES.holo;
+            const th = getCmsTheme(themeKey);
             const portraitUrl = dos.portrait ? buildAssetUrl(dos.portrait) : '';
             const rankUrl = dos.rankImage ? buildAssetUrl(dos.rankImage) : '';
             const parentRoute = dos.parentRoute || 'factions';
@@ -46833,7 +46877,7 @@
             if (!hasBanner && !hasBlocks && !childTabsHtml && !rosterHtml) return;
 
             const themeKey = (cfg && cfg.theme && cfg.theme !== 'auto') ? cfg.theme : inferRouteThemeKey(route);
-            const th = CMS_THEMES[themeKey] || CMS_THEMES.holo;
+            const th = getCmsTheme(themeKey);
             const bannerUrl = hasBanner ? buildAssetUrl(cfg.bannerImage) : '';
 
             const zone = document.createElement('div');
@@ -46922,6 +46966,10 @@
             if (!adminState.token || !adminState.owner || !adminState.repo) {
                 showAdminToast('Нет активного подключения к GitHub. Войдите заново.', 'error');
                 return;
+            }
+            if (!adminState.serverDataLoaded) {
+                const okOverwrite = confirm('⚠️ Внимание! Данные data/archive-content.json ещё не загрузились с сервера. Публикация сейчас может перезаписать сохранённые на GitHub правки базовым шаблоном.\n\nПродолжить публикацию?');
+                if (!okOverwrite) return;
             }
 
             adminState.publishing = true;
