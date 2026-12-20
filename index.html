@@ -5633,6 +5633,95 @@
             transition: width 0.25s ease, background-color 0.25s ease;
         }
 
+        .qapp-readiness-box {
+            border-radius: 11px;
+            background: linear-gradient(135deg, rgba(10, 22, 38, 0.92) 0%, rgba(6, 12, 22, 0.96) 100%);
+            border: 1px solid rgba(56, 189, 248, 0.42);
+            padding: 13px 14px;
+        }
+        .qapp-reward-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 11px;
+            border-radius: 9px;
+            background: rgba(15, 23, 38, 0.9);
+            border: 1px solid rgba(100, 116, 139, 0.48);
+            color: #cbd5e1;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+        .qapp-reward-chip:hover {
+            border-color: rgba(56, 189, 248, 0.85);
+            color: #ffffff;
+            transform: translateY(-1px);
+        }
+        .qapp-reward-chip.active {
+            background: linear-gradient(180deg, rgba(14, 116, 144, 0.55) 0%, rgba(12, 74, 110, 0.85) 100%);
+            border-color: #38bdf8;
+            color: #ffffff;
+            box-shadow: 0 0 12px rgba(56, 189, 248, 0.28);
+        }
+        .qapp-reward-chip.active-custom {
+            background: linear-gradient(180deg, rgba(126, 34, 206, 0.55) 0%, rgba(88, 28, 135, 0.88) 100%);
+            border-color: #c084fc;
+            color: #ffffff;
+            box-shadow: 0 0 12px rgba(168, 85, 247, 0.3);
+        }
+        .qapp-detail-panel {
+            border-radius: 10px;
+            background: rgba(5, 10, 19, 0.86);
+            border: 1px solid rgba(56, 189, 248, 0.35);
+            padding: 11px 12px;
+        }
+        .qapp-detail-panel.is-missing {
+            border-color: rgba(248, 113, 113, 0.75);
+            box-shadow: inset 3px 0 0 #ef4444;
+        }
+        .qapp-tag-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 9px;
+            border-radius: 999px;
+            background: rgba(14, 165, 233, 0.16);
+            border: 1px solid rgba(56, 189, 248, 0.52);
+            color: #e0f2fe;
+            font-size: 11.5px;
+            font-weight: 600;
+        }
+        .qapp-tag-pill button {
+            background: transparent;
+            border: none;
+            color: #fca5a5;
+            cursor: pointer;
+            font-weight: 800;
+            padding: 0 2px;
+            line-height: 1;
+        }
+        .qapp-tag-pill button:hover { color: #ffffff; }
+        .qapp-input, .qapp-select, .qapp-textarea {
+            width: 100%;
+            background: rgba(6, 11, 20, 0.94);
+            border: 1px solid rgba(71, 85, 105, 0.72);
+            border-radius: 8px;
+            padding: 7px 10px;
+            color: #f8fafc;
+            font-size: 12.5px;
+            outline: none;
+            transition: border-color 0.15s ease;
+        }
+        .qapp-input:focus, .qapp-select:focus, .qapp-textarea:focus {
+            border-color: #38bdf8;
+        }
+        .qapp-textarea {
+            min-height: 74px;
+            resize: vertical;
+            line-height: 1.48;
+        }
+
         /* ==========================================================================
            ЭТАП 14: БАЗА ДАННЫХ — НАЗЕМНЫЕ СТОЛКНОВЕНИЯ (ВАРИАНТ 2: БОЕВОЙ ДАТАПАД)
            ========================================================================== */
@@ -11189,10 +11278,1199 @@
            ========================================================================== */
         const QUESTS_DB_DATA = {"intro":"Это задания, которые КМ даёт игрокам для продвижения сюжета, развития персонажей и достижения целей в игровом мире. Квесты могут включать в себя исследование локаций, сражения с противником, решение головоломок, выполнение заданий для неигровых персонажей (NPC) и многое другое.","categories":[{"id":"personal","code":"PRSN","icon":"📖","name":"Личные истории персонажей","shortName":"Личные истории","color":"#38bdf8","focus":"Раскрытие героя и рост внутри фракции","desc":"Это квесты, которые помогают раскрыть индивидуальность каждого персонажа, его цели, страхи и мотивации. Такие квесты позволяют игрокам глубже погрузиться в мир игры и лучше понять своих героев. В ходе выполнения этих заданий персонажи могут столкнуться с ситуациями, которые проверят их на прочность, а также предоставят возможность для развития и роста внутри каждой фракции. Это могут быть как небольшие личные задания, так и целые сюжетные арки.","reward":"Дополнение истории персонажа, получение денежных средств, предметов снаряжения, репутации и рейтинга."},{"id":"trial","code":"TRL","icon":"⚡","name":"Испытание на прочность","shortName":"Испытание","color":"#f59e0b","focus":"Прокачка навыков, Силы и боевых техник","desc":"Это специальный квест, который позволяет игроку повысить уровень своих навыков или изучить способности Силы. В таких квестах игрок может сражаться с мощными противниками, преодолевать сложные испытания или выполнять задания, требующие использования определённого навыка.","reward":"Повышение определённого навыка, получение способности Силы, формы фехтования, активной или пассивной способности, а также дополнительная награда по усмотрению КМ."},{"id":"allies","code":"ALY","icon":"🤝","name":"Союзники","shortName":"Союзники","color":"#34d399","focus":"Вербовка и интеграция NPC-компаньона","desc":"Этот особый квест представляет собой тщательно спланированное задание, направленное на интеграцию ценного союзника в вашу команду. В процессе выполнения квеста вы неизбежно столкнётесь с NPC, с которым предстоит завершить задание вместе. Ваши действия и тактические решения на протяжении всего квеста будут определять возможность получения этого NPC в качестве компаньона.","reward":"В зависимости от уровня сложности задания вы можете получить в свою команду компаньона с определёнными характеристиками, а также дополнительную награду по усмотрению КМ."},{"id":"story","code":"STRY","icon":"🌌","name":"Сюжет","shortName":"Сюжет","color":"#a855f7","focus":"Глобальная сюжетная линия и фракции","desc":"Это тщательно сконструированная последовательность квестов, предназначенных для одного или нескольких участников. В рамках этой структуры могут взаимодействовать представители различных игровых фракций, чьи действия будут оказывать непосредственное влияние на дальнейшее развитие сюжетной линии ролевой.","reward":"За выполнение этого типа квестов можно получить любую награду, аналогичную тем, что выдаются за три предыдущих типа квестов. Кроме того, предусмотрены дополнительные награды в зависимости от успешности ваших действий, направленных на продвижение сюжета вашей фракции."}],"difficulties":[{"id":"easy","code":"LVL-1","name":"Easy","ruLabel":"Базовый","threatPct":25,"color":"#34d399","enemies":"Редко превосходят ваши умения","risk":"Низкий · безопасно для новичков","rewardScale":"Значительная для новичков; повторно — малая","audience":"Новички и старт игры","desc":"Эти задания предназначены для игроков с базовым уровнем сложности. Они не предполагают глубоких знаний или сложных тактик. Такие квесты идеально подходят для новичков и тех, кто ещё не достиг уровня, необходимого для прохождения более сложных заданий.","details":"На данном уровне сложности противники редко превосходят ваши умения. Значительные награды за эти задания доступны только новичкам, которые начинают игру, чтобы получить необходимое снаряжение. В дальнейшем повторное выполнение таких квестов будет приносить мало наград."},{"id":"medium","code":"LVL-2","name":"Medium","ruLabel":"Средний","threatPct":50,"color":"#38bdf8","enemies":"На +1 или +2 уровня выше вас","risk":"Умеренный · нужна координация в группе","rewardScale":"Выше, чем на Easy","audience":"Игроки со стартовым снаряжением","desc":"Задания для игроков имеют средний уровень сложности, что предполагает необходимость значительных усилий и навыков для их выполнения по сравнению с более простыми квестами. Эти квесты могут включать в себя более сложные головоломки, сражения с более мощными противниками, использование нестандартных решений, а также более тщательное планирование и координацию в группе.","details":"Противники на этом уровне сложности могут быть на 1 или 2 уровня выше вас. Награды за выполнение заданий здесь выше, чем на предыдущем уровне. Этот уровень квестов рекомендуется для игроков, которые уже приобрели снаряжение, но пока не готовы переходить на следующий уровень."},{"id":"hard","code":"LVL-3","name":"Hard","ruLabel":"Высокий","threatPct":75,"color":"#fb923c","enemies":"На +2 или +4 уровня выше вас","risk":"Высокий · риск тяжёлых ранений и потери конечностей","rewardScale":"Гораздо выше, чем на Medium","audience":"Опытные прокачанные игроки","warning":"⚠️ Внимание (Hard): в процессе сражений существует риск получения серьёзных ранений или даже потери конечностей у персонажа!","desc":"Задания на этом уровне предназначены для опытных игроков, которые уже имеют определённый уровень навыков и прокачки персонажа. В процессе прохождения квеста, когда происходят сражения, есть риск получения серьёзных ранений или даже потери конечностей у персонажа. Квесты на этом уровне могут включать более сложные головоломки, бои с более сильными противниками или более требовательные задания. Они требуют от игрока более глубокого понимания механик игры и лучшей координации действий.","details":"Противники на этом уровне сложности могут быть на 2 или 4 уровня выше вас. Награды за выполнение заданий здесь гораздо выше, чем на предыдущем уровне. Этот уровень квестов предназначен для опытных игроков, которые хорошо знают возможности своего персонажа."},{"id":"deadly","code":"LVL-4","name":"Deadly","ruLabel":"Смертельный","threatPct":100,"color":"#ef4444","enemies":"Максимальная сложность (зависит от ваших навыков)","risk":"Смертельный · ошибки могут привести к гибели","rewardScale":"Самая высокая среди всех уровней","audience":"Ветераны, готовые рискнуть персонажем","warning":"☠️ Критическая угроза (Deadly): ошибки могут привести к гибели персонажа во время выполнения задания! Как говорится, удача любит смелых.","desc":"Это высокоуровневые квесты, характеризующиеся самой высокой степенью сложности и потенциальной угрозы для игрового персонажа. Успешное выполнение таких заданий требует от игрока не только высокого уровня профессиональных навыков персонажа, но и значительного объёма накопленного опыта, а также адекватных действий в опасных ситуациях.","details":"Противники на этом уровне обладают максимальной сложностью, зависящей от уровня ваших навыков. Ошибки могут привести к гибели персонажа во время выполнения задания. Награда за эти задания является самой высокой по сравнению с другими уровнями. Этот уровень предназначен для тех, кто готов рискнуть персонажем в далёкой галактике, надеясь на удачу или готовый к возможной гибели. Как говорится, удача любит смелых."}]};
 
+        const QUEST_REWARD_TYPES = [
+            { id: 'credits',    icon: '💰', label: 'Кредиты (₭)' },
+            { id: 'skills',     icon: '📈', label: 'Прокачка навыков' },
+            { id: 'abilities',  icon: '⚡', label: 'Способности' },
+            { id: 'force',      icon: '🔮', label: 'Способности Силы' },
+            { id: 'saber_form', icon: '⚔️', label: 'Форма фехтования' },
+            { id: 'gear',       icon: '🛡️', label: 'Снаряжение / Корабль' },
+            { id: 'reputation', icon: '🎖️', label: 'Репутация / Звание' },
+            { id: 'companion',  icon: '🤝', label: 'Компаньон / Союзник' },
+            { id: 'custom',     icon: '✨', label: 'Свой вариант награды' }
+        ];
+
+        const QUEST_SKILL_ID_TO_DOS = {
+            light_armor: 'lightArmor',
+            medium_armor: 'mediumArmor',
+            heavy_armor: 'heavyArmor',
+            heavy_weapons: 'heavyWeapons',
+            planetary_veh: 'planetaryVeh',
+            capital_ships: 'capitalShips',
+            force_powers: 'forcePowers'
+        };
+
+        const QUEST_CREDIT_PRESETS = {
+            easy:   [3000, 5000, 8000],
+            medium: [10000, 15000, 20000],
+            hard:   [25000, 40000, 55000],
+            deadly: [60000, 85000, 120000]
+        };
+
+        const QUEST_REP_FACTIONS = [
+            'Галактическая Империя',
+            'Альянс за восстановление Республики',
+            'Багровый Рассвет',
+            'Чёрное Солнце',
+            'Синдикат Пайков',
+            'Консорциум Занна',
+            'Картель Хаттов',
+            'Рейтинг персонажа / Карьерное звание'
+        ];
+
         const questsUiState = {
             catId: 'personal',
-            diffId: 'medium'
+            diffId: 'medium',
+            formOpen: false,
+            submitting: false,
+            loginCodeDraft: '',
+            loginBusy: false,
+            loginError: '',
+            adminPreviewDossierId: '',
+            partyMode: 'solo', // 'solo' | 'group'
+            partyMembersText: '',
+            locationText: '',
+            goalText: '',
+            commentText: '',
+            riskAck: false,
+            validationError: '',
+            lastSubmitMsg: '',
+            // Детальный конструктор предпочитаемой награды
+            rewards: {
+                selected: [], // массив id из QUEST_REWARD_TYPES
+                creditsAmount: '',
+                creditsNote: '',
+                skills: [],       // [{ id, name, currentVal, delta }]
+                skillPickId: '',
+                skillPickDelta: '+1',
+                abilities: [],    // [{ name, kind }]
+                abilitySearch: '',
+                abilityPickVal: '',
+                abilityManual: '',
+                forcePowers: [],  // [{ name, side }]
+                forceSearch: '',
+                forcePickVal: '',
+                forceManual: '',
+                saberForms: [],   // [string]
+                saberPickVal: '',
+                gearText: '',
+                repFaction: 'Галактическая Империя',
+                repDetail: '',
+                companionText: '',
+                customText: ''
+            }
         };
+
+        function qappParseStatSum(raw) {
+            const s = String(raw === undefined || raw === null ? '0' : raw);
+            const nums = s.match(/-?\d+/g);
+            if (!nums) return 0;
+            return nums.reduce((acc, n) => acc + (parseInt(n, 10) || 0), 0);
+        }
+
+        function qappGetDossierSkillVal(dos, skillId) {
+            if (!dos) return 0;
+            const mapped = QUEST_SKILL_ID_TO_DOS[skillId] || skillId;
+            if (dos.stats1 && dos.stats1[mapped] !== undefined) return qappParseStatSum(dos.stats1[mapped]);
+            if (dos.stats2 && dos.stats2[mapped] !== undefined) return qappParseStatSum(dos.stats2[mapped]);
+            return 0;
+        }
+
+        function qappGetAllAbilitiesCatalog() {
+            const list = [];
+            const seen = new Set();
+            try {
+                if (typeof ABILITIES_DB_DATA === 'object' && ABILITIES_DB_DATA) {
+                    (ABILITIES_DB_DATA.specs || []).forEach(spec => {
+                        (spec.branches || []).forEach(br => {
+                            (br.abilities || []).forEach(ab => {
+                                const nm = String(ab && ab.name || '').trim();
+                                if (nm && !seen.has('a:' + nm.toLowerCase())) {
+                                    seen.add('a:' + nm.toLowerCase());
+                                    list.push({ name: nm, kind: 'Активная', group: spec.navLabel || spec.title || 'Активные' });
+                                }
+                            });
+                        });
+                    });
+                    const pGroups = (ABILITIES_DB_DATA.passives && ABILITIES_DB_DATA.passives.groups) || [];
+                    pGroups.forEach(pg => {
+                        if (pg.starter && pg.starter.name) {
+                            const nm = String(pg.starter.name).trim();
+                            if (nm && !seen.has('p:' + nm.toLowerCase())) {
+                                seen.add('p:' + nm.toLowerCase());
+                                list.push({ name: nm, kind: 'Пассивная', group: pg.title || 'Пассивные' });
+                            }
+                        }
+                        (pg.branches || []).forEach(br => {
+                            (br.items || []).forEach(pair => {
+                                const nm = Array.isArray(pair) ? String(pair[0] || '').trim() : String(pair && pair.name || '').trim();
+                                if (nm && !seen.has('p:' + nm.toLowerCase())) {
+                                    seen.add('p:' + nm.toLowerCase());
+                                    list.push({ name: nm, kind: 'Пассивная', group: br.title || pg.title || 'Пассивные' });
+                                }
+                            });
+                        });
+                    });
+                }
+            } catch (e) {}
+            return list;
+        }
+
+        function qappGetAllForcePowersCatalog() {
+            const list = [];
+            try {
+                if (typeof FORCE_DB_DATA === 'object' && FORCE_DB_DATA && Array.isArray(FORCE_DB_DATA.categories)) {
+                    FORCE_DB_DATA.categories.forEach(cat => {
+                        (cat.powers || []).forEach(p => {
+                            if (p && p.name) {
+                                list.push({
+                                    name: String(p.name).trim(),
+                                    side: p.side || 'neutral',
+                                    cost: p.cost || '',
+                                    cat: cat.shortTab || cat.title || ''
+                                });
+                            }
+                        });
+                    });
+                }
+            } catch (e) {}
+            return list;
+        }
+
+        function qappGetAllSaberFormsCatalog() {
+            const list = [];
+            try {
+                if (typeof SABER_FORMS_DB_DATA === 'object' && SABER_FORMS_DB_DATA) {
+                    (SABER_FORMS_DB_DATA.forms || []).forEach(f => {
+                        list.push(`${f.roman}: ${f.name}`);
+                    });
+                    (SABER_FORMS_DB_DATA.otherStyles || []).forEach(o => {
+                        if (o && o.name) list.push(`Доп. стиль: ${o.name}`);
+                    });
+                }
+            } catch (e) {}
+            return list;
+        }
+
+        function qappGetGearSuggestions() {
+            const names = [];
+            const seen = new Set();
+            try {
+                if (typeof TRADE_CATALOG_V6 !== 'undefined' && Array.isArray(TRADE_CATALOG_V6)) {
+                    TRADE_CATALOG_V6.forEach(it => {
+                        const nm = String(it && it.name || '').trim();
+                        if (nm && !seen.has(nm.toLowerCase())) { seen.add(nm.toLowerCase()); names.push(nm); }
+                    });
+                }
+                if (typeof s16GetDb === 'function') {
+                    ['starships', 'vehicles'].forEach(k => {
+                        (s16GetDb(k) || []).forEach(v => {
+                            const nm = String(v && v.name || '').trim();
+                            if (nm && !seen.has(nm.toLowerCase())) { seen.add(nm.toLowerCase()); names.push(nm); }
+                        });
+                    });
+                }
+            } catch (e) {}
+            return names.slice(0, 260);
+        }
+
+        function qappGetActiveSession() {
+            if (window.rtQuestBridge && typeof window.rtQuestBridge.getSession === 'function') {
+                return window.rtQuestBridge.getSession();
+            }
+            return { loggedIn: false, authCode: '', dossierId: '', dossier: null, companions: [], requests: [], isAdmin: false, isDemo: false, scriptConfigured: false };
+        }
+
+        function qappGetAnalyzedDossier(sess) {
+            if (sess && sess.dossier) return sess.dossier;
+            if (sess && sess.isAdmin && questsUiState.adminPreviewDossierId && typeof CMS_DATA === 'object' && CMS_DATA && Array.isArray(CMS_DATA.dossiers)) {
+                return CMS_DATA.dossiers.find(d => d && d.id === questsUiState.adminPreviewDossierId) || null;
+            }
+            return null;
+        }
+
+        // СПОСОБ Б: Расчёт Индекса боеготовности персонажа под выбранную сложность и категорию (без блокировок)
+        function computeQuestReadiness(dos, diffId, catId) {
+            if (!dos) return null;
+            const s1 = dos.stats1 || {};
+            const s2 = dos.stats2 || {};
+            const combat = dos.combat || {};
+            const items = Array.isArray(dos.items) ? dos.items : [];
+            const equipped = items.filter(it => it && it.equipped);
+
+            let hp = qappParseStatSum(combat.hp) || 100;
+            let defense = qappParseStatSum(combat.defense);
+            let meleeDmg = qappParseStatSum(combat.meleeDmg);
+            let rangedDmg = qappParseStatSum(combat.rangedDmg);
+            const statBonusMap = {};
+
+            equipped.forEach(it => {
+                const cb = it.combatBonuses || {};
+                hp += Number(cb.hp) || 0;
+                defense += Number(cb.defense) || 0;
+                meleeDmg += Number(cb.meleeDmg) || 0;
+                rangedDmg += Number(cb.rangedDmg) || 0;
+                (it.statBonuses || []).forEach(sb => {
+                    if (sb && sb.stat) statBonusMap[sb.stat] = (statBonusMap[sb.stat] || 0) + (Number(sb.val) || 0);
+                });
+            });
+
+            const getEffStat = (obj, k) => qappParseStatSum(obj[k]) + (statBonusMap[k] || 0);
+            const t1Keys = ['strength', 'agility', 'toughness', 'speed', 'intellect', 'endurance', 'accuracy', 'piloting', 'force'];
+            const t2Keys = ['melee', 'vibro', 'stealth', 'perception', 'lightArmor', 'mediumArmor', 'heavyArmor', 'repair', 'persuasion', 'lockpick', 'hacking', 'medicine', 'engineering', 'blaster', 'rifles', 'heavyWeapons', 'planetaryVeh', 'fighters', 'transports', 'capitalShips', 'lightsaber', 'fencing', 'forcePowers'];
+
+            let sum1 = 0, sum2 = 0, maxT2 = 0, maxT2Name = '';
+            const statNameMap = {
+                melee: 'Холодное оружие', vibro: 'Виброоружие', stealth: 'Маскировка', perception: 'Внимание',
+                lightArmor: 'Лёгкая броня', mediumArmor: 'Средняя броня', heavyArmor: 'Тяжёлая броня',
+                repair: 'Ремонт', persuasion: 'Убеждение', lockpick: 'Взлом', hacking: 'Хакерство',
+                medicine: 'Лечение', engineering: 'Конструирование', blaster: 'Бластер', rifles: 'Винтовки',
+                heavyWeapons: 'Тяж. вооружение', planetaryVeh: 'Планетарная техника', fighters: 'Истребители',
+                transports: 'Транспортники', capitalShips: 'Крейсера и Линкоры', lightsaber: 'Световой меч',
+                fencing: 'Фехтование', forcePowers: 'Способности Силы'
+            };
+
+            t1Keys.forEach(k => { sum1 += getEffStat(s1, k); });
+            t2Keys.forEach(k => {
+                const v = getEffStat(s2, k);
+                sum2 += v;
+                if (v > maxT2) { maxT2 = v; maxT2Name = statNameMap[k] || k; }
+            });
+
+            const maxDmg = Math.max(meleeDmg, rangedDmg);
+            const hasWeapon = equipped.some(it => it.slot === 'ranged' || it.slot === 'melee') || maxDmg > 0;
+            const hasArmor = equipped.some(it => it.slot === 'armor' || it.slot === 'head') || defense > 0;
+            const hasMedOrBelt = equipped.some(it => it.slot === 'belt');
+            const comps = Array.isArray(dos.companions) ? dos.companions : [];
+            const vehicles = Array.isArray(dos.vehicles) ? dos.vehicles : [];
+            const rating = qappParseStatSum(dos.rating);
+
+            const ab = dos.abilities || {};
+            const countLines = (txt) => String(txt || '').split(/\n+/).map(x => x.trim()).filter(Boolean).length;
+            const activeAbCnt = countLines(ab.generalActive) + countLines(ab.forceActive);
+            const forceTechCnt = countLines(ab.forceActive);
+            const forceStat = getEffStat(s1, 'force');
+
+            // Единый индекс боевой и профильной мощи персонажа (ориентир: новичок ~35–48, средний ~55–75, ветеран ~85–115+)
+            let powerScore = 0;
+            powerScore += Math.min(28, sum1 * 1.15);
+            powerScore += Math.min(26, sum2 * 0.85);
+            powerScore += Math.min(14, maxT2 * 2.0);
+            powerScore += Math.min(18, (Math.max(0, hp - 90) * 0.22) + (defense * 0.45) + (maxDmg * 0.32));
+            powerScore += Math.min(10, activeAbCnt * 1.8);
+            powerScore += Math.min(8, comps.length * 6);
+            powerScore += Math.min(5, vehicles.length * 3);
+            powerScore += Math.min(6, rating * 0.15);
+            if (questsUiState.partyMode === 'group') powerScore += 10;
+
+            // Пороги сложности
+            const targetByDiff = { easy: 34, medium: 56, hard: 84, deadly: 112 };
+            const target = targetByDiff[diffId] || 56;
+            let chancePct = Math.round(52 + (powerScore - target) * 0.92);
+            if (diffId === 'easy') chancePct = Math.max(58, Math.min(96, chancePct));
+            else if (diffId === 'medium') chancePct = Math.max(30, Math.min(94, chancePct));
+            else if (diffId === 'hard') chancePct = Math.max(16, Math.min(88, chancePct));
+            else chancePct = Math.max(10, Math.min(78, chancePct));
+
+            let verdict = '', verdictColor = '#38bdf8';
+            if (chancePct >= 75) { verdict = 'Высокая боеготовность'; verdictColor = '#34d399'; }
+            else if (chancePct >= 52) { verdict = 'Рабочий шанс — нужна тактика'; verdictColor = '#38bdf8'; }
+            else if (chancePct >= 32) { verdict = 'Повышенный риск — рекомендуется группа или доп. снаряжение'; verdictColor = '#fb923c'; }
+            else { verdict = 'Критический риск — противники существенно сильнее'; verdictColor = '#ef4444'; }
+
+            const strengths = [];
+            const weaknesses = [];
+
+            if (maxT2 >= 4) strengths.push(`Сильный профильный навык: ${maxT2Name} (${maxT2})`);
+            else weaknesses.push(`Нет профильного навыка 4+ (максимум: ${maxT2Name ? maxT2Name + ' ' + maxT2 : '0'})`);
+
+            if (hasWeapon && maxDmg >= 20) strengths.push(`Эффективное вооружение (макс. урон: +${maxDmg})`);
+            else if (!hasWeapon) weaknesses.push('Нет экипированного оружия (ББ / ДБ) в активных слотах');
+            else if (diffId === 'hard' || diffId === 'deadly') weaknesses.push(`Слабый базовый урон оружия (+${maxDmg}) для уровня ${diffId.toUpperCase()}`);
+
+            if (hasArmor && defense >= 10) strengths.push(`Броня и защита активны (Защита: ${defense}, HP: ${hp})`);
+            else if (!hasArmor) weaknesses.push(`Отсутствует экипированная броня (Защита: ${defense}) — высокий риск ранений`);
+            else if ((diffId === 'hard' || diffId === 'deadly') && defense < 15) weaknesses.push(`Защита ${defense} может не выдержать урон уровня ${diffId.toUpperCase()}`);
+
+            if (comps.length > 0) strengths.push(`Поддержка компаньона: ${comps.map(c => c.name).join(', ')}`);
+            else if (diffId === 'hard' || diffId === 'deadly') weaknesses.push('Нет компаньона для прикрытия в опасном бою');
+
+            if (questsUiState.partyMode === 'group') strengths.push('Групповой формат (+командная синергия и прикрытие)');
+            if (vehicles.length > 0) strengths.push(`Личный транспорт/корабль: ${vehicles[0].name}`);
+            if (forceStat > 0 && forceTechCnt > 0) strengths.push(`Владение Силой (Сила ${forceStat}, техник: ${forceTechCnt})`);
+            if (activeAbCnt >= 3) strengths.push(`Тактический арсенал: ${activeAbCnt} акт. способн.`);
+            else if (activeAbCnt === 0) weaknesses.push('Не указаны активные способности для перелома боя');
+
+            if (!hasMedOrBelt && (diffId === 'hard' || diffId === 'deadly')) weaknesses.push('Слот пояса пуст (нет медпака / щита / спецснаряжения)');
+            if (catId === 'trial' && diffId === 'easy') weaknesses.push('На Easy «Испытание на прочность» даёт минимальный прогресс прокачки');
+
+            return {
+                chancePct,
+                verdict,
+                verdictColor,
+                hp,
+                defense,
+                maxDmg,
+                rating,
+                equippedCount: equipped.length,
+                compsCount: comps.length,
+                forceStat,
+                strengths: strengths.slice(0, 4),
+                weaknesses: weaknesses.slice(0, 4)
+            };
+        }
+
+        function qappToggleFormOpen(forceVal) {
+            questsUiState.formOpen = (typeof forceVal === 'boolean') ? forceVal : !questsUiState.formOpen;
+            questsUiState.validationError = '';
+            questsUiState.lastSubmitMsg = '';
+            updateQuestsBriefingDom();
+            if (questsUiState.formOpen) {
+                setTimeout(() => {
+                    const el = document.getElementById('questApplicationPanel');
+                    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                }, 40);
+            }
+        }
+
+        function qappToggleRewardType(typeId) {
+            const arr = questsUiState.rewards.selected;
+            const idx = arr.indexOf(typeId);
+            if (idx === -1) arr.push(typeId);
+            else arr.splice(idx, 1);
+            questsUiState.validationError = '';
+            updateQuestsBriefingDom();
+        }
+
+        function qappSetCreditPreset(amount) {
+            questsUiState.rewards.creditsAmount = String(amount);
+            if (!questsUiState.rewards.selected.includes('credits')) questsUiState.rewards.selected.push('credits');
+            questsUiState.validationError = '';
+            updateQuestsBriefingDom();
+        }
+
+        function qappAddSkillReward() {
+            const selEl = document.getElementById('qappSkillSelect');
+            const delEl = document.getElementById('qappSkillDelta');
+            const sid = selEl ? selEl.value : questsUiState.rewards.skillPickId;
+            const delta = (delEl ? delEl.value : questsUiState.rewards.skillPickDelta) || '+1';
+            if (!sid) {
+                questsUiState.validationError = 'Выберите конкретный навык из списка перед добавлением.';
+                updateQuestsBriefingDom();
+                return;
+            }
+            const skObj = (typeof SKILLS_DB_DATA === 'object' && SKILLS_DB_DATA.skills || []).find(s => s.id === sid);
+            if (!skObj) return;
+            const sess = qappGetActiveSession();
+            const dos = qappGetAnalyzedDossier(sess);
+            const curVal = dos ? qappGetDossierSkillVal(dos, sid) : null;
+            const exists = questsUiState.rewards.skills.find(x => x.id === sid);
+            if (exists) {
+                exists.delta = delta;
+                exists.currentVal = curVal;
+            } else {
+                questsUiState.rewards.skills.push({ id: sid, name: skObj.name, currentVal: curVal, delta });
+            }
+            questsUiState.rewards.skillPickId = '';
+            questsUiState.validationError = '';
+            updateQuestsBriefingDom();
+        }
+
+        function qappRemoveSkillReward(idx) {
+            questsUiState.rewards.skills.splice(idx, 1);
+            updateQuestsBriefingDom();
+        }
+
+        function qappAddAbilityReward(fromManual = false) {
+            let name = '', kind = 'Способность';
+            if (fromManual) {
+                const inp = document.getElementById('qappAbilityManual');
+                name = (inp ? inp.value : questsUiState.rewards.abilityManual || '').trim();
+                kind = 'Свой ввод';
+            } else {
+                const sel = document.getElementById('qappAbilitySelect');
+                const val = sel ? sel.value : questsUiState.rewards.abilityPickVal;
+                if (val) {
+                    const parts = val.split('||');
+                    kind = parts[0] || 'Способность';
+                    name = (parts[1] || '').trim();
+                }
+            }
+            if (!name) {
+                questsUiState.validationError = 'Выберите способность из списка или впишите её название.';
+                updateQuestsBriefingDom();
+                return;
+            }
+            if (!questsUiState.rewards.abilities.some(x => x.name.toLowerCase() === name.toLowerCase())) {
+                questsUiState.rewards.abilities.push({ name, kind });
+            }
+            questsUiState.rewards.abilityPickVal = '';
+            questsUiState.rewards.abilityManual = '';
+            questsUiState.validationError = '';
+            updateQuestsBriefingDom();
+        }
+
+        function qappRemoveAbilityReward(idx) {
+            questsUiState.rewards.abilities.splice(idx, 1);
+            updateQuestsBriefingDom();
+        }
+
+        function qappAddForceReward(fromManual = false) {
+            let name = '', side = 'neutral';
+            if (fromManual) {
+                const inp = document.getElementById('qappForceManual');
+                name = (inp ? inp.value : questsUiState.rewards.forceManual || '').trim();
+            } else {
+                const sel = document.getElementById('qappForceSelect');
+                const val = sel ? sel.value : questsUiState.rewards.forcePickVal;
+                if (val) {
+                    const parts = val.split('||');
+                    side = parts[0] || 'neutral';
+                    name = (parts[1] || '').trim();
+                }
+            }
+            if (!name) {
+                questsUiState.validationError = 'Выберите технику Силы из списка или впишите название вручную.';
+                updateQuestsBriefingDom();
+                return;
+            }
+            if (!questsUiState.rewards.forcePowers.some(x => x.name.toLowerCase() === name.toLowerCase())) {
+                questsUiState.rewards.forcePowers.push({ name, side });
+            }
+            questsUiState.rewards.forcePickVal = '';
+            questsUiState.rewards.forceManual = '';
+            questsUiState.validationError = '';
+            updateQuestsBriefingDom();
+        }
+
+        function qappRemoveForceReward(idx) {
+            questsUiState.rewards.forcePowers.splice(idx, 1);
+            updateQuestsBriefingDom();
+        }
+
+        function qappAddSaberReward() {
+            const sel = document.getElementById('qappSaberSelect');
+            const val = (sel ? sel.value : questsUiState.rewards.saberPickVal || '').trim();
+            if (!val) {
+                questsUiState.validationError = 'Выберите конкретную форму фехтования или стиль.';
+                updateQuestsBriefingDom();
+                return;
+            }
+            if (!questsUiState.rewards.saberForms.includes(val)) {
+                questsUiState.rewards.saberForms.push(val);
+            }
+            questsUiState.rewards.saberPickVal = '';
+            questsUiState.validationError = '';
+            updateQuestsBriefingDom();
+        }
+
+        function qappRemoveSaberReward(idx) {
+            questsUiState.rewards.saberForms.splice(idx, 1);
+            updateQuestsBriefingDom();
+        }
+
+        function qappSetPartyMode(mode) {
+            questsUiState.partyMode = mode === 'group' ? 'group' : 'solo';
+            updateQuestsBriefingDom();
+        }
+
+        function qappAppendPartyPlayer(name) {
+            const cur = (questsUiState.partyMembersText || '').trim();
+            if (!name) return;
+            if (cur.toLowerCase().includes(name.toLowerCase())) return;
+            questsUiState.partyMembersText = cur ? (cur + ', ' + name) : name;
+            updateQuestsBriefingDom();
+        }
+
+        function qappSetAdminPreviewDossier(id) {
+            questsUiState.adminPreviewDossierId = id || '';
+            updateQuestsBriefingDom();
+        }
+
+        async function qappInlineLogin() {
+            const inp = document.getElementById('qappLoginCodeInput');
+            const code = (inp ? inp.value : questsUiState.loginCodeDraft || '').trim().toUpperCase();
+            if (!code) {
+                questsUiState.loginError = 'Введите личный код доступа (формат DT-XXXX-XXXX).';
+                updateQuestsBriefingDom();
+                return;
+            }
+            if (!window.rtQuestBridge || typeof window.rtQuestBridge.loginByCode !== 'function') {
+                questsUiState.loginError = 'Модуль Личного Датапада ещё инициализируется. Попробуйте через секунду.';
+                updateQuestsBriefingDom();
+                return;
+            }
+            questsUiState.loginBusy = true;
+            questsUiState.loginError = '';
+            updateQuestsBriefingDom();
+            const res = await window.rtQuestBridge.loginByCode(code);
+            questsUiState.loginBusy = false;
+            if (!res || !res.ok) {
+                questsUiState.loginError = (res && res.error) || 'Неверный код доступа.';
+            } else {
+                questsUiState.loginCodeDraft = '';
+                questsUiState.loginError = '';
+                questsUiState.formOpen = true;
+            }
+            updateQuestsBriefingDom();
+        }
+
+        function qappCollectAndValidateRewards() {
+            const rw = questsUiState.rewards;
+            const sel = rw.selected || [];
+            if (!sel.length) {
+                return { ok: false, error: 'Выберите хотя бы один предпочитаемый тип награды (или «Свой вариант награды»).', items: [] };
+            }
+            const items = [];
+            for (const tid of sel) {
+                if (tid === 'credits') {
+                    const raw = String(rw.creditsAmount || '').replace(/[^\d]/g, '');
+                    const amt = parseInt(raw, 10) || 0;
+                    if (amt <= 0) {
+                        return { ok: false, error: 'Вы выбрали «Кредиты (₭)» — обязательно укажите желаемую сумму кредитов.', missingKey: 'credits', items: [] };
+                    }
+                    const fmtAmt = String(amt).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+                    const note = (rw.creditsNote || '').trim();
+                    items.push({
+                        type: 'credits',
+                        label: 'Кредиты',
+                        detail: fmtAmt + ' ₭' + (note ? ' (' + note + ')' : ''),
+                        amount: amt,
+                        note
+                    });
+                } else if (tid === 'skills') {
+                    if (!rw.skills.length) {
+                        return { ok: false, error: 'Вы выбрали «Прокачка навыков» — добавьте хотя бы один конкретный навык кнопкой «+ Добавить».', missingKey: 'skills', items: [] };
+                    }
+                    const detail = rw.skills.map(s => `${s.name} (${s.delta}${s.currentVal !== null && s.currentVal !== undefined ? ', сейчас: ' + s.currentVal : ''})`).join('; ');
+                    items.push({
+                        type: 'skills',
+                        label: 'Навыки',
+                        detail,
+                        list: JSON.parse(JSON.stringify(rw.skills))
+                    });
+                } else if (tid === 'abilities') {
+                    if (!rw.abilities.length) {
+                        return { ok: false, error: 'Вы выбрали «Способности» — выберите конкретную способность из списка или впишите её название и нажмите «+ Добавить».', missingKey: 'abilities', items: [] };
+                    }
+                    const detail = rw.abilities.map(a => `${a.name} [${a.kind}]`).join('; ');
+                    items.push({
+                        type: 'abilities',
+                        label: 'Способности',
+                        detail,
+                        list: JSON.parse(JSON.stringify(rw.abilities))
+                    });
+                } else if (tid === 'force') {
+                    if (!rw.forcePowers.length) {
+                        return { ok: false, error: 'Вы выбрали «Способности Силы» — выберите конкретную технику Силы и нажмите «+ Добавить».', missingKey: 'force', items: [] };
+                    }
+                    const sideMap = { light: 'Светлая', dark: 'Тёмная', neutral: 'Нейтральная' };
+                    const detail = rw.forcePowers.map(f => `${f.name} (${sideMap[f.side] || 'Нейтральная'})`).join('; ');
+                    items.push({
+                        type: 'force',
+                        label: 'Способности Силы',
+                        detail,
+                        list: JSON.parse(JSON.stringify(rw.forcePowers))
+                    });
+                } else if (tid === 'saber_form') {
+                    if (!rw.saberForms.length) {
+                        return { ok: false, error: 'Вы выбрали «Форма фехтования» — выберите конкретную форму или стиль и нажмите «+ Добавить».', missingKey: 'saber_form', items: [] };
+                    }
+                    items.push({
+                        type: 'saber_form',
+                        label: 'Форма фехтования',
+                        detail: rw.saberForms.join('; '),
+                        list: [...rw.saberForms]
+                    });
+                } else if (tid === 'gear') {
+                    const txt = (rw.gearText || '').trim();
+                    if (!txt) {
+                        return { ok: false, error: 'Вы выбрали «Снаряжение / Корабль» — укажите конкретный предмет, броню, оружие или корабль.', missingKey: 'gear', items: [] };
+                    }
+                    items.push({ type: 'gear', label: 'Снаряжение / Корабль', detail: txt });
+                } else if (tid === 'reputation') {
+                    const det = (rw.repDetail || '').trim();
+                    const fac = (rw.repFaction || '').trim();
+                    if (!det) {
+                        return { ok: false, error: 'Вы выбрали «Репутация / Звание» — уточните желаемый результат (например: +15 репутации, повышение, +10 рейтинга).', missingKey: 'reputation', items: [] };
+                    }
+                    items.push({ type: 'reputation', label: 'Репутация / Звание', detail: `${fac}: ${det}`, faction: fac, request: det });
+                } else if (tid === 'companion') {
+                    const txt = (rw.companionText || '').trim();
+                    if (!txt) {
+                        return { ok: false, error: 'Вы выбрали «Компаньон / Союзник» — опишите желаемого союзника или укажите имя NPC.', missingKey: 'companion', items: [] };
+                    }
+                    items.push({ type: 'companion', label: 'Компаньон / Союзник', detail: txt });
+                } else if (tid === 'custom') {
+                    const txt = (rw.customText || '').trim();
+                    if (!txt) {
+                        return { ok: false, error: 'Вы выбрали «Свой вариант награды» — напишите, какую именно награду хотите запросить.', missingKey: 'custom', items: [] };
+                    }
+                    items.push({ type: 'custom', label: 'Свой вариант', detail: txt });
+                }
+            }
+            return { ok: true, items };
+        }
+
+        function qappBuildPlainTextSummary(dos, cat, diff, contractCode, readiness, rewardItems) {
+            const lines = [
+                `📋 ЗАЯВКА НА КВЕСТ [${contractCode}]`,
+                `Персонаж: ${dos ? dos.name : 'Не авторизован'}${dos && dos.factionName && dos.factionName !== 'Нет' ? ' (' + dos.factionName + ')' : ''}`,
+                `Категория: ${cat.name}`,
+                `Сложность: ${diff.name} (${diff.ruLabel} · угроза ${diff.threatPct}%)`,
+                readiness ? `Индекс боеготовности: ${readiness.chancePct}% (${readiness.verdict})` : '',
+                `Формат: ${questsUiState.partyMode === 'group' ? ('Группа' + (questsUiState.partyMembersText.trim() ? ' — ' + questsUiState.partyMembersText.trim() : '')) : 'Соло'}`,
+                `Локация: ${(questsUiState.locationText || '').trim() || 'На усмотрение КМ'}`,
+                `Цель / завязка: ${(questsUiState.goalText || '').trim() || '—'}`,
+                `Предпочитаемые награды:`,
+                ...rewardItems.map(r => `  • ${r.label}: ${r.detail}`),
+                (questsUiState.commentText || '').trim() ? `Комментарий для КМ: ${questsUiState.commentText.trim()}` : ''
+            ];
+            return lines.filter(Boolean).join('\n');
+        }
+
+        async function qappCopyApplicationText() {
+            const D = QUESTS_DB_DATA;
+            const cat = D.categories.find(c => c.id === questsUiState.catId) || D.categories[0];
+            const diff = D.difficulties.find(d => d.id === questsUiState.diffId) || D.difficulties[1];
+            const contractCode = `QST-${cat.code}-${diff.code}`;
+            const rewCheck = qappCollectAndValidateRewards();
+            if (!rewCheck.ok) {
+                questsUiState.validationError = rewCheck.error;
+                updateQuestsBriefingDom();
+                return;
+            }
+            if (!(questsUiState.goalText || '').trim()) {
+                questsUiState.validationError = 'Опишите цель или сюжетную завязку квеста.';
+                updateQuestsBriefingDom();
+                return;
+            }
+            const sess = qappGetActiveSession();
+            const dos = qappGetAnalyzedDossier(sess);
+            const readiness = computeQuestReadiness(dos, diff.id, cat.id);
+            const txt = qappBuildPlainTextSummary(dos, cat, diff, contractCode, readiness, rewCheck.items);
+            try {
+                await navigator.clipboard.writeText(txt);
+                questsUiState.validationError = '';
+                questsUiState.lastSubmitMsg = '📋 Текст заявки скопирован в буфер обмена!';
+            } catch (e) {
+                prompt('Скопируйте текст заявки вручную:', txt);
+            }
+            updateQuestsBriefingDom();
+        }
+
+        async function qappSubmitQuestRequest() {
+            if (questsUiState.submitting) return;
+            const sess = qappGetActiveSession();
+            if (!sess.loggedIn || !sess.dossier) {
+                questsUiState.validationError = 'Для отправки заявки КМ войдите по личному коду Датапада выше.';
+                updateQuestsBriefingDom();
+                return;
+            }
+            const D = QUESTS_DB_DATA;
+            const cat = D.categories.find(c => c.id === questsUiState.catId) || D.categories[0];
+            const diff = D.difficulties.find(d => d.id === questsUiState.diffId) || D.difficulties[1];
+            const contractCode = `QST-${cat.code}-${diff.code}`;
+
+            if (!(questsUiState.goalText || '').trim()) {
+                questsUiState.validationError = 'Укажите цель или желаемую сюжетную завязку квеста.';
+                updateQuestsBriefingDom();
+                return;
+            }
+            if ((diff.id === 'hard' || diff.id === 'deadly') && !questsUiState.riskAck) {
+                questsUiState.validationError = `Подтвердите галочкой осознание рисков сложности ${diff.name} перед отправкой.`;
+                updateQuestsBriefingDom();
+                return;
+            }
+            const rewCheck = qappCollectAndValidateRewards();
+            if (!rewCheck.ok) {
+                questsUiState.validationError = rewCheck.error;
+                updateQuestsBriefingDom();
+                return;
+            }
+
+            const readiness = computeQuestReadiness(sess.dossier, diff.id, cat.id);
+            const rewardsLine = rewCheck.items.map(r => `${r.label}: ${r.detail}`).join(' | ');
+            const summaryText = `[${contractCode}] ${cat.shortName} · ${diff.name} (готовность ${readiness ? readiness.chancePct + '%' : '—'}) | Награды: ${rewardsLine}`;
+
+            const questPayload = {
+                contractCode,
+                catId: cat.id,
+                catName: cat.name,
+                diffId: diff.id,
+                diffName: diff.name,
+                threatPct: diff.threatPct,
+                readiness: readiness ? {
+                    chancePct: readiness.chancePct,
+                    verdict: readiness.verdict,
+                    hp: readiness.hp,
+                    defense: readiness.defense,
+                    maxDmg: readiness.maxDmg,
+                    strengths: readiness.strengths,
+                    weaknesses: readiness.weaknesses
+                } : null,
+                partyMode: questsUiState.partyMode,
+                partyMembers: (questsUiState.partyMembersText || '').trim(),
+                location: (questsUiState.locationText || '').trim() || 'На усмотрение КМ',
+                goal: (questsUiState.goalText || '').trim(),
+                rewards: rewCheck.items,
+                comment: (questsUiState.commentText || '').trim()
+            };
+
+            questsUiState.submitting = true;
+            questsUiState.validationError = '';
+            questsUiState.lastSubmitMsg = '';
+            updateQuestsBriefingDom();
+
+            const res = await window.rtQuestBridge.submitQuestRequest(questPayload, summaryText);
+            questsUiState.submitting = false;
+            if (!res || !res.ok) {
+                questsUiState.validationError = (res && res.error) || 'Не удалось отправить заявку. Проверьте подключение.';
+            } else {
+                questsUiState.lastSubmitMsg = `✅ Заявка ${res.request && res.request.id ? res.request.id : ''} отправлена КМ! Статус можно отслеживать ниже и в Личном Датападе.`;
+                questsUiState.goalText = '';
+                questsUiState.commentText = '';
+                questsUiState.riskAck = false;
+                questsUiState.rewards = {
+                    selected: [],
+                    creditsAmount: '',
+                    creditsNote: '',
+                    skills: [],
+                    skillPickId: '',
+                    skillPickDelta: '+1',
+                    abilities: [],
+                    abilitySearch: '',
+                    abilityPickVal: '',
+                    abilityManual: '',
+                    forcePowers: [],
+                    forceSearch: '',
+                    forcePickVal: '',
+                    forceManual: '',
+                    saberForms: [],
+                    saberPickVal: '',
+                    gearText: '',
+                    repFaction: 'Галактическая Империя',
+                    repDetail: '',
+                    companionText: '',
+                    customText: ''
+                };
+            }
+            updateQuestsBriefingDom();
+        }
+
+        function buildQuestReadinessHtml(dos, diff, cat, sess) {
+            const isAdm = Boolean(sess && sess.isAdmin);
+            const allPlayers = (window.rtQuestBridge && typeof window.rtQuestBridge.getPlayerDossiers === 'function')
+                ? window.rtQuestBridge.getPlayerDossiers()
+                : [];
+
+            if (!dos) {
+                return `
+                <div class="qapp-readiness-box space-y-2.5">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div>
+                            <div class="text-[10px] font-mono-tech text-sky-400 uppercase tracking-wider">📡 Способ Б // Индекс боеготовности персонажа</div>
+                            <div class="font-tech font-bold text-base text-white uppercase">Анализ готовности и подача заявки</div>
+                        </div>
+                        <span class="px-2 py-0.5 rounded-full bg-slate-800 border border-slate-600/60 font-mono-tech text-[10px] text-slate-300">Не авторизован</span>
+                    </div>
+                    <p class="m-0 text-xs text-slate-300 leading-relaxed">
+                        Войди по личному коду из <strong class="text-sky-300">Личного Датапада</strong>, чтобы автоматически рассчитать шансы персонажа на успех, увидеть сильные/слабые стороны и отправить заявку КМ.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-2">
+                        <input id="qappLoginCodeInput" type="text" class="qapp-input !w-auto flex-1 min-w-[170px] font-mono-tech uppercase" placeholder="Код доступа: DT-XXXX-XXXX" value="${escapeAdminHtml(questsUiState.loginCodeDraft)}" oninput="questsUiState.loginCodeDraft=this.value" onkeydown="if(event.key==='Enter'){event.preventDefault();qappInlineLogin();}">
+                        <button type="button" onclick="qappInlineLogin()" class="px-3.5 py-2 rounded-lg bg-sky-600 hover:bg-sky-500 text-white font-tech font-bold text-xs tracking-wider uppercase cursor-pointer border border-sky-400/70" ${questsUiState.loginBusy ? 'disabled' : ''}>
+                            ${questsUiState.loginBusy ? '⏳ Вход...' : '🔑 Войти по коду'}
+                        </button>
+                    </div>
+                    ${questsUiState.loginError ? `<div class="text-xs text-red-300 font-medium">⚠️ ${escapeAdminHtml(questsUiState.loginError)}</div>` : ''}
+                    ${isAdm && allPlayers.length ? `
+                    <div class="pt-2 border-t border-slate-700/55 flex flex-wrap items-center gap-2">
+                        <span class="text-[11px] font-mono-tech text-amber-300">🛡️ ГМ-предпросмотр индекса:</span>
+                        <select class="qapp-select !w-auto text-xs" onchange="qappSetAdminPreviewDossier(this.value)">
+                            <option value="">— Выбрать персонажа для теста —</option>
+                            ${allPlayers.map(p => `<option value="${escapeAdminHtml(p.id)}" ${questsUiState.adminPreviewDossierId === p.id ? 'selected' : ''}>${escapeAdminHtml(p.name)}</option>`).join('')}
+                        </select>
+                    </div>` : ''}
+                </div>`;
+            }
+
+            const r = computeQuestReadiness(dos, diff.id, cat.id);
+            const isPreview = !sess.loggedIn && isAdm;
+
+            return `
+            <div class="qapp-readiness-box space-y-3" style="border-color:${r.verdictColor}66;">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <div>
+                        <div class="text-[10px] font-mono-tech text-sky-400 uppercase tracking-wider">
+                            📡 Индекс боеготовности ${isPreview ? '(ГМ-предпросмотр)' : '// Личный Датапад подключён'}
+                        </div>
+                        <div class="font-tech font-bold text-base sm:text-lg text-white uppercase leading-tight">
+                            ${escapeAdminHtml(dos.name)} <span class="text-xs font-mono-tech font-normal text-slate-400">· HP ${r.hp} · Защ. ${r.defense} · Урон +${r.maxDmg} · ⭐ ${r.rating}</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="px-2.5 py-1 rounded-md font-mono-tech text-xs font-bold border" style="color:${r.verdictColor}; border-color:${r.verdictColor}88; background:${r.verdictColor}1c;">
+                            Шанс успеха: ${r.chancePct}%
+                        </span>
+                        ${isPreview ? `<button type="button" onclick="qappSetAdminPreviewDossier('')" class="text-[11px] text-slate-400 hover:text-white underline bg-transparent border-0 cursor-pointer">Сброс</button>` : ''}
+                    </div>
+                </div>
+
+                <div class="space-y-1">
+                    <div class="flex items-center justify-between text-[11px] font-mono-tech">
+                        <span style="color:${r.verdictColor};" class="font-semibold">${escapeAdminHtml(r.verdict)}</span>
+                        <span class="text-slate-400">${questsUiState.partyMode === 'group' ? '👥 Учтён бонус группы' : '👤 Оценка для соло'}</span>
+                    </div>
+                    <div class="quest-threat-track">
+                        <div class="quest-threat-fill" style="width:${r.chancePct}%; background-color:${r.verdictColor};"></div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+                    <div class="p-2.5 rounded-lg bg-emerald-950/25 border border-emerald-500/35 space-y-1">
+                        <div class="font-mono-tech text-[10px] uppercase tracking-wider text-emerald-300 font-bold">✅ Сильные стороны</div>
+                        ${r.strengths.length
+                            ? r.strengths.map(s => `<div class="text-emerald-100/95 leading-snug">• ${escapeAdminHtml(s)}</div>`).join('')
+                            : '<div class="text-slate-400">• Базовый стартовый профиль</div>'}
+                    </div>
+                    <div class="p-2.5 rounded-lg bg-amber-950/25 border border-amber-500/35 space-y-1">
+                        <div class="font-mono-tech text-[10px] uppercase tracking-wider text-amber-300 font-bold">⚠️ Зоны риска (без блокировки)</div>
+                        ${r.weaknesses.length
+                            ? r.weaknesses.map(w => `<div class="text-amber-100/95 leading-snug">• ${escapeAdminHtml(w)}</div>`).join('')
+                            : '<div class="text-emerald-200">• Критических уязвимостей под эту сложность не выявлено</div>'}
+                    </div>
+                </div>
+            </div>`;
+        }
+
+        function buildQuestRewardsBuilderHtml(dos, diff) {
+            const rw = questsUiState.rewards;
+            const sel = rw.selected || [];
+
+            const chipsHtml = QUEST_REWARD_TYPES.map(rt => {
+                const isAct = sel.includes(rt.id);
+                const cls = isAct ? (rt.id === 'custom' ? 'active-custom' : 'active') : '';
+                return `
+                <button type="button" onclick="qappToggleRewardType('${rt.id}')" class="qapp-reward-chip ${cls}">
+                    <span>${rt.icon}</span>
+                    <span>${escapeAdminHtml(rt.label)}</span>
+                    ${isAct ? '<span class="text-[10px] opacity-90">✓</span>' : ''}
+                </button>`;
+            }).join('');
+
+            const panels = [];
+
+            if (sel.includes('credits')) {
+                const presets = QUEST_CREDIT_PRESETS[diff.id] || QUEST_CREDIT_PRESETS.medium;
+                const missing = !(parseInt(String(rw.creditsAmount || '').replace(/[^\d]/g, ''), 10) > 0);
+                panels.push(`
+                <div class="qapp-detail-panel space-y-2 ${missing ? 'is-missing' : ''}">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <span class="font-tech font-bold text-sm text-amber-300 uppercase">💰 Кредиты — укажи желаемую сумму *</span>
+                        <div class="flex flex-wrap gap-1">
+                            ${presets.map(p => `<button type="button" onclick="qappSetCreditPreset(${p})" class="px-2 py-0.5 rounded bg-amber-950/60 hover:bg-amber-800/70 border border-amber-500/45 text-[11px] font-mono-tech text-amber-200 cursor-pointer">${String(p).replace(/\B(?=(\d{3})+(?!\d))/g, '.')} ₭</button>`).join('')}
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                        <input type="number" min="100" step="500" class="qapp-input font-mono-tech" placeholder="Например: 15000" value="${escapeAdminHtml(rw.creditsAmount)}" oninput="questsUiState.rewards.creditsAmount=this.value">
+                        <input type="text" class="qapp-input" placeholder="Примечание (опц., напр. на ремонт корабля)" value="${escapeAdminHtml(rw.creditsNote)}" oninput="questsUiState.rewards.creditsNote=this.value">
+                    </div>
+                </div>`);
+            }
+
+            if (sel.includes('skills')) {
+                const allSkills = (typeof SKILLS_DB_DATA === 'object' && SKILLS_DB_DATA.skills) || [];
+                const t1 = allSkills.filter(s => s.tier === 1);
+                const t2 = allSkills.filter(s => s.tier === 2);
+                const fmtOpt = (s) => {
+                    const cur = dos ? qappGetDossierSkillVal(dos, s.id) : null;
+                    return `<option value="${escapeAdminHtml(s.id)}" ${rw.skillPickId === s.id ? 'selected' : ''}>${escapeAdminHtml(s.name)}${cur !== null ? ' (сейчас: ' + cur + ')' : ''}</option>`;
+                };
+                const missing = rw.skills.length === 0;
+                panels.push(`
+                <div class="qapp-detail-panel space-y-2 ${missing ? 'is-missing' : ''}">
+                    <div class="font-tech font-bold text-sm text-sky-300 uppercase">📈 Прокачка навыков — укажи какие именно *</div>
+                    <div class="flex flex-wrap gap-2">
+                        <select id="qappSkillSelect" class="qapp-select flex-1 min-w-[200px]" onchange="questsUiState.rewards.skillPickId=this.value">
+                            <option value="">— Выбрать навык из базы —</option>
+                            <optgroup label="Навыки 1-го порядка (характеристики)">${t1.map(fmtOpt).join('')}</optgroup>
+                            <optgroup label="Навыки 2-го порядка (прикладные)">${t2.map(fmtOpt).join('')}</optgroup>
+                        </select>
+                        <select id="qappSkillDelta" class="qapp-select !w-24 font-mono-tech" onchange="questsUiState.rewards.skillPickDelta=this.value">
+                            <option value="+1" ${rw.skillPickDelta === '+1' ? 'selected' : ''}>+1 ур.</option>
+                            <option value="+2" ${rw.skillPickDelta === '+2' ? 'selected' : ''}>+2 ур.</option>
+                            <option value="+3" ${rw.skillPickDelta === '+3' ? 'selected' : ''}>+3 ур.</option>
+                        </select>
+                        <button type="button" onclick="qappAddSkillReward()" class="px-3 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-500 text-white text-xs font-bold cursor-pointer border border-sky-400/70">+ Добавить</button>
+                    </div>
+                    ${rw.skills.length ? `
+                    <div class="flex flex-wrap gap-1.5 pt-1">
+                        ${rw.skills.map((s, idx) => `<span class="qapp-tag-pill">📈 ${escapeAdminHtml(s.name)} <strong class="text-emerald-300">${escapeAdminHtml(s.delta)}</strong>${s.currentVal !== null && s.currentVal !== undefined ? ` <span class="text-slate-400">(сейчас ${s.currentVal})</span>` : ''}<button type="button" onclick="qappRemoveSkillReward(${idx})" title="Удалить">×</button></span>`).join('')}
+                    </div>` : '<div class="text-[11.5px] text-amber-200/85">Выберите навык выше и нажмите «+ Добавить» (можно указать несколько).</div>'}
+                </div>`);
+            }
+
+            if (sel.includes('abilities')) {
+                const allAb = qappGetAllAbilitiesCatalog();
+                const q = (rw.abilitySearch || '').trim().toLowerCase();
+                const filtered = q ? allAb.filter(a => a.name.toLowerCase().includes(q) || a.group.toLowerCase().includes(q)) : allAb;
+                const missing = rw.abilities.length === 0;
+                panels.push(`
+                <div class="qapp-detail-panel space-y-2 ${missing ? 'is-missing' : ''}">
+                    <div class="font-tech font-bold text-sm text-amber-300 uppercase">⚡ Способности — укажи конкретные названия *</div>
+                    <input type="text" class="qapp-input text-xs" placeholder="🔍 Фильтр по списку способностей (напр. Критический удар, Саботаж, Адреналин...)" value="${escapeAdminHtml(rw.abilitySearch)}" oninput="questsUiState.rewards.abilitySearch=this.value; updateQuestsBriefingDom();">
+                    <div class="flex flex-wrap gap-2">
+                        <select id="qappAbilitySelect" class="qapp-select flex-1 min-w-[210px]" onchange="questsUiState.rewards.abilityPickVal=this.value">
+                            <option value="">— Выбрать способность (${filtered.length}) —</option>
+                            ${filtered.map(a => {
+                                const v = `${a.kind}||${a.name}`;
+                                return `<option value="${escapeAdminHtml(v)}" ${rw.abilityPickVal === v ? 'selected' : ''}>[${escapeAdminHtml(a.kind)}] ${escapeAdminHtml(a.name)} — ${escapeAdminHtml(a.group)}</option>`;
+                            }).join('')}
+                        </select>
+                        <button type="button" onclick="qappAddAbilityReward(false)" class="px-3 py-1.5 rounded-lg bg-amber-600 hover:bg-amber-500 text-white text-xs font-bold cursor-pointer border border-amber-400/70">+ Из списка</button>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <input id="qappAbilityManual" type="text" class="qapp-input flex-1 min-w-[180px] text-xs" placeholder="Или впиши редкую / особую способность вручную..." value="${escapeAdminHtml(rw.abilityManual)}" oninput="questsUiState.rewards.abilityManual=this.value" onkeydown="if(event.key==='Enter'){event.preventDefault();qappAddAbilityReward(true);}">
+                        <button type="button" onclick="qappAddAbilityReward(true)" class="px-3 py-1.5 rounded-lg bg-slate-700 hover:bg-slate-600 text-white text-xs font-semibold cursor-pointer border border-slate-500">+ Вручную</button>
+                    </div>
+                    ${rw.abilities.length ? `
+                    <div class="flex flex-wrap gap-1.5 pt-1">
+                        ${rw.abilities.map((a, idx) => `<span class="qapp-tag-pill" style="border-color:rgba(245,158,11,0.55); background:rgba(245,158,11,0.14);">⚡ ${escapeAdminHtml(a.name)} <span class="text-amber-300/90 text-[10px]">[${escapeAdminHtml(a.kind)}]</span><button type="button" onclick="qappRemoveAbilityReward(${idx})" title="Удалить">×</button></span>`).join('')}
+                    </div>` : '<div class="text-[11.5px] text-amber-200/85">Добавьте минимум одну конкретную способность.</div>'}
+                </div>`);
+            }
+
+            if (sel.includes('force')) {
+                const allFp = qappGetAllForcePowersCatalog();
+                const q = (rw.forceSearch || '').trim().toLowerCase();
+                const filtered = q ? allFp.filter(p => p.name.toLowerCase().includes(q) || p.cat.toLowerCase().includes(q)) : allFp;
+                const forceStat = dos ? qappGetDossierSkillVal(dos, 'force') : null;
+                const sideBadge = { light: 'Светлая', dark: 'Тёмная', neutral: 'Нейтрал' };
+                const missing = rw.forcePowers.length === 0;
+                panels.push(`
+                <div class="qapp-detail-panel space-y-2 ${missing ? 'is-missing' : ''}">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <span class="font-tech font-bold text-sm text-purple-300 uppercase">🔮 Способности Силы — укажи какие техники *</span>
+                        ${forceStat === 0 ? '<span class="text-[10.5px] font-mono-tech text-amber-300">⚠️ У персонажа Сила = 0 (потребуется сюжетное пробуждение/согласование КМ)</span>' : ''}
+                    </div>
+                    <input type="text" class="qapp-input text-xs" placeholder="🔍 Поиск среди 99 техник Силы (напр. Телекинез, Молния, Исцеление...)" value="${escapeAdminHtml(rw.forceSearch)}" oninput="questsUiState.rewards.forceSearch=this.value; updateQuestsBriefingDom();">
+                    <div class="flex flex-wrap gap-2">
+                        <select id="qappForceSelect" class="qapp-select flex-1 min-w-[210px]" onchange="questsUiState.rewards.forcePickVal=this.value">
+                            <option value="">— Выбрать технику Силы (${filtered.length}) —</option>
+                            ${filtered.map(p => {
+                                const v = `${p.side}||${p.name}`;
+                                return `<option value="${escapeAdminHtml(v)}" ${rw.forcePickVal === v ? 'selected' : ''}>[${sideBadge[p.side] || 'Нейтрал'}] ${escapeAdminHtml(p.name)}${p.cost ? ' (' + escapeAdminHtml(p.cost) + ')' : ''}</option>`;
+                            }).join('')}
+                        </select>
+                        <button type="button" onclick="qappAddForceReward(false)" class="px-3 py-1.5 rounded-lg bg-purple-700 hover:bg-purple-600 text-white text-xs font-bold cursor-pointer border border-purple-400/70">+ Добавить</button>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <input id="qappForceManual" type="text" class="qapp-input flex-1 min-w-[180px] text-xs" placeholder="Или впиши технику Силы вручную..." value="${escapeAdminHtml(rw.forceManual)}" oninput="questsUiState.rewards.forceManual=this.value" onkeydown="if(event.key==='Enter'){event.preventDefault();qappAddForceReward(true);}">
+                        <button type="button" onclick="qappAddForceReward(true)" class="px-3 py-1.5 rounded-lg bg-slate-700 hover:bg-slate-600 text-white text-xs font-semibold cursor-pointer border border-slate-500">+ Вручную</button>
+                    </div>
+                    ${rw.forcePowers.length ? `
+                    <div class="flex flex-wrap gap-1.5 pt-1">
+                        ${rw.forcePowers.map((f, idx) => `<span class="qapp-tag-pill" style="border-color:rgba(192,132,252,0.55); background:rgba(147,51,234,0.18);">🔮 ${escapeAdminHtml(f.name)}<button type="button" onclick="qappRemoveForceReward(${idx})" title="Удалить">×</button></span>`).join('')}
+                    </div>` : '<div class="text-[11.5px] text-amber-200/85">Выберите технику Силы и нажмите «+ Добавить».</div>'}
+                </div>`);
+            }
+
+            if (sel.includes('saber_form')) {
+                const forms = qappGetAllSaberFormsCatalog();
+                const missing = rw.saberForms.length === 0;
+                panels.push(`
+                <div class="qapp-detail-panel space-y-2 ${missing ? 'is-missing' : ''}">
+                    <div class="font-tech font-bold text-sm text-cyan-300 uppercase">⚔️ Форма фехтования / стиль — укажи какую *</div>
+                    <div class="flex flex-wrap gap-2">
+                        <select id="qappSaberSelect" class="qapp-select flex-1 min-w-[210px]" onchange="questsUiState.rewards.saberPickVal=this.value">
+                            <option value="">— Выбрать форму или стиль —</option>
+                            ${forms.map(f => `<option value="${escapeAdminHtml(f)}" ${rw.saberPickVal === f ? 'selected' : ''}>${escapeAdminHtml(f)}</option>`).join('')}
+                        </select>
+                        <button type="button" onclick="qappAddSaberReward()" class="px-3 py-1.5 rounded-lg bg-cyan-700 hover:bg-cyan-600 text-white text-xs font-bold cursor-pointer border border-cyan-400/70">+ Добавить</button>
+                    </div>
+                    ${rw.saberForms.length ? `
+                    <div class="flex flex-wrap gap-1.5 pt-1">
+                        ${rw.saberForms.map((f, idx) => `<span class="qapp-tag-pill">⚔️ ${escapeAdminHtml(f)}<button type="button" onclick="qappRemoveSaberReward(${idx})" title="Удалить">×</button></span>`).join('')}
+                    </div>` : '<div class="text-[11.5px] text-amber-200/85">Выберите форму фехтования и нажмите «+ Добавить».</div>'}
+                </div>`);
+            }
+
+            if (sel.includes('gear')) {
+                const suggestions = qappGetGearSuggestions();
+                const missing = !(rw.gearText || '').trim();
+                panels.push(`
+                <div class="qapp-detail-panel space-y-2 ${missing ? 'is-missing' : ''}">
+                    <div class="font-tech font-bold text-sm text-emerald-300 uppercase">🛡️ Снаряжение / Корабль — укажи что именно *</div>
+                    <input type="text" list="qappGearDatalist" class="qapp-input" placeholder="Например: Карабин EE-3, Генератор невидимости, Истребитель Z-95, модификация прицела..." value="${escapeAdminHtml(rw.gearText)}" oninput="questsUiState.rewards.gearText=this.value">
+                    <datalist id="qappGearDatalist">
+                        ${suggestions.map(n => `<option value="${escapeAdminHtml(n)}"></option>`).join('')}
+                    </datalist>
+                </div>`);
+            }
+
+            if (sel.includes('reputation')) {
+                const missing = !(rw.repDetail || '').trim();
+                panels.push(`
+                <div class="qapp-detail-panel space-y-2 ${missing ? 'is-missing' : ''}">
+                    <div class="font-tech font-bold text-sm text-indigo-300 uppercase">🎖️ Репутация / Рейтинг / Звание — уточни запрос *</div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                        <select class="qapp-select" onchange="questsUiState.rewards.repFaction=this.value">
+                            ${QUEST_REP_FACTIONS.map(f => `<option value="${escapeAdminHtml(f)}" ${rw.repFaction === f ? 'selected' : ''}>${escapeAdminHtml(f)}</option>`).join('')}
+                        </select>
+                        <input type="text" class="qapp-input" placeholder="Например: +15 репутации / повышение звания / +10 рейтинга" value="${escapeAdminHtml(rw.repDetail)}" oninput="questsUiState.rewards.repDetail=this.value">
+                    </div>
+                </div>`);
+            }
+
+            if (sel.includes('companion')) {
+                const missing = !(rw.companionText || '').trim();
+                panels.push(`
+                <div class="qapp-detail-panel space-y-2 ${missing ? 'is-missing' : ''}">
+                    <div class="font-tech font-bold text-sm text-teal-300 uppercase">🤝 Компаньон / Союзник — опиши желаемого NPC *</div>
+                    <input type="text" class="qapp-input" placeholder="Например: дроид-механик, снайпер-наёмник, бывший офицер или конкретный сюжетный NPC..." value="${escapeAdminHtml(rw.companionText)}" oninput="questsUiState.rewards.companionText=this.value">
+                </div>`);
+            }
+
+            if (sel.includes('custom')) {
+                const missing = !(rw.customText || '').trim();
+                panels.push(`
+                <div class="qapp-detail-panel space-y-2 ${missing ? 'is-missing' : ''}" style="border-color:rgba(192,132,252,0.55);">
+                    <div class="font-tech font-bold text-sm text-purple-300 uppercase">✨ Свой вариант награды — опиши свой запрос *</div>
+                    <textarea class="qapp-textarea !min-h-[64px]" placeholder="Любая нестандартная награда: секретная информация, база/недвижимость, снятие розыска, доступ к редкой локации, уникальный артефакт, сюжетная услуга..." oninput="questsUiState.rewards.customText=this.value">${escapeAdminHtml(rw.customText)}</textarea>
+                </div>`);
+            }
+
+            return `
+            <div class="space-y-2.5">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <label class="text-[11px] font-mono-tech text-amber-300 uppercase tracking-wider font-bold">
+                        🏆 Предпочитаемая награда (выбери 1 или несколько и уточни детали) *
+                    </label>
+                    <span class="text-[10.5px] font-mono-tech text-slate-400">Выбрано типов: ${sel.length}</span>
+                </div>
+                <div class="flex flex-wrap gap-1.5">${chipsHtml}</div>
+                ${panels.length ? `<div class="space-y-2 pt-1">${panels.join('')}</div>` : '<div class="text-xs text-slate-400 italic">Нажмите на нужные типы наград выше — для каждого откроется поле точного указания (сумма, конкретный навык/способность или свой вариант).</div>'}
+            </div>`;
+        }
+
+        function buildQuestApplicationSectionHtml(cat, diff, contractCode) {
+            const sess = qappGetActiveSession();
+            const dos = qappGetAnalyzedDossier(sess);
+            const readinessHtml = buildQuestReadinessHtml(dos, diff, cat, sess);
+            const myQuestReqs = (sess.requests || []).filter(r => r && r.type === 'quest');
+            const allPlayers = (window.rtQuestBridge && typeof window.rtQuestBridge.getPlayerDossiers === 'function')
+                ? window.rtQuestBridge.getPlayerDossiers().filter(p => !dos || p.id !== dos.id)
+                : [];
+
+            const recentReqsHtml = myQuestReqs.length ? `
+            <div class="pt-3 border-t border-slate-700/50 space-y-2">
+                <div class="text-[10.5px] font-mono-tech text-sky-300 uppercase tracking-wider font-bold">📜 Твои отправленные заявки на квесты (${myQuestReqs.length})</div>
+                <div class="space-y-1.5">
+                    ${myQuestReqs.slice(0, 4).map(r => {
+                        const stMap = {
+                            pending:  { txt: '⏳ На рассмотрении', cls: 'text-amber-200 border-amber-500/50 bg-amber-950/35' },
+                            approved: { txt: '✅ Принято КМ',      cls: 'text-emerald-200 border-emerald-500/50 bg-emerald-950/35' },
+                            rejected: { txt: '❌ Отклонено',       cls: 'text-red-200 border-red-500/50 bg-red-950/35' }
+                        };
+                        const st = stMap[r.status] || stMap.pending;
+                        return `
+                        <div class="p-2.5 rounded-lg bg-black/45 border border-slate-700/55 text-xs space-y-1">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <span class="font-mono-tech text-sky-300 font-bold">${escapeAdminHtml(r.id || '')}</span>
+                                <span class="px-2 py-0.5 rounded-full border text-[10px] font-mono-tech font-bold ${st.cls}">${st.txt}</span>
+                            </div>
+                            <div class="text-slate-200 leading-snug">${escapeAdminHtml(r.summary || '')}</div>
+                            ${r.gmComment ? `<div class="text-amber-200 bg-amber-950/30 px-2 py-1 rounded text-[11.5px]">💬 Ответ КМ: ${escapeAdminHtml(r.gmComment)}</div>` : ''}
+                        </div>`;
+                    }).join('')}
+                </div>
+            </div>` : '';
+
+            return `
+            <div class="space-y-3 pt-1 border-t border-sky-500/30">
+                ${readinessHtml}
+
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <button type="button" onclick="qappToggleFormOpen()" class="w-full sm:w-auto flex-1 px-4 py-2.5 rounded-xl font-tech font-bold text-sm tracking-[0.09em] uppercase cursor-pointer transition-all flex items-center justify-center gap-2 ${questsUiState.formOpen ? 'bg-slate-800 border border-sky-400/70 text-sky-200' : 'bg-gradient-to-r from-sky-600 to-blue-700 hover:from-sky-500 hover:to-blue-600 border border-sky-400/80 text-white shadow-lg shadow-sky-900/40'}">
+                        <span>${questsUiState.formOpen ? '▲ Свернуть форму заявки' : '📝 Подать заявку на контракт [' + escapeAdminHtml(contractCode) + ']'}</span>
+                    </button>
+                </div>
+
+                ${questsUiState.lastSubmitMsg ? `<div class="p-3 rounded-xl bg-emerald-950/55 border border-emerald-400/60 text-emerald-100 text-xs sm:text-[13px] font-semibold">${escapeAdminHtml(questsUiState.lastSubmitMsg)}</div>` : ''}
+
+                ${questsUiState.formOpen ? `
+                <div id="questApplicationPanel" class="p-4 rounded-xl bg-slate-950/85 border border-sky-500/45 space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-slate-700/55">
+                        <div>
+                            <div class="text-[10px] font-mono-tech text-sky-400 uppercase tracking-wider">Форма контракта // Синхронизировано с Брифинг-Терминалом</div>
+                            <div class="font-tech font-bold text-base sm:text-lg text-white uppercase">
+                                ${cat.icon} ${escapeAdminHtml(cat.name)} · <span style="color:${diff.color};">${escapeAdminHtml(diff.name)}</span>
+                            </div>
+                        </div>
+                        <span class="px-2 py-0.5 rounded font-mono-tech text-[11px] font-bold border" style="color:${diff.color}; border-color:${diff.color}77; background:${diff.color}18;">${escapeAdminHtml(contractCode)}</span>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div class="space-y-1.5">
+                            <label class="block text-[11px] font-mono-tech text-slate-300 uppercase">Формат участия</label>
+                            <div class="flex gap-2">
+                                <button type="button" onclick="qappSetPartyMode('solo')" class="flex-1 py-1.5 px-2.5 rounded-lg text-xs font-bold border cursor-pointer ${questsUiState.partyMode === 'solo' ? 'bg-sky-700/75 border-sky-400 text-white' : 'bg-slate-900 border-slate-700 text-slate-300'}">👤 Соло</button>
+                                <button type="button" onclick="qappSetPartyMode('group')" class="flex-1 py-1.5 px-2.5 rounded-lg text-xs font-bold border cursor-pointer ${questsUiState.partyMode === 'group' ? 'bg-sky-700/75 border-sky-400 text-white' : 'bg-slate-900 border-slate-700 text-slate-300'}">👥 Группа</button>
+                            </div>
+                        </div>
+                        <div class="space-y-1.5">
+                            <label class="block text-[11px] font-mono-tech text-slate-300 uppercase">Желаемая планета / локация</label>
+                            <input type="text" class="qapp-input" placeholder="Например: Нар-Шаддаа, Рилот или на усмотрение КМ" value="${escapeAdminHtml(questsUiState.locationText)}" oninput="questsUiState.locationText=this.value">
+                        </div>
+                    </div>
+
+                    ${questsUiState.partyMode === 'group' ? `
+                    <div class="space-y-1.5 p-2.5 rounded-lg bg-sky-950/25 border border-sky-500/35">
+                        <label class="block text-[11px] font-mono-tech text-sky-300 uppercase">Состав группы (укажи напарников)</label>
+                        <input type="text" class="qapp-input" placeholder="Имена персонажей-участников..." value="${escapeAdminHtml(questsUiState.partyMembersText)}" oninput="questsUiState.partyMembersText=this.value">
+                        ${allPlayers.length ? `
+                        <div class="flex flex-wrap gap-1 pt-0.5">
+                            ${allPlayers.map(p => `<button type="button" onclick="qappAppendPartyPlayer('${escapeAdminHtml(p.name).replace(/'/g, "\'")}')" class="px-2 py-0.5 rounded bg-slate-800 hover:bg-sky-800/70 border border-slate-600 text-[11px] text-slate-200 cursor-pointer">+ ${escapeAdminHtml(p.name)}</button>`).join('')}
+                        </div>` : ''}
+                    </div>` : ''}
+
+                    <div class="space-y-1.5">
+                        <label class="block text-[11px] font-mono-tech text-slate-300 uppercase">Цель квеста / сюжетная завязка *</label>
+                        <textarea class="qapp-textarea" placeholder="Опиши, чего персонаж хочет добиться, с кем столкнуться или какую личную ветку развить..." oninput="questsUiState.goalText=this.value">${escapeAdminHtml(questsUiState.goalText)}</textarea>
+                    </div>
+
+                    ${buildQuestRewardsBuilderHtml(dos, diff)}
+
+                    <div class="space-y-1.5">
+                        <label class="block text-[11px] font-mono-tech text-slate-300 uppercase">Дополнительный комментарий для КМ (опционально)</label>
+                        <input type="text" class="qapp-input" placeholder="Удобное время, пожелания по темпу, наличие компаньонов в сцене..." value="${escapeAdminHtml(questsUiState.commentText)}" oninput="questsUiState.commentText=this.value">
+                    </div>
+
+                    ${(diff.id === 'hard' || diff.id === 'deadly') ? `
+                    <label class="flex items-start gap-2.5 p-2.5 rounded-lg ${diff.id === 'deadly' ? 'bg-red-950/45 border-red-500/55 text-red-100' : 'bg-amber-950/40 border-orange-500/55 text-orange-100'} border text-xs cursor-pointer">
+                        <input type="checkbox" class="mt-0.5 accent-red-500" ${questsUiState.riskAck ? 'checked' : ''} onchange="questsUiState.riskAck=this.checked; questsUiState.validationError='';">
+                        <span>Я ознакомлен с уровнем сложности <strong>${escapeAdminHtml(diff.name)}</strong> и осознаю риск ${diff.id === 'deadly' ? 'гибели персонажа' : 'тяжёлых ранений или потери конечностей'}.</span>
+                    </label>` : ''}
+
+                    ${questsUiState.validationError ? `
+                    <div class="p-2.5 rounded-lg bg-red-950/60 border border-red-500/65 text-red-100 text-xs font-medium">
+                        ⚠️ ${escapeAdminHtml(questsUiState.validationError)}
+                    </div>` : ''}
+
+                    <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+                        <button type="button" onclick="qappCopyApplicationText()" class="px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-600 text-slate-200 font-tech font-bold text-xs tracking-wider uppercase cursor-pointer">
+                            📋 Скопировать текстом
+                        </button>
+                        <button type="button" onclick="qappSubmitQuestRequest()" class="px-5 py-2.5 rounded-lg bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 border border-emerald-400/80 text-white font-tech font-bold text-sm tracking-wider uppercase cursor-pointer shadow-md" ${questsUiState.submitting ? 'disabled' : ''}>
+                            ${questsUiState.submitting ? '⏳ Отправка...' : '📨 Отправить заявку КМ'}
+                        </button>
+                    </div>
+                </div>` : ''}
+
+                ${recentReqsHtml}
+            </div>`;
+        }
 
         function setQuestBriefingCat(catId, scrollToTop = false) {
             questsUiState.catId = catId;
@@ -11205,6 +12483,7 @@
 
         function setQuestBriefingDiff(diffId, scrollToTop = false) {
             questsUiState.diffId = diffId;
+            questsUiState.riskAck = false;
             updateQuestsBriefingDom();
             if (scrollToTop) {
                 const el = document.getElementById('questsBriefingSection');
@@ -11307,6 +12586,8 @@
                 <div class="p-3 rounded-xl ${diff.id === 'deadly' ? 'bg-red-950/55 border-red-500/65 text-red-100' : 'bg-amber-950/45 border-orange-500/60 text-orange-100'} border text-xs sm:text-[13px] font-medium leading-relaxed">
                     ${escapeAdminHtml(diff.warning)}
                 </div>` : ''}
+
+                ${buildQuestApplicationSectionHtml(cat, diff, contractCode)}
             </div>`;
         }
 
@@ -11330,6 +12611,7 @@
             if (!host) { render(); return; }
             host.innerHTML = buildQuestsBriefingInnerHtml();
             buildQuestsCardsSyncClasses();
+            if (typeof replaceCreditSymbolsIn === 'function') replaceCreditSymbolsIn(host);
         }
 
         function renderDatabaseQuestsView() {
@@ -48746,6 +50028,10 @@
             return { ok: true };
         }
 
+        if (req.type === 'quest') {
+            return { ok: true, noCmsChange: true };
+        }
+
         return { ok: false, error: 'Неизвестный тип заявки' };
     }
 
@@ -48867,6 +50153,7 @@
                     '<button type="button" class="rt-nav-btn ' + (rtState.playerTab === 'equip' ? 'active' : '') + '" data-rt-action="player-tab" data-val="equip"><span>🛡️ Экипировка</span>' + (equipDiffCount ? '<span class="rt-count gold">' + equipDiffCount + '</span>' : '') + '</button>' +
                     '<button type="button" class="rt-nav-btn ' + (rtState.playerTab === 'sell' ? 'active' : '') + '" data-rt-action="player-tab" data-val="sell"><span>💰 Продажа (35%)</span>' + (sellCount ? '<span class="rt-count gold">' + sellCount + '</span>' : '') + '</button>' +
                     '<button type="button" class="rt-nav-btn ' + (rtState.playerTab === 'history' ? 'active' : '') + '" data-rt-action="player-tab" data-val="history"><span>📜 Мои заявки</span>' + (pendingMyReqs ? '<span class="rt-count">' + pendingMyReqs + '</span>' : '') + '</button>' +
+                    '<button type="button" class="rt-nav-btn" data-rt-action="open-quest-form" style="border-color:rgba(56,189,248,0.35);"><span>🎯 Заявка на квест</span><span class="rt-count">↗</span></button>' +
                 '</nav>' +
                 '<div style="margin-top:auto; display:flex; flex-direction:column; gap:7px;">' +
                     '<button type="button" class="rt-btn sm" data-rt-action="refresh-player">🔄 Обновить статусы</button>' +
@@ -49376,7 +50663,7 @@
 
     function rtRenderHistoryTab() {
         const reqs = rtState.playerRequests || [];
-        const typeLabel = { purchase: '🛒 Покупка (₭)', holonet: '✨ HoloNet (✦)', service: '🔧 Услуга цеха', sell: '💰 Продажа', equip: '🛡️ Экипировка' };
+        const typeLabel = { purchase: '🛒 Покупка (₭)', holonet: '✨ HoloNet (✦)', service: '🔧 Услуга цеха', sell: '💰 Продажа', equip: '🛡️ Экипировка', quest: '🎯 Заявка на квест' };
         const statusPill = function(st) {
             if (st === 'approved') return '<span class="rt-pill ok">✅ Одобрено</span>';
             if (st === 'rejected') return '<span class="rt-pill err">❌ Отклонено</span>';
@@ -49391,6 +50678,9 @@
                 let deltaStr = '';
                 if (r.type === 'holonet') {
                     deltaStr = '<span style="color:#fbbf24; font-weight:800;">✦ ' + r.referralsDelta + ' очков</span>';
+                } else if (r.type === 'quest') {
+                    const ch = r.payload && r.payload.readiness ? r.payload.readiness.chancePct : null;
+                    deltaStr = ch !== null ? '<span class="rt-pill cyan">Готовность ' + ch + '%</span>' : '';
                 } else if (r.type !== 'equip') {
                     deltaStr = hasPendingUnique
                         ? '<span style="color:#fde68a; font-weight:700;">+' + rtFormatCredits(r.creditsDelta) + ' ₭ + оценка ГМ</span>'
@@ -49465,12 +50755,14 @@
     }
 
     function rtRenderGmQueueTab(pendingGr75Count) {
+        const pendingQuestsCount = (rtState.gmRequests || []).filter(function(r) { return r.status === 'pending' && r.type === 'quest'; }).length;
         const list = (rtState.gmRequests || []).filter(function(r) {
             if (rtState.gmQueueFilter === 'gr75') return r.status === 'pending' && r.isGr75;
+            if (rtState.gmQueueFilter === 'quest') return r.status === 'pending' && r.type === 'quest';
             if (rtState.gmQueueFilter === 'pending') return r.status === 'pending';
             return true;
         });
-        const typeLabel = { purchase: '🛒 Покупка (₭)', holonet: '✨ HoloNet (✦)', service: '🔧 Услуга цеха', sell: '💰 Продажа', equip: '🛡️ Экипировка' };
+        const typeLabel = { purchase: '🛒 Покупка (₭)', holonet: '✨ HoloNet (✦)', service: '🔧 Услуга цеха', sell: '💰 Продажа', equip: '🛡️ Экипировка', quest: '🎯 Заявка на квест' };
 
         const cardsHtml = !list.length
             ? '<div class="rt-panel" style="text-align:center; color:#94a3b8; padding:28px;">Заявок в выбранном фильтре нет.</div>'
@@ -49539,6 +50831,36 @@
                             return '<div style="font-size:12.5px; padding:5px 8px; background:rgba(4,9,18,0.65); border-radius:6px;">• <b>' + rtEsc(d.targetName) + '</b> [' + rtEsc(d.slotLabel) + ']: <span style="color:#94a3b8;">' + rtEsc(d.oldItemName) + '</span> → <span style="color:#6ee7b7; font-weight:700;">' + rtEsc(d.newItemName) + '</span></div>';
                         }).join('') +
                     '</div>';
+                } else if (r.type === 'quest') {
+                    const qp = r.payload || {};
+                    const rd = qp.readiness || null;
+                    const rews = Array.isArray(qp.rewards) ? qp.rewards : [];
+                    detailHtml = '<div style="margin-top:8px; display:flex; flex-direction:column; gap:6px; font-size:12.5px;">' +
+                        '<div style="display:flex; flex-wrap:wrap; gap:6px; align-items:center;">' +
+                            (qp.contractCode ? '<span class="rt-pill cyan">' + rtEsc(qp.contractCode) + '</span>' : '') +
+                            (qp.catName ? '<span class="rt-pill">' + rtEsc(qp.catName) + '</span>' : '') +
+                            (qp.diffName ? '<span class="rt-pill ' + (qp.diffId === 'deadly' ? 'err' : (qp.diffId === 'hard' ? 'warn' : 'ok')) + '">Сложность: ' + rtEsc(qp.diffName) + '</span>' : '') +
+                            (rd ? '<span class="rt-pill cyan">📡 Боеготовность: ' + rd.chancePct + '% (' + rtEsc(rd.verdict || '') + ')</span>' : '') +
+                        '</div>' +
+                        '<div style="padding:7px 9px; background:rgba(4,9,18,0.68); border-radius:7px; line-height:1.45;">' +
+                            '<div><b>Формат:</b> ' + (qp.partyMode === 'group' ? ('👥 Группа' + (qp.partyMembers ? ' (' + rtEsc(qp.partyMembers) + ')' : '')) : '👤 Соло') + ' · <b>Локация:</b> ' + rtEsc(qp.location || 'На усмотрение КМ') + '</div>' +
+                            (qp.goal ? '<div style="margin-top:4px;"><b>Цель / завязка:</b> ' + rtEsc(qp.goal) + '</div>' : '') +
+                        '</div>' +
+                        (rews.length
+                            ? '<div style="padding:7px 9px; background:rgba(120,53,15,0.18); border:1px solid rgba(251,191,36,0.35); border-radius:7px;">' +
+                                  '<div style="font-size:11px; color:#fde68a; font-weight:800; text-transform:uppercase; margin-bottom:4px;">🏆 Запрошенные награды</div>' +
+                                  rews.map(function(rw) {
+                                      return '<div style="margin-top:2px;">• <b style="color:#fde68a;">' + rtEsc(rw.label) + ':</b> <span style="color:#f8fafc;">' + rtEsc(rw.detail) + '</span></div>';
+                                  }).join('') +
+                              '</div>'
+                            : '') +
+                        (rd && ((rd.strengths && rd.strengths.length) || (rd.weaknesses && rd.weaknesses.length))
+                            ? '<div style="display:grid; grid-template-columns:1fr 1fr; gap:6px; font-size:11.5px;">' +
+                                  '<div style="padding:6px 8px; background:rgba(6,78,59,0.2); border-radius:6px; color:#a7f3d0;"><b>Сильные:</b> ' + rtEsc((rd.strengths || []).join('; ') || '—') + '</div>' +
+                                  '<div style="padding:6px 8px; background:rgba(127,29,29,0.2); border-radius:6px; color:#fecaca;"><b>Риски:</b> ' + rtEsc((rd.weaknesses || []).join('; ') || '—') + '</div>' +
+                              '</div>'
+                            : '') +
+                    '</div>';
                 }
 
                 const gr75Box = (r.isGr75 && isPending)
@@ -49549,7 +50871,7 @@
                 const playerComment = r.payload && r.payload.comment ? r.payload.comment : '';
                 const totalLabel = r.type === 'holonet'
                     ? '<span style="font-size:12.5px; font-weight:800; color:#fbbf24;">Итог: ✦ ' + computedRefsDelta + ' очк.</span>'
-                    : (r.type !== 'equip'
+                    : (r.type !== 'equip' && r.type !== 'quest'
                         ? '<span style="font-size:12.5px; font-weight:800; color:' + (computedCreditsDelta >= 0 ? '#6ee7b7' : '#fde047') + ';">Итог: ' + (computedCreditsDelta > 0 ? '+' : '') + rtFormatCredits(computedCreditsDelta) + ' ₭</span>'
                         : '');
 
@@ -49574,7 +50896,7 @@
                                   '<div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">' +
                                       totalLabel +
                                       '<button type="button" class="rt-btn sm danger" data-rt-action="gm-reject" data-id="' + rtEsc(r.id) + '" ' + (rtState.loading ? 'disabled' : '') + '>' + (r.isGr75 ? '🚫 Отказать в доступе GR-75' : '❌ Отклонить') + '</button>' +
-                                      '<button type="button" class="rt-btn sm success" data-rt-action="gm-approve" data-id="' + rtEsc(r.id) + '" ' + (rtState.loading ? 'disabled' : '') + '>' + (r.isGr75 ? '✅ Подтвердить GR-75 и одобрить' : '✅ Одобрить и применить') + '</button>' +
+                                      '<button type="button" class="rt-btn sm success" data-rt-action="gm-approve" data-id="' + rtEsc(r.id) + '" ' + (rtState.loading ? 'disabled' : '') + '>' + (r.type === 'quest' ? '✅ Принять квест' : (r.isGr75 ? '✅ Подтвердить GR-75 и одобрить' : '✅ Одобрить и применить')) + '</button>' +
                                   '</div>' +
                               '</div>'
                             : '<div style="margin-top:8px; font-size:12px; color:#94a3b8;">Статус: <b>' + (r.status === 'approved' ? '✅ Одобрено' : '❌ Отклонено') + '</b>' + (r.gmComment ? ' · Комментарий: ' + rtEsc(r.gmComment) : '') + '</div>') +
@@ -49588,6 +50910,7 @@
                     '<div><h3 class="rt-section-title">📥 Входящие заявки игроков</h3><p class="rt-section-desc">После одобрения изменения сразу применяются к досье. Затем нажми «Опубликовать правки» в верхней админ-панели сайта.</p></div>' +
                     '<div style="display:flex; gap:7px; align-items:center; flex-wrap:wrap;">' +
                         '<button type="button" class="rt-chip ' + (rtState.gmQueueFilter === 'pending' ? 'active' : '') + '" data-rt-action="gm-qfilter" data-val="pending">⏳ Ожидают</button>' +
+                        '<button type="button" class="rt-chip ' + (rtState.gmQueueFilter === 'quest' ? 'active-amber' : '') + '" data-rt-action="gm-qfilter" data-val="quest">🎯 Квесты (' + pendingQuestsCount + ')</button>' +
                         '<button type="button" class="rt-chip ' + (rtState.gmQueueFilter === 'gr75' ? 'active-purple' : '') + '" data-rt-action="gm-qfilter" data-val="gr75">🛸 GR-75 (' + pendingGr75Count + ')</button>' +
                         '<button type="button" class="rt-chip ' + (rtState.gmQueueFilter === 'all' ? 'active' : '') + '" data-rt-action="gm-qfilter" data-val="all">📋 Все</button>' +
                         '<button type="button" class="rt-btn sm" data-rt-action="gm-refresh">🔄 Обновить</button>' +
@@ -49787,6 +51110,17 @@
             return;
         }
         if (action === 'player-tab') { rtState.playerTab = val; rtRender(); return; }
+        if (action === 'open-quest-form') {
+            rtState.open = false;
+            rtRender();
+            if (typeof questsUiState === 'object' && questsUiState) questsUiState.formOpen = true;
+            if (typeof navigate === 'function') navigate('database:quests');
+            setTimeout(function() {
+                const el = document.getElementById('questApplicationPanel') || document.getElementById('questsBriefingSection');
+                if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }, 120);
+            return;
+        }
         if (action === 'gm-tab') { rtState.gmTab = val; rtRender(); return; }
         if (action === 'gm-qfilter') { rtState.gmQueueFilter = val; rtRender(); return; }
         if (action === 'shop-ch') { rtState.shopChannel = val; rtState.shopSub = 'all'; rtRender(); return; }
@@ -50138,7 +51472,9 @@
             if (action === 'gm-approve') {
                 const applied = rtApplyApprovedRequestToCms(req, finalCreditsDelta, finalReferralsDelta);
                 if (!applied.ok) rtToast('В таблице одобрено, но ошибка применения к досье: ' + applied.error, true);
-                else {
+                else if (applied.noCmsChange) {
+                    rtToast('✅ Заявка на квест ' + id + ' принята! Статус и ответ сохранены в Google Таблице.');
+                } else {
                     rtState.equipDraft = null;
                     rtMarkDirty();
                     rtToast('✅ Одобрено и применено к досье! Нажми «Опубликовать правки» в верхней панели админа.');
@@ -50204,6 +51540,84 @@
         }
     }
 
+    window.rtQuestBridge = {
+        getSession: function() {
+            const dos = rtState.playerDossierId ? rtGetDossier(rtState.playerDossierId) : null;
+            return {
+                loggedIn: Boolean(rtState.playerDossierId && dos),
+                authCode: rtState.authCode || '',
+                dossierId: rtState.playerDossierId || '',
+                dossier: dos,
+                companions: dos ? rtGetPlayerCompanions(dos) : [],
+                requests: rtState.playerRequests || [],
+                isAdmin: rtIsAdmin(),
+                isDemo: rtIsDemoMode(),
+                scriptConfigured: Boolean(rtGetScriptUrl())
+            };
+        },
+        getPlayerDossiers: function() {
+            return rtGetPlayerDossiers();
+        },
+        loginByCode: async function(code) {
+            const clean = String(code || '').trim().toUpperCase();
+            if (!clean) return { ok: false, error: 'Введите код доступа.' };
+            const res = await rtApiCall({ action: 'auth_player', code: clean });
+            if (!res || !res.ok) return { ok: false, error: (res && res.error) || 'Неверный код доступа.' };
+            rtState.authCode = clean;
+            rtState.playerDossierId = res.dossierId;
+            rtState.playerRequests = res.requests || [];
+            rtState.equipTargetId = res.dossierId;
+            try { sessionStorage.setItem(RT_SESSION_CODE_KEY, clean); } catch (e) {}
+            rtUpdateBadges();
+            return { ok: true, dossier: rtGetDossier(res.dossierId) };
+        },
+        submitQuestRequest: async function(questPayload, summaryText) {
+            const dos = rtState.playerDossierId ? rtGetDossier(rtState.playerDossierId) : null;
+            if (!dos || !rtState.authCode) {
+                return { ok: false, error: 'Сессия игрока не активна. Войдите по личному коду.' };
+            }
+            const res = await rtApiCall({
+                action: 'submit_request',
+                code: rtState.authCode,
+                dossierId: dos.id,
+                playerName: dos.name,
+                type: 'quest',
+                channelLabel: 'Структура квестов',
+                summary: summaryText || '',
+                currency: 'credits',
+                creditsDelta: 0,
+                referralsDelta: 0,
+                payload: questPayload || {}
+            });
+            if (!res || !res.ok) {
+                return { ok: false, error: (res && res.error) || 'Ошибка отправки заявки' };
+            }
+            const ref = await rtApiCall({ action: 'get_player_requests', code: rtState.authCode });
+            if (ref && ref.ok) rtState.playerRequests = ref.requests || [];
+            if (rtIsAdmin()) await rtLoadGmData();
+            rtUpdateBadges();
+            rtToast('🎯 Заявка на квест отправлена КМ!');
+            return { ok: true, request: res.request };
+        }
+    };
+
+    async function rtAutoRestoreSessionSilent() {
+        if (rtState.playerDossierId) return;
+        let savedCode = '';
+        try { savedCode = sessionStorage.getItem(RT_SESSION_CODE_KEY) || ''; } catch (e) {}
+        if (!savedCode) return;
+        const res = await rtApiCall({ action: 'auth_player', code: savedCode });
+        if (res && res.ok) {
+            rtState.authCode = savedCode;
+            rtState.playerDossierId = res.dossierId;
+            rtState.playerRequests = res.requests || [];
+            rtState.equipTargetId = res.dossierId;
+            if (typeof currentRoute !== 'undefined' && currentRoute === 'database:quests' && typeof updateQuestsBriefingDom === 'function') {
+                updateQuestsBriefingDom();
+            }
+        }
+    }
+
     window.openRequestsTerminal = async function(preferredMode) {
         rtEnsureCmsContainers();
         rtCachedCatalog = null; // пересобираем актуальный каталог из TRADE_CATALOG_V6
@@ -50254,6 +51668,7 @@
             });
             document.body.appendChild(modal);
         }
+        setTimeout(function() { rtAutoRestoreSessionSilent(); }, 350);
         if (rtIsAdmin()) {
             setTimeout(function() { rtLoadGmData(); }, 900);
         }
