@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-20T00:10:00.000Z",
-  "cacheBust": "vtqb9m1",
+  "updatedAt": "2026-12-20T02:49:19.998Z",
+  "cacheBust": "vtqbp67",
   "pages": {
     "dossier:p_yanis_montana": {
       "widthMode": "extended",
@@ -1000,6 +1000,30 @@
       "blocks": [],
       "history": [
         {
+          "savedAt": "2026-12-20T02:49:19.998Z",
+          "reason": "Публикация на GitHub",
+          "title": "",
+          "subtitle": "",
+          "widthMode": "auto",
+          "customWidthPx": 470,
+          "theme": "auto",
+          "placement": "auto",
+          "bannerImage": "",
+          "bannerFit": "full",
+          "bannerHeightPx": 260,
+          "bannerZoom": 100,
+          "bannerPosX": 50,
+          "bannerPosY": 50,
+          "blocks": [],
+          "sectionOrder": [],
+          "hiddenSections": [],
+          "navItemOrder": {},
+          "hiddenNavItems": [],
+          "navItemLabels": {},
+          "textOverrides": {},
+          "imageOverrides": {}
+        },
+        {
           "savedAt": "2026-12-19T18:45:44.967Z",
           "reason": "Публикация на GitHub",
           "title": "",
@@ -1052,7 +1076,9 @@
       "navItemOrder": {},
       "hiddenNavItems": [],
       "navItemLabels": {},
-      "textOverrides": {},
+      "textOverrides": {
+        "txt_3": "На протяжении двадцати пяти тысячелетий бесчисленные цивилизации Галактики рождались и гибли в пламени бесконечных конфликтов. Историки выделяют шестнадцать великих эпох, каждая из которых тысячелетиями сотрясала звёзды хаосом и хрупким триумфом. Но подлинный порядок был установлен лишь недавно. Ныне мы живём в Имперский период — эру абсолютной власти и железной дисциплины, рождённую из пепла Старой Республики в 0 ППИ (19 ДБЯ). Сейчас, в суровом 17 ППИ (2 ДБЯ), эта мощь диктует свои неумолимые законы всем известным мирам."
+      },
       "imageOverrides": {},
       "chronicleImages": {
         "emp_chron_1_senate": "img/Pictures/Empire/Имперская хроника/Начало конца.jpg",
@@ -1155,7 +1181,10 @@
       "navItemOrder": {},
       "hiddenNavItems": [],
       "navItemLabels": {},
-      "textOverrides": {},
+      "textOverrides": {
+        "txt_11": "Эта непобедимая армада выковалась на руинах слабого, парализованного бюрократией Республиканского флота, когда в 0 ППИ (19 ДБЯ) Верховный Канцлер Палпатин провозгласил рождение первой Галактической Империи. Разрозненные планетарные флотилии были немедленно поглощены кампанией по тотальной «империализации», слившись в единый военный монолит.",
+        "txt_16": "Армада Галактической Империи — это безупречный механизм, где каждый винтик, от одиночного истребителя до колоссального звёздного дредноута, подчинён единой воле. Для обеспечения тотального контроля над Галактикой Имперский Флот разделён на две грандиозные структуры: Соединения Тяжёлых Линейных Кораблей и Корпус Звёздных Истребителей."
+      },
       "imageOverrides": {},
       "fleetImages": {
         "imp_fleet_heavy_line": "img/Pictures/Empire/Вооружение/Имперский флот/Подразделения/Line.jpg",
@@ -1166,7 +1195,17 @@
         "imp_fleet_fighter_element": "img/Pictures/Empire/Вооружение/Имперский флот/Подразделения/Link.jpg",
         "imp_fleet_fighter_flight": "img/Pictures/Empire/Вооружение/Имперский флот/Подразделения/Group.jpg",
         "imp_fleet_fighter_squadron": "img/Pictures/Empire/Вооружение/Имперский флот/Подразделения/Fighter squadron.jpg",
-        "imp_fleet_fighter_wing": "img/Pictures/Empire/Вооружение/Имперский флот/Подразделения/Wing.jpg"
+        "imp_fleet_fighter_wing": "img/Pictures/Empire/Вооружение/Имперский флот/Подразделения/Wing.jpg",
+        "imp_fleet_unit_tie_ln": "img/Fractions/Galactic Empire/Imperial Armed Forces/Imperial Starfleet/Corps of Star Destroyers/TIE Ln-class starfighter.jpg",
+        "imp_fleet_unit_tie_sa": "img/Fractions/Galactic Empire/Imperial Armed Forces/Imperial Starfleet/Corps of Star Destroyers/TIE sa bomber.jpg",
+        "imp_fleet_unit_tie_in": "img/Fractions/Galactic Empire/Imperial Armed Forces/Imperial Starfleet/Corps of Star Destroyers/TIE In-class starinterceptor.jpg",
+        "imp_fleet_unit_cardan": "img/Fractions/Galactic Empire/Imperial Armed Forces/Imperial Starfleet/Space stations/Cardan Space Station‑Shipyard.jpg",
+        "imp_fleet_unit_golan3": "img/Fractions/Galactic Empire/Imperial Armed Forces/Imperial Starfleet/Space stations/Golan‑III‑type combat orbital station.jpg",
+        "imp_fleet_unit_golan2": "img/Fractions/Galactic Empire/Imperial Armed Forces/Imperial Starfleet/Space stations/Golan‑II‑type combat orbital station.jpg",
+        "imp_fleet_unit_golan1": "img/Fractions/Galactic Empire/Imperial Armed Forces/Imperial Starfleet/Space stations/Golan‑I‑type combat orbital station.jpg",
+        "imp_fleet_unit_shipyard": "img/Fractions/Galactic Empire/Imperial Armed Forces/Imperial Starfleet/Space stations/Space Shipyard.jpg",
+        "imp_fleet_unit_imp_station": "img/Fractions/Galactic Empire/Imperial Armed Forces/Imperial Starfleet/Space stations/Imperial Space Station.jpg",
+        "imp_fleet_unit_planet_shield": "img/Fractions/Galactic Empire/Imperial Armed Forces/Imperial Starfleet/Space stations/Space planetary shield.jpg"
       }
     },
     "faction:empire:military:army": {
@@ -1226,7 +1265,8 @@
         "imp_army_form_platoon": "img/Pictures/Empire/Вооружение/Наземные силы/Подразделения/Взвод.jpg",
         "imp_army_form_battlegroup": "img/Pictures/Empire/Вооружение/Наземные силы/Подразделения/Боевая группа.jpg",
         "imp_army_form_battalion": "img/Pictures/Empire/Вооружение/Наземные силы/Подразделения/Батальон.jpg",
-        "imp_army_form_army": "img/Pictures/Empire/Вооружение/Наземные силы/Подразделения/Армия.jpg"
+        "imp_army_form_army": "img/Pictures/Empire/Вооружение/Наземные силы/Подразделения/Армия.jpg",
+        "imp_army_unit_av7": "img/Fractions/Galactic Empire/Imperial Armed Forces/The Empire's ground forces/Technic/Anti‑tank gun AV‑7.jpg"
       }
     },
     "faction:empire:heroes": {
@@ -1314,7 +1354,9 @@
         "all_fleet_fighter_element": "img/Pictures/Rebels/Вооружение/Флот/Подразделение/Звено_МЛА.jpg",
         "all_fleet_fighter_flight": "img/Pictures/Rebels/Вооружение/Флот/Подразделение/Группа_МЛА.jpg",
         "all_fleet_fighter_squadron": "img/Pictures/Rebels/Вооружение/Флот/Подразделение/Эскадрилья_МЛА.jpg",
-        "all_fleet_fighter_wing": "img/Pictures/Rebels/Вооружение/Флот/Подразделение/Крыло_МЛА.jpg"
+        "all_fleet_fighter_wing": "img/Pictures/Rebels/Вооружение/Флот/Подразделение/Крыло_МЛА.jpg",
+        "all_fleet_unit_mc40a": "img/Fractions/Alliance for the Restoration of the Republic/Armed Forces of the Alliance/The Alliance's Combined Fleet/Cruisers and Battleships/Mon Calamari cruiser MC-40a.jpg",
+        "all_fleet_unit_rm09": "img/Fractions/Alliance for the Restoration of the Republic/Armed Forces of the Alliance/The Alliance's Combined Fleet/Corvettes, frigates, and light cruisers/Alliance shuttle RM-09.jpeg"
       }
     },
     "faction:rebellion:military:army": {
@@ -1699,7 +1741,15 @@
       "textOverrides": {},
       "imageOverrides": {},
       "armyImages": {
-        "hero": "img/Pictures/Syndicates/Chronicles of the Syndicates/Black Sun/4.jpg"
+        "hero": "img/Pictures/Syndicates/Chronicles of the Syndicates/Black Sun/4.jpg",
+        "troop_b2_super": "img/Fractions/Crimson Dawn/Armed Groups/The syndicate's armies/Military groups/Combat superdroid B2.jpg",
+        "troop_droideka": "img/Fractions/Crimson Dawn/Armed Groups/The syndicate's armies/Military groups/Droideka.jpg",
+        "troop_mercenaries": "img/Fractions/Crimson Dawn/Armed Groups/The syndicate's armies/Military groups/Mercenaries.jpg",
+        "troop_security_droid": "img/Fractions/Crimson Dawn/Armed Groups/The syndicate's armies/Military groups/Security droid.jpg",
+        "troop_b1_droid": "img/Fractions/Black Sun/Armed Groups/The syndicate's armies/Military groups/Combat droid B1.jpg",
+        "troop_black_sun_guards": "img/Fractions/Black Sun/Armed Groups/The syndicate's armies/Military groups/Стражи Черного солнца .jpg",
+        "troop_pyke_troopers": "img/Fractions/Pyke Syndicate/Armed Groups/The syndicate's armies/Military groups/Infantrymen of the Pike Syndicate.jpg",
+        "troop_defilers": "img/Fractions/Zann Consortium/Armed Groups/The syndicate's armies/Military groups/Vultures.jpg"
       }
     },
     "faction:black_sun:chronicle": {
@@ -2435,6 +2485,54 @@
     "trade": {
       "widthMode": "custom",
       "customWidthPx": 750,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {}
+    },
+    "faction:rebellion": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {
+        "txt_2": "Альянс за восстановление Республики, чаще называемый Альянсом повстанцев, Повстанцами или Восстанием, был создан для противостояния Галактической Империи. Его основали сторонники идеалов Галактической Республики, возмущённые приходом Палпатина к абсолютной власти и превращением Республики в Империю. Несмотря на меньшую численность и ограниченные ресурсы, Альянс располагает преданными солдатами, опытными пилотами и выдающимися командирами."
+      },
+      "imageOverrides": {}
+    },
+    "faction:pyke": {
+      "widthMode": "auto",
+      "customWidthPx": 1030,
       "title": "",
       "subtitle": "",
       "theme": "auto",
@@ -12197,11 +12295,11 @@
       "posY": 48
     },
     "synhub:faction:black_sun:armyCardBg": {
-      "fit": "full",
+      "fit": "4/3",
       "heightPx": 140,
       "zoom": 100,
       "posX": 50,
-      "posY": 20
+      "posY": 14
     },
     "synhub:faction:black_sun:fleetCardBg": {
       "fit": "full",
@@ -12419,6 +12517,111 @@
       "zoom": 100,
       "posX": 50,
       "posY": 50
+    },
+    "impf:imp_fleet_unit_tie_ln": {
+      "fit": "full",
+      "heightPx": 260,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 50
+    },
+    "syna:faction:crimson_dawn:forces:army:troop_security_droid": {
+      "fit": "4/3",
+      "heightPx": 280,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 8
+    },
+    "syna:faction:crimson_dawn:forces:army:troop_droideka": {
+      "fit": "4/3",
+      "heightPx": 280,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 6
+    },
+    "syna:faction:black_sun:forces:army:troop_b1_droid": {
+      "fit": "16/9",
+      "heightPx": 280,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 100
+    },
+    "syna:faction:pyke:forces:army:troop_pyke_troopers": {
+      "fit": "4/3",
+      "heightPx": 280,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 8
+    },
+    "syna:faction:pyke:forces:army:troop_security_droid": {
+      "fit": "4/3",
+      "heightPx": 280,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 0
+    },
+    "syna:faction:zann:forces:army:troop_defilers": {
+      "fit": "4/3",
+      "heightPx": 280,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 6
+    },
+    "syna:faction:hutt:forces:army:troop_b2_super": {
+      "fit": "4/3",
+      "heightPx": 280,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 100
+    },
+    "syna:faction:hutt:forces:army:troop_droideka": {
+      "fit": "4/3",
+      "heightPx": 280,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 0
+    },
+    "syna:faction:hutt:forces:army:troop_security_droid": {
+      "fit": "4/3",
+      "heightPx": 280,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 0
+    },
+    "syna:faction:black_sun:forces:army:troop_b2_super": {
+      "fit": "4/3",
+      "heightPx": 280,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 96
+    },
+    "syna:faction:black_sun:forces:army:troop_black_sun_guards": {
+      "fit": "16/9",
+      "heightPx": 280,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 50
+    },
+    "syna:faction:black_sun:forces:army:troop_droideka": {
+      "fit": "4/3",
+      "heightPx": 280,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 0
+    },
+    "syna:faction:black_sun:forces:army:troop_security_droid": {
+      "fit": "4/3",
+      "heightPx": 280,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 0
+    },
+    "syna:faction:crimson_dawn:forces:army:troop_b2_super": {
+      "fit": "16/9",
+      "heightPx": 280,
+      "zoom": 100,
+      "posX": 50,
+      "posY": 64
     }
   },
   "deletedSeedIds": [],
