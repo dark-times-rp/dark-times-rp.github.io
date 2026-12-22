@@ -29056,7 +29056,7 @@
         function isDossierDroidContext(dos) {
             if (!dos) return false;
             const hay = [dos.race, dos.specialization, dos.subclass].map(x => String(x || '').toLowerCase()).join(' ');
-            return /дроид|страж|ии\b|\bии/.test(hay);
+            return /дроид|страж|(^|[^а-яёa-z])ии([^а-яёa-z]|$)/i.test(hay);
         }
 
         function getDossierAbilityHintIndex() {
@@ -29300,7 +29300,7 @@
         function splitHintCooldownOrCost(metaStr) {
             const raw = String(metaStr || '').trim();
             if (!raw) return { cooldown: '', cost: '' };
-            if (/\bос\b|очк.*сил/i.test(raw)) return { cooldown: '', cost: raw };
+            if (/(^|[^а-яёa-z])ос([^а-яёa-z]|$)|очк.*сил/i.test(raw)) return { cooldown: '', cost: raw };
             return { cooldown: raw, cost: '' };
         }
 
@@ -29417,7 +29417,7 @@
             addGroup(dos.abilities.passive, 'passive', 'Пассивная');
             // Также учитываем способности, выданные надетой экипировкой
             try {
-                const eff = computeDossierEquipEffects(dos);
+                const eff = computeDossierActiveEffects(dos);
                 (eff.grantedAbilities || []).forEach(ga => {
                     const key = normalizeAbilityHintKey(ga.name);
                     if (!key || seen.has(key)) return;
@@ -29484,6 +29484,207 @@
             markCmsDirty();
             render();
             renderAdminModal();
+        }
+
+        function renderStatValueBadge(rawVal, accent) {
+            const str = String(rawVal ?? '0').trim() || '0';
+            const m = str.match(/^(\d+(?:[.,]\d+)?)\s*([+-]\s*\d+(?:[.,]\d+)?)$/);
+            if (m) {
+                const base = m[1];
+                const bonus = m[2].replace(/\s+/g, '');
+                return `<span class="font-mono-tech font-bold text-slate-100">${escapeAdminHtml(base)} <span class="text-emerald-400">${escapeAdminHtml(bonus)}</span></span>`;
+            }
+            const isZero = str === '0';
+            return `<span class="font-mono-tech font-bold ${isZero ? 'text-slate-500' : ''}"${!isZero && accent ? ` style="color:${accent};"` : ''}>${escapeAdminHtml(str)}</span>`;
+        }
+
+        function resolveDossierItemPhoto(it) {
+            if (!it) return '';
+            if (it.photo && String(it.photo).trim()) return String(it.photo).trim();
+            try {
+                if (typeof TRADE_CATALOG_V6 !== 'undefined' && Array.isArray(TRADE_CATALOG_V6) && it.name) {
+                    const normTarget = normalizeCatalogMatchStr(it.name);
+                    if (normTarget) {
+                        let match = TRADE_CATALOG_V6.find(x => x && x.photo && normalizeCatalogMatchStr(x.name) === normTarget);
+                        if (!match) {
+                            match = TRADE_CATALOG_V6.find(x => {
+                                if (!x || !x.photo) return false;
+                                const nx = normalizeCatalogMatchStr(x.name);
+                                return nx.length >= 4 && (normTarget.includes(nx) || nx.includes(normTarget));
+                            });
+                        }
+                        if (match && match.photo) return String(match.photo).trim();
+                    }
+                }
+            } catch (e) {}
+            return '';
+        }
+
+        function resolveDossierVehiclePhoto(v) {
+            if (!v) return '';
+            if (v.photo && String(v.photo).trim()) return String(v.photo).trim();
+            try {
+                if (v.routeId && CMS_DATA && CMS_DATA.pages && CMS_DATA.pages[v.routeId]) {
+                    const blocks = CMS_DATA.pages[v.routeId].blocks;
+                    if (Array.isArray(blocks)) {
+                        const dBlk = blocks.find(b => b && b.type === 'dossier' && b.image && String(b.image).trim());
+                        if (dBlk) return String(dBlk.image).trim();
+                    }
+                }
+            } catch (e) {}
+            if (typeof resolveCatalogVehiclePhoto === 'function' && v.name) {
+                return resolveCatalogVehiclePhoto(v.name, v.kind === 'ground' ? 'vehicles' : 'starships') || '';
+            }
+            return '';
+        }
+
+        function syncCmsDossierPhotoBackToOwner(route, imgPath) {
+            if (!route || !CMS_DATA || !Array.isArray(CMS_DATA.dossiers)) return;
+            const val = String(imgPath || '').trim();
+            CMS_DATA.dossiers.forEach(d => {
+                if (!d) return;
+                (d.vehicles || []).forEach(v => {
+                    if (v && v.routeId === route) v.photo = val;
+                });
+                (d.properties || []).forEach(p => {
+                    if (p && p.routeId === route) p.photo = val;
+                });
+            });
+        }
+
+        function uploadImageForCmsDossierBlock(route, blockName) {
+            if (!route || typeof uploadImageWithCallback !== 'function') return;
+            uploadImageWithCallback(path => {
+                const cfg = ensurePageConfig(route);
+                if (Array.isArray(cfg.blocks)) {
+                    const blk = cfg.blocks.find(b => b && b.type === 'dossier' && (!blockName || b.name === blockName))
+                        || cfg.blocks.find(b => b && b.type === 'dossier');
+                    if (blk) blk.image = path;
+                }
+                syncCmsDossierPhotoBackToOwner(route, path);
+                markCmsDirty();
+                render();
+                if (typeof showAdminToast === 'function') {
+                    showAdminToast('🖼️ Изображение карточки обновлено!', 'success');
+                }
+            });
+        }
+
+        function clearImageForCmsDossierBlock(route, blockName) {
+            if (!route) return;
+            const cfg = ensurePageConfig(route);
+            if (Array.isArray(cfg.blocks)) {
+                const blk = cfg.blocks.find(b => b && b.type === 'dossier' && (!blockName || b.name === blockName))
+                    || cfg.blocks.find(b => b && b.type === 'dossier');
+                if (blk) blk.image = '';
+            }
+            syncCmsDossierPhotoBackToOwner(route, '');
+            markCmsDirty();
+            render();
+        }
+
+        function closeDossierItemInspectModal() {
+            const el = document.getElementById('dossierItemInspectOverlay');
+            if (el) el.remove();
+        }
+
+        function openDossierItemInspectModal(dossierId, itemId) {
+            const dos = ensureDossierShape(getDossierById(dossierId));
+            if (!dos) return;
+            const it = (dos.items || []).find(x => x && x.id === itemId);
+            if (!it) return;
+            closeDossierItemInspectModal();
+
+            const slotMeta = getDossierEquipSlotsList().find(s => s.key === it.slot);
+            const slotLabel = slotMeta ? slotMeta.label : (it.slot || 'Предмет');
+            const resolvedPhoto = resolveDossierItemPhoto(it);
+            const imgUrl = resolvedPhoto ? buildAssetUrl(resolvedPhoto) : '';
+            const tc = Number(it.tc) || 0;
+            const tcClr = getDossierTcColor(tc);
+            const allSkillOpts = typeof getAllDossierSkillOptions === 'function' ? getAllDossierSkillOptions() : [];
+            const skillLabelMap = {};
+            allSkillOpts.forEach(s => { skillLabelMap[s.key] = s.label; });
+            const combatLabels = {
+                hp: 'HP', meleeDmg: 'Урон (ближ.)', rangedDmg: 'Урон (дальн.)',
+                defense: 'Защита', forcePoints: 'Очки Силы', forceRegen: 'Восст. Силы'
+            };
+
+            const statPills = (it.statBonuses || []).filter(b => b && b.stat && Number(b.val)).map(b => {
+                const v = Number(b.val);
+                return `<span class="px-2 py-0.5 rounded bg-emerald-950/80 border border-emerald-500/45 text-emerald-300 text-[11px] font-mono-tech">${escapeAdminHtml(skillLabelMap[b.stat] || b.stat)}: ${v > 0 ? '+' : ''}${v}</span>`;
+            });
+            Object.entries(it.combatBonuses || {}).forEach(([k, v]) => {
+                const n = Number(v);
+                if (!n) return;
+                statPills.push(`<span class="px-2 py-0.5 rounded bg-sky-950/80 border border-sky-500/45 text-sky-300 text-[11px] font-mono-tech">${escapeAdminHtml(combatLabels[k] || k)}: ${n > 0 ? '+' : ''}${n}</span>`);
+            });
+
+            const specsArr = Array.isArray(it.specs) ? it.specs.filter(sp => Array.isArray(sp) && (sp[0] || sp[1])) : [];
+            const modsArr = Array.isArray(it.mods) ? it.mods.filter(Boolean) : [];
+            const grantedArr = Array.isArray(it.grantedAbilities) ? it.grantedAbilities.filter(Boolean) : [];
+
+            const wrap = document.createElement('div');
+            wrap.id = 'dossierItemInspectOverlay';
+            wrap.className = 'admin-modal-backdrop';
+            wrap.style.zIndex = '9995';
+            wrap.onclick = (e) => { if (e.target === wrap) closeDossierItemInspectModal(); };
+
+            wrap.innerHTML = `
+            <div class="admin-modal-card" style="max-width:540px;width:100%;">
+                <div class="px-4 py-3 border-b border-slate-700/60 flex items-center justify-between gap-3 bg-slate-900/80">
+                    <div class="min-w-0">
+                        <div class="text-[10px] font-mono-tech uppercase tracking-wider text-sky-300">${escapeAdminHtml(slotLabel)} · ${it.equipped ? 'НАДЕТО' : 'В ИНВЕНТАРЕ'}</div>
+                        <h3 class="font-tech font-bold text-lg text-white uppercase truncate m-0">${escapeAdminHtml(it.name || 'Предмет')}</h3>
+                    </div>
+                    <button type="button" onclick="closeDossierItemInspectModal()" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 cursor-pointer shrink-0">✕</button>
+                </div>
+                <div class="p-4 overflow-y-auto space-y-3" style="max-height:75vh;">
+                    ${imgUrl ? `
+                    <div class="w-full flex justify-center">
+                        <img src="${escapeAdminHtml(imgUrl)}" alt="${escapeAdminHtml(it.name || '')}" class="rounded-lg border border-slate-700/70 max-h-60 object-contain bg-black/50" decoding="async">
+                    </div>` : ''}
+                    <div class="grid grid-cols-2 gap-2 text-xs">
+                        ${it.type ? `<div class="p-2 rounded bg-black/40 border border-slate-800"><span class="text-slate-400 block text-[10px]">Тип</span><span class="text-slate-100 font-medium">${escapeAdminHtml(it.type)}</span></div>` : ''}
+                        ${it.maker ? `<div class="p-2 rounded bg-black/40 border border-slate-800"><span class="text-slate-400 block text-[10px]">Производитель</span><span class="text-slate-100 font-medium">${escapeAdminHtml(it.maker)}</span></div>` : ''}
+                        ${it.damage ? `<div class="p-2 rounded bg-red-950/35 border border-red-500/35"><span class="text-red-300 block text-[10px]">Урон</span><span class="text-white font-mono-tech font-bold">${escapeAdminHtml(it.damage)}</span></div>` : ''}
+                        ${it.defense ? `<div class="p-2 rounded bg-emerald-950/35 border border-emerald-500/35"><span class="text-emerald-300 block text-[10px]">Защита</span><span class="text-white font-mono-tech font-bold">${escapeAdminHtml(it.defense)}</span></div>` : ''}
+                    </div>
+                    <div class="p-2.5 rounded-lg bg-black/40 border border-slate-800 space-y-1.5">
+                        <div class="flex items-center justify-between text-xs font-mono-tech">
+                            <span class="text-slate-400">Техническое состояние (ТС)</span>
+                            <span class="font-bold" style="color:${tcClr};">${tc}%</span>
+                        </div>
+                        <div class="w-full h-2 rounded-full bg-slate-900 border border-slate-700/60 overflow-hidden">
+                            <div style="width:${Math.max(0, Math.min(100, tc))}%;background:${tcClr};height:100%;"></div>
+                        </div>
+                    </div>
+                    ${it.bonusText ? `
+                    <div class="p-2.5 rounded-lg bg-emerald-950/25 border border-emerald-500/35 text-xs text-emerald-200 leading-relaxed">
+                        <div class="text-[10px] font-mono-tech uppercase text-emerald-400 mb-0.5">Эффект / Бонусы</div>
+                        ${escapeAdminHtml(it.bonusText)}
+                    </div>` : ''}
+                    ${statPills.length ? `<div class="flex flex-wrap gap-1.5">${statPills.join('')}</div>` : ''}
+                    ${grantedArr.length ? `
+                    <div class="p-2.5 rounded-lg bg-cyan-950/25 border border-cyan-500/35 text-xs text-cyan-200">
+                        <div class="text-[10px] font-mono-tech uppercase text-cyan-300 mb-1">Выдаёт способности</div>
+                        <div>${grantedArr.map(a => escapeAdminHtml(a)).join(', ')}</div>
+                    </div>` : ''}
+                    ${(it.modSlots > 0 || modsArr.length) ? `
+                    <div class="p-2.5 rounded-lg bg-purple-950/25 border border-purple-500/35 text-xs text-purple-100 space-y-1">
+                        <div class="text-[10px] font-mono-tech uppercase text-purple-300">Модификации (${modsArr.length}/${it.modSlots || modsArr.length})</div>
+                        ${modsArr.length ? `<ul class="list-disc pl-4 m-0 space-y-0.5">${modsArr.map(m => `<li>${escapeAdminHtml(m)}</li>`).join('')}</ul>` : '<div class="text-slate-400 italic">Ячейки свободны</div>'}
+                    </div>` : ''}
+                    ${specsArr.length ? `
+                    <div class="p-2.5 rounded-lg bg-black/40 border border-slate-800 space-y-1 text-xs">
+                        <div class="text-[10px] font-mono-tech uppercase text-slate-400 mb-1">Характеристики</div>
+                        ${specsArr.map(sp => `<div class="flex justify-between gap-3 py-0.5 border-b border-slate-800/70"><span class="text-slate-400">${escapeAdminHtml(sp[0] || '')}</span><span class="text-slate-100 text-right">${escapeAdminHtml(sp[1] || '')}</span></div>`).join('')}
+                    </div>` : ''}
+                </div>
+                <div class="px-4 py-2.5 border-t border-slate-800 bg-slate-950/90 flex justify-end">
+                    <button type="button" onclick="closeDossierItemInspectModal()" class="admin-top-btn admin-top-btn-active text-xs">Закрыть</button>
+                </div>
+            </div>`;
+            document.body.appendChild(wrap);
         }
 
         function renderDossierInventoryAndTransportHtml(dos, th, isPlayer) {
@@ -31537,27 +31738,27 @@
                             ${shownHintEntries.map(entry => {
                                 const cur = savedHints[entry.key] || { name: entry.name, effect: '', cooldown: '' };
                                 const safeKey = escapeAdminHtml(entry.key);
-                                const safeJsName = escapeJsSingleArg(entry.name);
+                                const safeAttrName = escapeAdminHtml(entry.name);
                                 const hasSaved = Boolean(savedHints[entry.key]);
                                 return `
                                 <div class="p-2.5 rounded-lg bg-black/45 border ${entry.inDb ? 'border-sky-500/40' : 'border-amber-500/45'} space-y-1.5">
                                     <div class="flex items-center justify-between gap-2">
                                         <div class="flex flex-wrap items-center gap-1.5 min-w-0">
-                                            <span class="font-semibold text-xs text-white truncate">${escapeAdminHtml(entry.name)}</span>
+                                            <span class="font-semibold text-xs text-white truncate">${safeAttrName}</span>
                                             <span class="px-1.5 py-0.5 rounded text-[9.5px] font-mono-tech ${entry.inDb ? 'bg-sky-950/80 border border-sky-500/40 text-sky-300' : 'bg-amber-950/80 border border-amber-500/45 text-amber-300'}">${entry.inDb ? 'своя правка' : 'нет в БД'}</span>
                                             <span class="text-[10px] text-slate-500">${escapeAdminHtml(entry.catLabel)}</span>
                                         </div>
                                         ${hasSaved ? `<button type="button" onclick="deleteDossierAbilityHint('${id}', '${safeKey}')" class="admin-top-btn admin-top-btn-danger !py-0.5 !px-1.5 text-[10px] shrink-0" title="${entry.inDb ? 'Вернуть описание из базы данных' : 'Очистить подпись'}">${entry.inDb ? '↺ БД' : '✕'}</button>` : ''}
                                     </div>
-                                    <input type="text" class="admin-input !py-1 text-xs" placeholder="Что даёт / какой бафф (например: +2 к меткости, +15 урона...)"
+                                    <input type="text" class="admin-input !py-1 text-xs" data-ab-name="${safeAttrName}" placeholder="Что даёт / какой бафф (например: +2 к меткости, +15 урона...)"
                                            value="${escapeAdminHtml(cur.effect || '')}"
-                                           oninput="updateDossierAbilityHintField('${id}', '${safeKey}', '${safeJsName}', 'effect', this.value)">
-                                    <input type="text" class="admin-input !py-1 text-xs font-mono-tech" placeholder="КД или стоимость, если есть (например: 4 хода, 1 раз за бой, 30 ОС)"
+                                           oninput="updateDossierAbilityHintField('${id}', '${safeKey}', this.dataset.abName, 'effect', this.value)">
+                                    <input type="text" class="admin-input !py-1 text-xs font-mono-tech" data-ab-name="${safeAttrName}" placeholder="КД или стоимость, если есть (например: 4 хода, 1 раз за бой, 30 ОС)"
                                            value="${escapeAdminHtml(cur.cooldown || '')}"
-                                           oninput="updateDossierAbilityHintField('${id}', '${safeKey}', '${safeJsName}', 'cooldown', this.value)">
+                                           oninput="updateDossierAbilityHintField('${id}', '${safeKey}', this.dataset.abName, 'cooldown', this.value)">
                                 </div>`;
                             }).join('')}
-                        </div>` : `<div class="text-[11px] text-emerald-300/90">✅ Все способности этого персонажа найдены в Базе данных — подсказки уже отображаются автоматически.</div>`}
+                        </div>` : `<div class="text-[11px] text-emerald-300">✅ Все способности этого персонажа найдены в Базе данных — подсказки уже отображаются автоматически.</div>`}
 
                         ${otherDbEntries.length ? `
                         <div class="pt-1 border-t border-slate-800/80">
