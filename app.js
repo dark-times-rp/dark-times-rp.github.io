@@ -169,7 +169,12 @@
             if (liveOnly) {
                 applyUniversalImageFrameToDom(frameKey);
             } else {
-                OPEN_PHOTO_FRAME_PANELS[frameKey] = true;
+                const inDossierDrawer = (typeof adminState !== 'undefined' && adminState && adminState.modalMode === 'dossier_editor');
+                if (inDossierDrawer) {
+                    OPEN_PHOTO_FRAME_PANELS['drawer:' + frameKey] = true;
+                } else {
+                    OPEN_PHOTO_FRAME_PANELS[frameKey] = true;
+                }
                 if (typeof render === 'function') render();
                 if (typeof adminState !== 'undefined' && adminState && adminState.modalMode && typeof renderAdminModal === 'function') {
                     renderAdminModal();
@@ -182,7 +187,12 @@
                 delete CMS_DATA.imageFrames[frameKey];
             }
             if (typeof markCmsDirty === 'function') markCmsDirty();
-            OPEN_PHOTO_FRAME_PANELS[frameKey] = true;
+            const inDossierDrawer = (typeof adminState !== 'undefined' && adminState && adminState.modalMode === 'dossier_editor');
+            if (inDossierDrawer) {
+                OPEN_PHOTO_FRAME_PANELS['drawer:' + frameKey] = true;
+            } else {
+                OPEN_PHOTO_FRAME_PANELS[frameKey] = true;
+            }
             if (typeof render === 'function') render();
             if (typeof adminState !== 'undefined' && adminState && adminState.modalMode && typeof renderAdminModal === 'function') {
                 renderAdminModal();
@@ -192,6 +202,12 @@
         function toggleUniversalFramePanel(frameKey) {
             OPEN_PHOTO_FRAME_PANELS[frameKey] = !OPEN_PHOTO_FRAME_PANELS[frameKey];
             if (typeof render === 'function') render();
+        }
+
+        function toggleDrawerPhotoFramePanel(frameKey) {
+            const k = 'drawer:' + frameKey;
+            OPEN_PHOTO_FRAME_PANELS[k] = !OPEN_PHOTO_FRAME_PANELS[k];
+            if (typeof renderAdminModal === 'function') renderAdminModal();
         }
 
         function renderFramedMediaHtml(opts) {
@@ -305,7 +321,8 @@
         function renderInlinePhotoFrameControlHtml(frameKey, opts = {}) {
             const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
             const alwaysOpen = Boolean(opts.alwaysOpen);
-            if (!alwaysOpen && !OPEN_PHOTO_FRAME_PANELS[frameKey]) return '';
+            const stateKey = opts.stateKey || frameKey;
+            if (!alwaysOpen && !OPEN_PHOTO_FRAME_PANELS[stateKey]) return '';
             const defaultFit = opts.defaultFit || 'full';
             const defaultHeightPx = parseInt(opts.defaultHeightPx, 10) || 440;
             const f = getUniversalImageFrame(frameKey, { fit: defaultFit, heightPx: defaultHeightPx });
@@ -8226,6 +8243,8 @@
             const host = s16EnsureDrawerHost();
             const kind = stage16UiState.catManagerKind;
             if (!kind) { host.innerHTML = ''; return; }
+            const __prevScrollEl = host.querySelector('.overflow-y-auto');
+            const __prevScrollTop = __prevScrollEl ? __prevScrollEl.scrollTop : 0;
 
             const isSpace = kind === 'starships';
             const cats = s16GetCats(kind);
@@ -8332,6 +8351,10 @@
                     </div>
                 </div>
             </div>`;
+            if (__prevScrollTop > 0) {
+                const __nextScrollEl = host.querySelector('.overflow-y-auto');
+                if (__nextScrollEl) __nextScrollEl.scrollTop = __prevScrollTop;
+            }
         }
 
         function s16UpdateProp(kind, id, prop, val) {
@@ -8442,10 +8465,15 @@
             ta.remove();
         }
 
+        let __s16LastEditKey = null;
         function s16RenderDrawer() {
             const host = s16EnsureDrawerHost();
             const ed = stage16UiState.editing;
-            if (!ed) { host.innerHTML = ''; return; }
+            if (!ed) { __s16LastEditKey = null; host.innerHTML = ''; return; }
+            const __editKey = ed.kind + ':' + ed.id;
+            const __prevScrollEl = (__s16LastEditKey === __editKey) ? host.querySelector('.overflow-y-auto') : null;
+            const __prevScrollTop = __prevScrollEl ? __prevScrollEl.scrollTop : 0;
+            __s16LastEditKey = __editKey;
             const it = s16GetDb(ed.kind).find(x => x.id === ed.id);
             if (!it) { host.innerHTML = ''; return; }
 
@@ -8553,6 +8581,10 @@
                     </div>
                 </div>
             </div>`;
+            if (__prevScrollTop > 0) {
+                const __nextScrollEl = host.querySelector('.overflow-y-auto');
+                if (__nextScrollEl) __nextScrollEl.scrollTop = __prevScrollTop;
+            }
         }
 
         // Группы и 11 кликабельных разделов «Торговый терминал // Сеть поставок»
@@ -9173,10 +9205,14 @@
             renderTradeV6Container();
         }
 
+        let __tradeLastEditId = null;
         function renderEditorDrawer() {
             const host = document.getElementById('tradeV6DrawerHost');
             const it = TRADE_CATALOG_V6.find(x => x.id === tradeV6State.editingItemId);
-            if (!it) { host.innerHTML = ''; return; }
+            if (!it) { __tradeLastEditId = null; host.innerHTML = ''; return; }
+            const __prevScrollEl = (__tradeLastEditId === it.id) ? host.querySelector('.overflow-y-auto') : null;
+            const __prevScrollTop = __prevScrollEl ? __prevScrollEl.scrollTop : 0;
+            __tradeLastEditId = it.id;
 
             const subs = getSubFiltersForChannel(it.channel).filter(s => s.id !== 'all');
 
@@ -9234,6 +9270,10 @@
                     </div>
                 </div>
             </div>`;
+            if (__prevScrollTop > 0) {
+                const __nextScrollEl = host.querySelector('.overflow-y-auto');
+                if (__nextScrollEl) __nextScrollEl.scrollTop = __prevScrollTop;
+            }
         }
 
         /* ==========================================================================
@@ -24694,23 +24734,8 @@
         }
 
         function injectPlayerCallsignRow(route, containerEl) {
-            if (!route || !route.startsWith("dossier:") || !containerEl) return;
-            if (containerEl.querySelector(".dossier-callsign-row")) return;
-            const dos = (CMS_DATA.dossiers || []).find(function(d) { return d && d.id === route; });
-            if (!dos || (dos.kind !== "player" && dos.kind !== "companion")) return;
-            if (!dos.callsign || !String(dos.callsign).trim()) return;
-            const esc = (typeof escapeAdminHtml === "function") ? escapeAdminHtml : function(s) { return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); };
-            const headerCard = containerEl.querySelector(".dossier-hero-card, .tech-panel");
-            if (!headerCard) return;
-            const hEl = headerCard.querySelector("h1, h2");
-            const rowHtml = '<div class="dossier-callsign-row mt-1.5 inline-flex items-center gap-2 px-2.5 py-1 rounded-md border border-cyan-400/35 bg-cyan-950/30 text-xs font-mono-tech">' +
-                '<span class="uppercase tracking-wider text-slate-400">Позывной:</span>' +
-                '<span class="text-cyan-200 font-semibold">' + esc(dos.callsign) + '</span></div>';
-            if (hEl) {
-                hEl.insertAdjacentHTML("afterend", rowHtml);
-            } else {
-                headerCard.insertAdjacentHTML("afterbegin", rowHtml);
-            }
+            // Позывной теперь отображается непосредственно в блоке «Характеристики персонажа» анкеты
+            return;
         }
 
         function applyBuiltInCmsSeed(targetCms) {
@@ -25208,8 +25233,11 @@
             renderAdminModal();
         }
 
+        let __adminModalScrollKey = null;
+
         function closeAdminModal() {
             adminState.modalMode = null;
+            __adminModalScrollKey = null;
             const host = document.getElementById('adminModalHost');
             if (host) {
                 host.classList.add('hidden');
@@ -25220,6 +25248,47 @@
         function renderAdminModal() {
             const host = document.getElementById('adminModalHost');
             if (!host || !adminState.modalMode) return;
+            const subMode = (typeof dossierSubEditorState === 'object' && dossierSubEditorState && dossierSubEditorState.mode) ? dossierSubEditorState.mode : '';
+            const subIdx = (typeof dossierSubEditorState === 'object' && dossierSubEditorState && dossierSubEditorState.index !== undefined && dossierSubEditorState.index !== null) ? String(dossierSubEditorState.index) : '';
+            const modalScrollKey = [
+                adminState.modalMode,
+                adminState.modalMode === 'appearance' ? (currentRoute + '|' + (adminState.pageEditorTab || '')) : '',
+                adminState.modalMode === 'dossier_editor' ? ((adminState.dossierEditorId || '') + '|' + (adminState.dossierEditorTab || '') + '|' + subMode + '|' + subIdx) : ''
+            ].join('::');
+
+            const sameView = (__adminModalScrollKey === modalScrollKey);
+            const prevScrollEl = sameView ? host.querySelector('.overflow-y-auto') : null;
+            const prevScrollTop = prevScrollEl ? prevScrollEl.scrollTop : 0;
+            const prevTabBar = sameView ? host.querySelector('.overflow-x-auto') : null;
+            const prevTabLeft = prevTabBar ? prevTabBar.scrollLeft : 0;
+            const activeEl = sameView ? document.activeElement : null;
+            const isTreeSearchFocused = Boolean(activeEl && host.contains(activeEl) && adminState.modalMode === 'tree' && activeEl.tagName === 'INPUT');
+            const prevSelStart = isTreeSearchFocused ? activeEl.selectionStart : null;
+            const prevSelEnd = isTreeSearchFocused ? activeEl.selectionEnd : null;
+
+            __adminModalScrollKey = modalScrollKey;
+            _renderAdminModalBody(host);
+
+            if (sameView) {
+                const applyModalScroll = () => {
+                    const nextScrollEl = host.querySelector('.overflow-y-auto');
+                    if (nextScrollEl && prevScrollTop > 0) nextScrollEl.scrollTop = prevScrollTop;
+                    const nextTabBar = host.querySelector('.overflow-x-auto');
+                    if (nextTabBar && prevTabLeft > 0) nextTabBar.scrollLeft = prevTabLeft;
+                };
+                applyModalScroll();
+                requestAnimationFrame(applyModalScroll);
+                if (isTreeSearchFocused) {
+                    const inp = host.querySelector('input[type="text"]');
+                    if (inp) {
+                        inp.focus();
+                        try { if (prevSelStart !== null) inp.setSelectionRange(prevSelStart, prevSelEnd); } catch (e) {}
+                    }
+                }
+            }
+        }
+
+        function _renderAdminModalBody(host) {
             host.classList.remove('hidden');
 
             if (adminState.modalMode === 'login') {
@@ -26029,9 +26098,15 @@
                                 <button type="button" onclick="adminState.newDossierKind='companion'; renderAdminModal();" class="admin-width-pill ${kind === 'companion' ? 'active' : ''}">🤝 Компаньон</button>
                             </div>
 
-                            <div>
-                                <label class="admin-label" for="newDosName">Имя персонажа</label>
-                                <input id="newDosName" type="text" class="admin-input" placeholder="${namePlaceholder}" required>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <div>
+                                    <label class="admin-label" for="newDosName">Имя персонажа</label>
+                                    <input id="newDosName" type="text" class="admin-input" placeholder="${namePlaceholder}" required>
+                                </div>
+                                <div>
+                                    <label class="admin-label" for="newDosCallsign">Позывной (необязательно)</label>
+                                    <input id="newDosCallsign" type="text" class="admin-input" placeholder="Например: Призрак">
+                                </div>
                             </div>
 
                             <div>
@@ -28167,6 +28242,7 @@
                 order: opts.order || 10,
                 hidden: Boolean(opts.hidden),
                 name: opts.name || 'Новый персонаж',
+                callsign: opts.callsign || '',
                 portrait: opts.portrait || '',
                 referrals: '0',
                 rating: '0',
@@ -28226,6 +28302,7 @@
             d.combat = { ...def.combat, ...(d.combat || {}) };
             d.abilities = { ...def.abilities, ...(d.abilities || {}) };
             d.reputation = { ...def.reputation, ...(d.reputation || {}) };
+            if (d.callsign === undefined || d.callsign === null) d.callsign = '';
             if (!d.equipment || typeof d.equipment !== 'object') d.equipment = def.equipment;
             DOSSIER_EQUIP_SLOTS.forEach(sl => {
                 if (!d.equipment[sl.key] || typeof d.equipment[sl.key] !== 'object') {
@@ -28755,6 +28832,7 @@
             const dos = createDefaultDossierObject({
                 kind,
                 name,
+                callsign: (document.getElementById('newDosCallsign')?.value || '').trim(),
                 parentRoute,
                 theme,
                 portrait,
@@ -29521,6 +29599,7 @@
                                     <div class="font-tech font-bold text-sm tracking-[0.1em] uppercase mb-1" style="color:${th.accent};">Характеристики персонажа</div>
                                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-1.5">
                                         <div><strong class="text-slate-400">Имя:</strong> ${escapeAdminHtml(dos.name)}</div>
+                                        ${dos.callsign && String(dos.callsign).trim() ? `<div><strong class="text-slate-400">Позывной:</strong> ${escapeAdminHtml(dos.callsign)}</div>` : ''}
                                         <div><strong class="text-slate-400">Фракция:</strong> ${escapeAdminHtml(dos.factionName || '—')}</div>
                                         ${dos.organization ? `<div><strong class="text-slate-400">Деятельность:</strong> ${escapeAdminHtml(dos.organization)}</div>` : ''}
                                         <div><strong class="text-slate-400">Специализация:</strong> ${escapeAdminHtml(dos.specialization || '—')}</div>
@@ -29766,6 +29845,7 @@
                                     <div class="font-tech font-bold text-sm tracking-[0.1em] uppercase mb-1" style="color:${th.accent};">Характеристики персонажа</div>
                                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-1.5">
                                         <div><strong class="text-slate-400">Имя:</strong> ${escapeAdminHtml(dos.name)}</div>
+                                        ${dos.callsign && String(dos.callsign).trim() ? `<div><strong class="text-slate-400">Позывной:</strong> ${escapeAdminHtml(dos.callsign)}</div>` : ''}
                                         <div><strong class="text-slate-400">Фракция:</strong> ${escapeAdminHtml(dos.factionName || '—')}</div>
                                         <div><strong class="text-slate-400">Раса:</strong> ${escapeAdminHtml(dos.race || '—')}</div>
                                         <div><strong class="text-slate-400">Подкласс:</strong> ${escapeAdminHtml(dos.subclass || '—')}</div>
@@ -30035,6 +30115,7 @@
                     </div>` : ''}
 
                     <div class="max-w-xl mx-auto p-3.5 rounded-xl bg-black/40 border border-slate-700/55 space-y-1.5 text-center text-[13.5px] text-slate-200">
+                        ${dos.callsign && String(dos.callsign).trim() ? `<div><strong class="text-slate-400">Позывной</strong> — ${escapeAdminHtml(dos.callsign)}.</div>` : ''}
                         <div><strong class="text-slate-400">Родной мир</strong> — ${escapeAdminHtml(dos.homeworld || '—')}.</div>
                         <div><strong class="text-slate-400">Дата рождения</strong> — ${escapeAdminHtml(dos.birthDate || '—')}.</div>
                         <div><strong class="text-slate-400">Принадлежность</strong> — ${escapeAdminHtml(dos.factionName || '—')}.</div>
@@ -30850,7 +30931,16 @@
                             <button type="button" onclick="uploadDossierImage('${id}', 'portrait')" class="admin-top-btn shrink-0">📤 Загрузить</button>
                             ${dos.portrait ? `<button type="button" onclick="updateDossierField('${id}', 'portrait', ''); renderAdminModal();" class="admin-top-btn admin-top-btn-danger shrink-0" title="Убрать портрет">✕</button>` : ''}
                         </div>
-                        ${dos.portrait ? renderInlinePhotoFrameControlHtml('dossier:' + dos.id + ':portrait', { alwaysOpen: true, defaultFit: 'full', defaultHeightPx: !isPlayerOrComp ? 460 : 340 }) : ''}
+                        ${dos.portrait ? (() => {
+                            const fKey = 'dossier:' + dos.id + ':portrait';
+                            const isFrameOpen = Boolean(OPEN_PHOTO_FRAME_PANELS['drawer:' + fKey]);
+                            return `
+                            <button type="button" onclick="toggleDrawerPhotoFramePanel('${escapeAdminHtml(fKey)}')" class="admin-top-btn ${isFrameOpen ? 'admin-top-btn-active' : ''} w-full justify-between !py-1.5 text-xs">
+                                <span>🎛️ Разметка и кадр портрета</span>
+                                <span>${isFrameOpen ? '▴ Свернуть' : '▾ Развернуть'}</span>
+                            </button>
+                            ${renderInlinePhotoFrameControlHtml(fKey, { stateKey: 'drawer:' + fKey, defaultFit: 'full', defaultHeightPx: !isPlayerOrComp ? 460 : 340 })}`;
+                        })() : ''}
                     </div>
 
                     ${isPlayer ? `
@@ -30914,6 +31004,10 @@
                     <div class="p-3 rounded-xl bg-slate-900/75 border border-slate-700/60 space-y-2.5">
                         <div class="admin-label !mb-0 !text-sky-300">Характеристики персонажа</div>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="sm:col-span-2">
+                                <label class="admin-label">Позывной (если есть)</label>
+                                <input type="text" class="admin-input" placeholder="Например: Призрак, Хак..." value="${escapeAdminHtml(dos.callsign || '')}" oninput="updateDossierField('${id}', 'callsign', this.value)">
+                            </div>
                             <div>
                                 <label class="admin-label">Фракция</label>
                                 <input type="text" class="admin-input" value="${escapeAdminHtml(dos.factionName || '')}" oninput="updateDossierField('${id}', 'factionName', this.value)">
@@ -30943,6 +31037,10 @@
                     <div class="p-3 rounded-xl bg-slate-900/75 border border-emerald-500/35 space-y-2.5">
                         <div class="admin-label !mb-0 !text-emerald-300">Характеристики компаньона</div>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="sm:col-span-2">
+                                <label class="admin-label">Позывной (если есть)</label>
+                                <input type="text" class="admin-input" placeholder="Например: Лу, Мимик..." value="${escapeAdminHtml(dos.callsign || '')}" oninput="updateDossierField('${id}', 'callsign', this.value)">
+                            </div>
                             <div>
                                 <label class="admin-label">Фракция</label>
                                 <input type="text" class="admin-input" value="${escapeAdminHtml(dos.factionName || '')}" oninput="updateDossierField('${id}', 'factionName', this.value)">
@@ -30976,6 +31074,10 @@
                     <div class="p-3 rounded-xl bg-slate-900/75 border border-slate-700/60 space-y-2.5">
                         <div class="admin-label !mb-0 !text-sky-300">Основные сведения ключевой фигуры</div>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <div class="sm:col-span-2">
+                                <label class="admin-label">Позывной (необязательно)</label>
+                                <input type="text" class="admin-input" placeholder="Если есть позывной или прозвище..." value="${escapeAdminHtml(dos.callsign || '')}" oninput="updateDossierField('${id}', 'callsign', this.value)">
+                            </div>
                             <div>
                                 <label class="admin-label">Родной мир</label>
                                 <input type="text" class="admin-input" value="${escapeAdminHtml(dos.homeworld || '')}" oninput="updateDossierField('${id}', 'homeworld', this.value)">
@@ -32409,9 +32511,25 @@
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
+        let __lastRenderedRoute = null;
+
         function render() {
             const container = document.getElementById('terminalContent');
             if (!container) return;
+
+            const __sameRoute = (__lastRenderedRoute === currentRoute);
+            const __prevWinScrollY = __sameRoute ? (window.scrollY || window.pageYOffset || 0) : 0;
+            const __innerScrollSel = '.overflow-y-auto, .lg\\:overflow-y-auto, .md\\:overflow-y-auto';
+            const __prevInnerScrolls = __sameRoute
+                ? Array.from(container.querySelectorAll(__innerScrollSel)).map(el => el.scrollTop)
+                : [];
+            if (__sameRoute && __prevWinScrollY > 0) {
+                const __prevH = container.offsetHeight;
+                if (__prevH > 0) container.style.minHeight = __prevH + 'px';
+            } else {
+                container.style.minHeight = '';
+            }
+            __lastRenderedRoute = currentRoute;
 
             updateTerminalWidthClass(currentRoute);
 
@@ -32590,6 +32708,28 @@
             applyAdminStatusToMainMenu(container);
             replaceCreditSymbolsIn(container);
             if (adminState.isAdmin) renderAdminTopBar();
+
+            if (__sameRoute) {
+                if (__prevInnerScrolls.length) {
+                    const __nextInners = container.querySelectorAll(__innerScrollSel);
+                    __prevInnerScrolls.forEach((st, idx) => {
+                        if (__nextInners[idx] && st > 0) __nextInners[idx].scrollTop = st;
+                    });
+                }
+                if (__prevWinScrollY > 0) {
+                    if (Math.abs((window.scrollY || 0) - __prevWinScrollY) > 2) {
+                        window.scrollTo(0, __prevWinScrollY);
+                    }
+                    requestAnimationFrame(() => {
+                        container.style.minHeight = '';
+                        if (Math.abs((window.scrollY || 0) - __prevWinScrollY) > 2) {
+                            window.scrollTo(0, __prevWinScrollY);
+                        }
+                    });
+                } else {
+                    container.style.minHeight = '';
+                }
+            }
         }
 
         /* ==========================================================================
