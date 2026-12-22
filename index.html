@@ -6,8 +6,12 @@
     <title>Галактический Архив — Голографический Терминал</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Exo+2:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Exo+2:wght@500;600;700;800&display=swap">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Exo+2:wght@500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Exo+2:wght@500;600;700;800&display=swap" rel="stylesheet"></noscript>
     <link rel="preload" as="image" href="img/background/main%20background.webp?v=v20" fetchpriority="high">
+    <link rel="preload" as="script" href="cms-seed.js?v=22">
+    <link rel="preload" as="script" href="app.js?v=22">
     <link rel="stylesheet" href="styles.css?v=22">
     <link rel="stylesheet" href="tailwind.min.css?v=21">
     <script>
@@ -110,7 +114,7 @@
     <!-- Полноэкранный фон Имперского архивного зала -->
     <div id="archiveChamberBg" class="archive-chamber-bg" aria-hidden="true">
         <div id="proceduralChamberLayer" class="absolute inset-0"></div>
-        <div id="customPhotoLayer" class="custom-photo-layer"></div>
+        <div id="customPhotoLayer" class="custom-photo-layer active" style="background-image:url('img/background/main%20background.webp?v=v20');"></div>
         <div class="chamber-vignette"></div>
     </div>
 
@@ -149,7 +153,18 @@
                 <div id="holoScanSweep" class="holo-scan-sweep"></div>
 
                 <!-- Контейнер активного экрана терминала -->
-                <div id="terminalContent" class="relative z-20 p-4 sm:p-5"></div>
+                <div id="terminalContent" class="relative z-20 p-4 sm:p-5">
+                    <div style="min-height:420px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:36px 16px;text-align:center;">
+                        <div style="width:68px;height:68px;border-radius:9999px;border:2px solid rgba(56,189,248,0.28);border-top-color:#38bdf8;border-right-color:rgba(239,59,45,0.85);box-shadow:0 0 24px rgba(14,165,233,0.32),inset 0 0 14px rgba(14,165,233,0.18);animation:spin 1.15s linear infinite;"></div>
+                        <div style="display:flex;flex-direction:column;gap:6px;align-items:center;">
+                            <div class="font-tech" style="font-size:16px;font-weight:700;letter-spacing:0.18em;color:#e0f2fe;text-transform:uppercase;text-shadow:0 0 12px rgba(56,189,248,0.45);">ГАЛАКТИЧЕСКИЙ АРХИВ</div>
+                            <div class="font-mono-tech" style="font-size:11px;letter-spacing:0.14em;color:#7dd3fc;opacity:0.9;animation:pulse 1.8s ease-in-out infinite;">СИНХРОНИЗАЦИЯ ТЕРМИНАЛА...</div>
+                        </div>
+                        <div style="width:200px;height:3px;border-radius:999px;background:rgba(15,23,42,0.9);border:1px solid rgba(56,189,248,0.3);overflow:hidden;">
+                            <div style="width:45%;height:100%;background:linear-gradient(90deg,transparent,#38bdf8,#ef3b2d,transparent);animation:pulse 1.4s ease-in-out infinite;"></div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
 
