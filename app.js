@@ -4574,7 +4574,7 @@
         }
 
         function qappGetDossierOwnedLines(txt) {
-            return String(txt || '').split(/\n+/).map(x => x.trim()).filter(Boolean);
+            return String(txt || '').split(/\n+/).map(x => x.split('|')[0].trim()).filter(Boolean);
         }
 
         function qappGetDossierOwnedForceSet(dos) {
@@ -28280,6 +28280,7 @@
                     forcePassive: '',
                     passive: ''
                 },
+                abilityHints: (opts.abilityHints && typeof opts.abilityHints === 'object') ? opts.abilityHints : {},
                 biographyIntro: '',
                 biographyPages: [],
                 credits: '0',
@@ -28303,6 +28304,7 @@
             d.abilities = { ...def.abilities, ...(d.abilities || {}) };
             d.reputation = { ...def.reputation, ...(d.reputation || {}) };
             if (d.callsign === undefined || d.callsign === null) d.callsign = '';
+            if (!d.abilityHints || typeof d.abilityHints !== 'object') d.abilityHints = {};
             if (!d.equipment || typeof d.equipment !== 'object') d.equipment = def.equipment;
             DOSSIER_EQUIP_SLOTS.forEach(sl => {
                 if (!d.equipment[sl.key] || typeof d.equipment[sl.key] !== 'object') {
@@ -29025,181 +29027,463 @@
             return `<ul class="list-disc pl-5 m-0 space-y-1 text-[13px] text-slate-200 leading-relaxed">${lines.map(l => `<li>${escapeAdminHtml(l)}</li>`).join('')}</ul>`;
         }
 
-        function renderStatValueBadge(rawVal, accent) {
-            const s = String(rawVal ?? '0').trim() || '0';
-            const isZero = s === '0';
-            if (s.includes('+')) {
-                const parts = s.split('+');
-                return `<span class="font-mono-tech font-bold text-slate-100">${escapeAdminHtml(parts[0].trim())} <span class="text-emerald-400">+${escapeAdminHtml(parts.slice(1).join('+').trim())}</span></span>`;
+        function renderDossierCallsignBadgeHtml(callsign) {
+            const clean = String(callsign || '').trim();
+            if (!clean) return '';
+            return `<div class="dossier-callsign-row inline-flex items-center gap-2 rounded-md text-xs font-mono-tech" style="margin-top:6px;padding:3px 10px;border:1px solid rgba(34,211,238,0.38);background:rgba(8,51,68,0.38);">` +
+                `<span class="uppercase tracking-wider text-slate-400">Позывной:</span>` +
+                `<span class="text-cyan-200 font-semibold">${escapeAdminHtml(clean)}</span></div>`;
+        }
+
+        let __dossierAbilityHintIndexCache = null;
+
+        function normalizeAbilityHintKey(str) {
+            return String(str || '')
+                .toLowerCase()
+                .replace(/ё/g, 'е')
+                .replace(/[^a-zа-я0-9]+/g, ' ')
+                .trim();
+        }
+
+        function parseAbilityLineEntry(rawLine) {
+            const parts = String(rawLine || '').split('|').map(s => s.trim());
+            const name = parts[0] || '';
+            const inlineEffect = parts.length >= 2 ? parts[1] : '';
+            const inlineMeta = parts.length >= 3 ? parts[2] : '';
+            return { name, inlineEffect, inlineMeta };
+        }
+
+        function isDossierDroidContext(dos) {
+            if (!dos) return false;
+            const hay = [dos.race, dos.specialization, dos.subclass].map(x => String(x || '').toLowerCase()).join(' ');
+            return /дроид|страж|ии\b|\bии/.test(hay);
+        }
+
+        function getDossierAbilityHintIndex() {
+            if (__dossierAbilityHintIndexCache) return __dossierAbilityHintIndexCache;
+            const idx = { general: {}, passive: {}, passiveDroid: {}, force: {}, saber: {}, formsList: [] };
+
+            // 1. Все активные способности (Стрелок, Разведчик/Офицер, Гражданский, Дроид-Специалист, Общие)
+            try {
+                if (typeof ABILITIES_DB_DATA === 'object' && ABILITIES_DB_DATA && Array.isArray(ABILITIES_DB_DATA.specs)) {
+                    ABILITIES_DB_DATA.specs.forEach(spec => {
+                        (spec.branches || []).forEach(br => {
+                            (br.abilities || []).forEach(ab => {
+                                const key = normalizeAbilityHintKey(ab.name);
+                                if (!key) return;
+                                const effs = (ab.effects || [])
+                                    .map(e => String(e || '').trim())
+                                    .filter(e => e && !/^требует:/i.test(e));
+                                idx.general[key] = {
+                                    effect: effs.join(' '),
+                                    cooldown: ab.cooldown || '',
+                                    cost: '',
+                                    source: spec.title || 'Способности'
+                                };
+                            });
+                        });
+                    });
+                }
+            } catch (e) {}
+
+            // 2. Все пассивные способности (Стрелок, Разведчик/Офицер, Гражданский, Дроид-Специалист: стартовые + все ветки)
+            try {
+                if (typeof ABILITIES_DB_DATA === 'object' && ABILITIES_DB_DATA && ABILITIES_DB_DATA.passives && Array.isArray(ABILITIES_DB_DATA.passives.groups)) {
+                    ABILITIES_DB_DATA.passives.groups.forEach(grp => {
+                        const isDroidGrp = grp.id === 'droid';
+                        const targetMap = isDroidGrp ? idx.passiveDroid : idx.passive;
+                        if (grp.starter && grp.starter.name) {
+                            const sk = normalizeAbilityHintKey(grp.starter.name);
+                            if (sk) {
+                                const entry = {
+                                    effect: String(grp.starter.effect || '').trim(),
+                                    cooldown: '',
+                                    cost: '',
+                                    source: grp.title || 'Пассивная'
+                                };
+                                targetMap[sk] = entry;
+                                if (!idx.passive[sk]) idx.passive[sk] = entry;
+                            }
+                        }
+                        (grp.branches || []).forEach(br => {
+                            (br.items || []).forEach(it => {
+                                if (!Array.isArray(it) || it.length < 2) return;
+                                const pk = normalizeAbilityHintKey(it[0]);
+                                if (!pk) return;
+                                const entry = {
+                                    effect: String(it[1] || '').trim(),
+                                    cooldown: '',
+                                    cost: '',
+                                    source: grp.title || 'Пассивная'
+                                };
+                                targetMap[pk] = entry;
+                                if (!idx.passive[pk]) idx.passive[pk] = entry;
+                            });
+                        });
+                    });
+                }
+            } catch (e) {}
+
+            // 3. Все способности Силы (активные и пассивные, категории I–V)
+            try {
+                if (typeof FORCE_DB_DATA === 'object' && FORCE_DB_DATA && Array.isArray(FORCE_DB_DATA.categories)) {
+                    FORCE_DB_DATA.categories.forEach(cat => {
+                        (cat.powers || []).forEach(p => {
+                            const key = normalizeAbilityHintKey(p.name);
+                            if (!key) return;
+                            const parts = [];
+                            if (p.both) {
+                                parts.push(String(p.both).trim());
+                            } else {
+                                if (p.pvp) parts.push('PvP: ' + String(p.pvp).trim());
+                                if (p.pve) parts.push('PvE: ' + String(p.pve).trim());
+                            }
+                            if (!parts.length && p.desc) {
+                                parts.push(String(p.desc).trim());
+                            }
+                            const entry = {
+                                effect: parts.join(' '),
+                                cooldown: '',
+                                cost: p.cost || '',
+                                source: 'Учение Силы'
+                            };
+                            idx.force[key] = entry;
+                            if (p.passive) idx.passive[key] = entry;
+                        });
+                    });
+                    if (idx.force['удушье силы'] && !idx.force['удушение силы']) {
+                        idx.force['удушение силы'] = idx.force['удушье силы'];
+                    }
+                }
+                if (!idx.force['чувствительность к силе']) {
+                    const fsEntry = {
+                        effect: 'Открывает доступ к изучению способностей Силы и запасу Очков Силы (ОС).',
+                        cooldown: '',
+                        cost: '',
+                        source: 'Учение Силы'
+                    };
+                    idx.force['чувствительность к силе'] = fsEntry;
+                    idx.passive['чувствительность к силе'] = fsEntry;
+                }
+            } catch (e) {}
+
+            // 4. Все формы фехтования, манёвры форм, общие манёвры, контакты и иные стили
+            try {
+                if (typeof SABER_FORMS_DB_DATA === 'object' && SABER_FORMS_DB_DATA) {
+                    (SABER_FORMS_DB_DATA.forms || []).forEach(f => {
+                        const eff = (f.effects || []).map(e => String(e || '').trim()).filter(Boolean).join(' ');
+                        const entry = {
+                            normName: normalizeAbilityHintKey(f.name),
+                            name: f.name || '',
+                            effect: eff,
+                            cooldown: f.cooldown || '',
+                            cost: '',
+                            source: 'Формы фехтования'
+                        };
+                        idx.formsList.push(entry);
+                        if (entry.normName) idx.saber[entry.normName] = entry;
+                        const fullKey = normalizeAbilityHintKey((f.roman || '') + ' ' + (f.name || ''));
+                        if (fullKey) idx.saber[fullKey] = entry;
+                        (f.maneuvers || []).forEach(mn => {
+                            const mk = normalizeAbilityHintKey(mn.name);
+                            if (!mk) return;
+                            const mEff = (mn.effects || []).map(e => String(e || '').trim()).filter(Boolean).join(' ');
+                            idx.saber[mk] = {
+                                effect: mEff || String(mn.desc || '').trim(),
+                                cooldown: mn.cooldown || '',
+                                cost: mn.cost || '',
+                                source: 'Формы фехтования'
+                            };
+                        });
+                    });
+                    (SABER_FORMS_DB_DATA.generalManeuvers || []).forEach(m => {
+                        const key = normalizeAbilityHintKey(m.name);
+                        if (!key) return;
+                        idx.saber[key] = {
+                            effect: (m.effects || []).map(e => String(e || '').trim()).filter(Boolean).join(' '),
+                            cooldown: m.cooldown || '',
+                            cost: m.cost || '',
+                            source: 'Формы фехтования'
+                        };
+                    });
+                    (SABER_FORMS_DB_DATA.contacts || []).forEach(c => {
+                        const key = normalizeAbilityHintKey(c.name);
+                        if (!key) return;
+                        const cParts = [];
+                        if (c.both) cParts.push(String(c.both).trim());
+                        else {
+                            if (c.pvp) cParts.push('PvP: ' + String(c.pvp).trim());
+                            if (c.pve) cParts.push('PvE: ' + String(c.pve).trim());
+                        }
+                        if (!cParts.length && c.effect) cParts.push(String(c.effect).trim());
+                        idx.saber[key] = {
+                            effect: cParts.join(' '),
+                            cooldown: c.cooldown || '',
+                            cost: c.cost || '',
+                            source: 'Контакты'
+                        };
+                    });
+                    (SABER_FORMS_DB_DATA.otherStyles || []).forEach(o => {
+                        const key = normalizeAbilityHintKey(o.name);
+                        if (!key) return;
+                        const oEff = String(o.effect || (o.effects || []).join(' ') || o.desc || '').trim();
+                        const entry = {
+                            effect: oEff,
+                            cooldown: o.cooldown || '',
+                            cost: o.cost || '',
+                            source: 'Стили фехтования'
+                        };
+                        idx.saber[key] = entry;
+                        if (o.passive) idx.passive[key] = entry;
+                    });
+                }
+            } catch (e) {}
+
+            __dossierAbilityHintIndexCache = idx;
+            return idx;
+        }
+
+        function lookupDbAbilityHint(rawName, category = 'general', dos = null) {
+            const norm = normalizeAbilityHintKey(rawName);
+            if (!norm) return null;
+            const idx = getDossierAbilityHintIndex();
+            const isDroid = isDossierDroidContext(dos);
+
+            if (category === 'fencing') {
+                if (idx.saber[norm]) return idx.saber[norm];
+                const matchedForms = idx.formsList.filter(f => f.normName && (` ${norm} `).includes(` ${f.normName} `));
+                if (matchedForms.length === 1) return matchedForms[0];
+                if (matchedForms.length > 1) {
+                    return {
+                        effect: matchedForms.map(f => `${f.name}: ${f.effect}`).join(' · '),
+                        cooldown: matchedForms[0].cooldown || '',
+                        cost: '',
+                        source: 'Формы фехтования'
+                    };
+                }
             }
-            return `<span class="font-mono-tech font-bold ${isZero ? 'text-slate-500' : 'text-white'}" ${!isZero ? `style="color:${accent};"` : ''}>${escapeAdminHtml(s)}</span>`;
+
+            if (category === 'passive') {
+                if (isDroid && idx.passiveDroid[norm]) return idx.passiveDroid[norm];
+                if (idx.passive[norm]) return idx.passive[norm];
+                if (idx.passiveDroid[norm]) return idx.passiveDroid[norm];
+                if (idx.force[norm]) return idx.force[norm];
+                if (idx.saber[norm]) return idx.saber[norm];
+                if (idx.general[norm]) return idx.general[norm];
+                return null;
+            }
+
+            if (category === 'forcePassive') {
+                if (idx.force[norm]) return idx.force[norm];
+                if (idx.passive[norm]) return idx.passive[norm];
+                if (idx.saber[norm]) return idx.saber[norm];
+                if (idx.general[norm]) return idx.general[norm];
+                return null;
+            }
+
+            if (category === 'force') {
+                if (idx.force[norm]) return idx.force[norm];
+                if (idx.saber[norm]) return idx.saber[norm];
+                if (idx.general[norm]) return idx.general[norm];
+                if (idx.passive[norm]) return idx.passive[norm];
+                return null;
+            }
+
+            if (idx.general[norm]) return idx.general[norm];
+            if (idx.force[norm]) return idx.force[norm];
+            if (idx.saber[norm]) return idx.saber[norm];
+            if (isDroid && idx.passiveDroid[norm]) return idx.passiveDroid[norm];
+            if (idx.passive[norm]) return idx.passive[norm];
+            return null;
         }
 
-        function syncCmsDossierPhotoBackToOwner(route, newPath) {
-            if (!route || !CMS_DATA || !CMS_DATA.dossiers) return;
-            Object.values(CMS_DATA.dossiers).forEach(rawD => {
-                if (!rawD) return;
-                (rawD.vehicles || []).forEach(v => { if (v && v.routeId === route) v.photo = newPath; });
-                (rawD.properties || []).forEach(p => { if (p && p.routeId === route) p.photo = newPath; });
-                (rawD.items || []).forEach(it => { if (it && it.routeId === route) it.photo = newPath; });
+        function splitHintCooldownOrCost(metaStr) {
+            const raw = String(metaStr || '').trim();
+            if (!raw) return { cooldown: '', cost: '' };
+            if (/\bос\b|очк.*сил/i.test(raw)) return { cooldown: '', cost: raw };
+            return { cooldown: raw, cost: '' };
+        }
+
+        function lookupDossierAbilityHint(dos, rawLine, category = 'general') {
+            const parsed = parseAbilityLineEntry(rawLine);
+            const norm = normalizeAbilityHintKey(parsed.name);
+            if (!norm) return { name: parsed.name, effect: '', cooldown: '', cost: '', isCustom: false, inDb: false };
+
+            const dbHint = lookupDbAbilityHint(parsed.name, category, dos);
+            const inDb = Boolean(dbHint && (dbHint.effect || dbHint.cooldown || dbHint.cost));
+
+            // 1. Строчная подпись через «|»
+            if (parsed.inlineEffect || parsed.inlineMeta) {
+                const split = splitHintCooldownOrCost(parsed.inlineMeta);
+                return {
+                    name: parsed.name,
+                    effect: parsed.inlineEffect || (dbHint ? dbHint.effect : ''),
+                    cooldown: split.cooldown || (parsed.inlineMeta ? '' : (dbHint ? dbHint.cooldown : '')),
+                    cost: split.cost || (parsed.inlineMeta ? '' : (dbHint ? dbHint.cost : '')),
+                    isCustom: true,
+                    inDb
+                };
+            }
+
+            // 2. Сохранённая подпись из редактора (dos.abilityHints)
+            const customMap = (dos && dos.abilityHints && typeof dos.abilityHints === 'object') ? dos.abilityHints : {};
+            const saved = customMap[norm];
+            if (saved && ((saved.effect && String(saved.effect).trim()) || (saved.cooldown && String(saved.cooldown).trim()))) {
+                const split = splitHintCooldownOrCost(saved.cooldown || '');
+                return {
+                    name: parsed.name,
+                    effect: String(saved.effect || '').trim(),
+                    cooldown: split.cooldown,
+                    cost: split.cost,
+                    isCustom: true,
+                    inDb
+                };
+            }
+
+            // 3. Автоматическая подсказка из базы данных
+            if (dbHint) {
+                return {
+                    name: parsed.name,
+                    effect: dbHint.effect || '',
+                    cooldown: dbHint.cooldown || '',
+                    cost: dbHint.cost || '',
+                    isCustom: false,
+                    inDb: true
+                };
+            }
+
+            return { name: parsed.name, effect: '', cooldown: '', cost: '', isCustom: false, inDb: false };
+        }
+
+        function renderDossierAbilityLineHtml(dos, rawLine, category, extraMetaHtml = '', isEquipGranted = false) {
+            const resolved = lookupDossierAbilityHint(dos, rawLine, category);
+            const displayName = resolved.name || String(rawLine || '').trim();
+            const badges = [];
+            if (resolved.cooldown) {
+                badges.push(`<span style="display:inline-block;margin-left:5px;padding:1px 6px;border-radius:4px;font-family:'JetBrains Mono',monospace;font-size:10px;line-height:1.3;color:#fde68a;background:rgba(120,53,15,0.28);border:1px solid rgba(251,191,36,0.32);vertical-align:1px;white-space:nowrap;">⏱ ${escapeAdminHtml(resolved.cooldown)}</span>`);
+            }
+            if (resolved.cost) {
+                badges.push(`<span style="display:inline-block;margin-left:5px;padding:1px 6px;border-radius:4px;font-family:'JetBrains Mono',monospace;font-size:10px;line-height:1.3;color:#e9d5ff;background:rgba(88,28,135,0.28);border:1px solid rgba(192,132,252,0.34);vertical-align:1px;white-space:nowrap;">⚡ ${escapeAdminHtml(resolved.cost)}</span>`);
+            }
+            const titleHtml = isEquipGranted
+                ? `<strong class="text-cyan-300">${escapeAdminHtml(displayName)}</strong>${extraMetaHtml}`
+                : `<span class="text-slate-100">${escapeAdminHtml(displayName)}</span>${extraMetaHtml}`;
+            const subHtml = resolved.effect
+                ? `<div style="margin-top:2px;font-size:11px;line-height:1.35;color:#94a3b8;">${escapeAdminHtml(resolved.effect)}</div>`
+                : '';
+            return `<li${isEquipGranted ? ' class="text-cyan-300"' : ''} style="margin:0;"><div>${titleHtml}${badges.join('')}</div>${subHtml}</li>`;
+        }
+
+        function renderDossierAbilitiesListHtml(dos, rawText, category = 'general', grantedAbilities = [], emptyLabel = '') {
+            const lines = (rawText || '').split(/\r?\n/).map(s => s.trim()).filter(Boolean);
+            const itemsHtml = lines.map(l => renderDossierAbilityLineHtml(dos, l, category));
+            if (Array.isArray(grantedAbilities) && grantedAbilities.length) {
+                grantedAbilities.forEach(ga => {
+                    const srcHtml = ` <span style="font-size:10.5px;color:#94a3b8;">(от экипировки: ${escapeAdminHtml(ga.source)})</span>`;
+                    itemsHtml.push(renderDossierAbilityLineHtml(dos, ga.name, 'general', srcHtml, true));
+                });
+            }
+            if (!itemsHtml.length) {
+                return emptyLabel ? `<div class="text-xs text-slate-500 italic">${escapeAdminHtml(emptyLabel)}</div>` : '';
+            }
+            return `<ul class="list-disc pl-5 m-0 text-[13px] text-slate-200" style="display:flex;flex-direction:column;gap:6px;line-height:1.4;">${itemsHtml.join('')}</ul>`;
+        }
+
+        function collectDossierAbilityEntriesForEditor(dos) {
+            const entries = [];
+            const seen = new Set();
+            const addGroup = (rawText, category, catLabel) => {
+                (rawText || '').split(/\r?\n/).map(s => s.trim()).filter(Boolean).forEach(line => {
+                    const parsed = parseAbilityLineEntry(line);
+                    const key = normalizeAbilityHintKey(parsed.name);
+                    if (!key || seen.has(key)) return;
+                    seen.add(key);
+                    const dbHint = lookupDbAbilityHint(parsed.name, category, dos);
+                    const inDb = Boolean(dbHint && (dbHint.effect || dbHint.cooldown || dbHint.cost));
+                    entries.push({
+                        key,
+                        name: parsed.name,
+                        category,
+                        catLabel,
+                        inDb,
+                        dbHint
+                    });
+                });
+            };
+            addGroup(dos.abilities.forceActive, 'force', 'Сила (акт.)');
+            addGroup(dos.abilities.fencingForms, 'fencing', 'Фехтование');
+            addGroup(dos.abilities.generalActive, 'general', 'Активная');
+            addGroup(dos.abilities.forcePassive, 'forcePassive', 'Сила (пасс.)');
+            addGroup(dos.abilities.passive, 'passive', 'Пассивная');
+            // Также учитываем способности, выданные надетой экипировкой
+            try {
+                const eff = computeDossierEquipEffects(dos);
+                (eff.grantedAbilities || []).forEach(ga => {
+                    const key = normalizeAbilityHintKey(ga.name);
+                    if (!key || seen.has(key)) return;
+                    seen.add(key);
+                    const dbHint = lookupDbAbilityHint(ga.name, 'general', dos);
+                    const inDb = Boolean(dbHint && (dbHint.effect || dbHint.cooldown || dbHint.cost));
+                    entries.push({ key, name: ga.name, category: 'general', catLabel: 'От экип.', inDb, dbHint });
+                });
+            } catch (e) {}
+            // Плюс уже сохранённые вручную подписи (если имя изменили или временно убрали)
+            const savedMap = (dos.abilityHints && typeof dos.abilityHints === 'object') ? dos.abilityHints : {};
+            Object.entries(savedMap).forEach(([key, val]) => {
+                if (!key || seen.has(key) || !val) return;
+                seen.add(key);
+                entries.push({
+                    key,
+                    name: val.name || key,
+                    category: 'general',
+                    catLabel: 'Своя запись',
+                    inDb: Boolean(lookupDbAbilityHint(val.name || key, 'general', dos)),
+                    dbHint: null
+                });
             });
+            return entries;
         }
 
-        function uploadImageForCmsDossierBlock(route, blockName) {
-            if (typeof uploadImageWithCallback !== 'function') return;
-            uploadImageWithCallback(p => {
-                const cfg = ensurePageConfig(route);
-                const blk = (cfg.blocks || []).find(b => b && b.type === 'dossier' && (!blockName || b.name === blockName))
-                    || (cfg.blocks || []).find(b => b && b.type === 'dossier');
-                if (blk) blk.image = p;
-                syncCmsDossierPhotoBackToOwner(route, p);
-                markCmsDirty();
-                render();
-                if (adminState.modalMode) renderAdminModal();
-            });
-        }
-
-        function clearImageForCmsDossierBlock(route, blockName) {
-            const cfg = ensurePageConfig(route);
-            const blk = (cfg.blocks || []).find(b => b && b.type === 'dossier' && (!blockName || b.name === blockName))
-                || (cfg.blocks || []).find(b => b && b.type === 'dossier');
-            if (blk) blk.image = '';
-            syncCmsDossierPhotoBackToOwner(route, '');
+        function updateDossierAbilityHintField(dossierId, normKey, displayName, field, value) {
+            const dos = ensureDossierShape(getDossierById(dossierId));
+            if (!dos || !normKey) return;
+            if (!dos.abilityHints || typeof dos.abilityHints !== 'object') dos.abilityHints = {};
+            if (!dos.abilityHints[normKey] || typeof dos.abilityHints[normKey] !== 'object') {
+                dos.abilityHints[normKey] = { name: displayName || normKey, effect: '', cooldown: '' };
+            }
+            if (displayName) dos.abilityHints[normKey].name = displayName;
+            dos.abilityHints[normKey][field] = value;
             markCmsDirty();
             render();
-            if (adminState.modalMode) renderAdminModal();
         }
 
-        function findPhotoFromLinkedRoute(routeId) {
-            if (!routeId || !CMS_DATA || !CMS_DATA.pages || !CMS_DATA.pages[routeId]) return '';
-            const blks = CMS_DATA.pages[routeId].blocks || [];
-            for (let i = 0; i < blks.length; i++) {
-                const b = blks[i];
-                if (!b) continue;
-                if (b.type === 'dossier' && b.image && b.image.trim()) return b.image.trim();
-                if (b.type === 'image' && b.src && b.src.trim()) return b.src.trim();
-            }
-            return '';
-        }
-
-        function resolveDossierItemPhoto(it) {
-            if (!it) return '';
-            if (it.photo && String(it.photo).trim()) return String(it.photo).trim();
-            if (it.routeId) {
-                const linked = findPhotoFromLinkedRoute(it.routeId);
-                if (linked) return linked;
-            }
-            const nameLow = (it.name || '').trim().toLowerCase();
-            if (!nameLow) return '';
-            try {
-                if (typeof s16GetDb === 'function') {
-                    for (const k of ['starships', 'vehicles']) {
-                        const db = s16GetDb(k) || [];
-                        const hit = db.find(x => x && x.photo && (x.name || '').trim().toLowerCase() === nameLow);
-                        if (hit) return hit.photo.trim();
-                    }
-                }
-            } catch (e) {}
-            try {
-                const tDb = (CMS_DATA && CMS_DATA.tradeV6 && Array.isArray(CMS_DATA.tradeV6.items)) ? CMS_DATA.tradeV6.items : [];
-                const hit = tDb.find(x => x && (x.photo || x.image) && (x.name || '').trim().toLowerCase() === nameLow);
-                if (hit) return String(hit.photo || hit.image).trim();
-            } catch (e) {}
-            return '';
-        }
-
-        function resolveDossierVehiclePhoto(v) {
-            if (!v) return '';
-            if (v.photo && String(v.photo).trim()) return String(v.photo).trim();
-            if (v.routeId) {
-                const linked = findPhotoFromLinkedRoute(v.routeId);
-                if (linked) return linked;
-            }
-            const nameLow = (v.name || '').trim().toLowerCase();
-            try {
-                if (typeof s16GetDb === 'function') {
-                    const order = v.kind === 'ship' ? ['starships', 'vehicles'] : ['vehicles', 'starships'];
-                    for (const k of order) {
-                        const db = s16GetDb(k) || [];
-                        const hit = db.find(x => x && x.photo && (
-                            (v.sourceId && x.id === v.sourceId) ||
-                            (nameLow && (x.name || '').trim().toLowerCase() === nameLow)
-                        ));
-                        if (hit) return hit.photo.trim();
-                    }
-                }
-            } catch (e) {}
-            return '';
-        }
-
-        function openDossierItemInspectModal(dossierId, itemId) {
+        function addCustomAbilityHintOverride(dossierId, normKey) {
+            if (!normKey) return;
             const dos = ensureDossierShape(getDossierById(dossierId));
             if (!dos) return;
-            const it = dos.items.find(x => x.id === itemId);
-            if (!it) return;
-            const slotMeta = getDossierEquipSlotsList().find(s => s.key === it.slot);
-            const slotLabel = slotMeta ? slotMeta.label : (it.slot || 'Предмет');
-            const resolvedPhoto = resolveDossierItemPhoto(it);
-            const imgUrl = resolvedPhoto ? buildAssetUrl(resolvedPhoto) : '';
-            const tc = Number(it.tc) || 0;
-            const tcClr = getDossierTcColor(tc);
+            if (!dos.abilityHints || typeof dos.abilityHints !== 'object') dos.abilityHints = {};
+            const allEntries = collectDossierAbilityEntriesForEditor(dos);
+            const found = allEntries.find(e => e.key === normKey);
+            if (!dos.abilityHints[normKey]) {
+                const dbH = found && found.dbHint ? found.dbHint : null;
+                dos.abilityHints[normKey] = {
+                    name: found ? found.name : normKey,
+                    effect: dbH ? (dbH.effect || '') : '',
+                    cooldown: dbH ? (dbH.cooldown || dbH.cost || '') : ''
+                };
+            }
+            markCmsDirty();
+            render();
+            renderAdminModal();
+        }
 
-            closeImpFleetLightbox();
-            const el = document.createElement('div');
-            el.id = 'impFleetLightbox';
-            el.className = 'impf-lightbox-backdrop';
-            el.onclick = (e) => { if (e.target === el) closeImpFleetLightbox(); };
-            el.innerHTML = `
-                <div class="relative max-w-xl w-full max-h-[90vh] flex flex-col bg-[#080f1c] border border-sky-400/65 rounded-xl overflow-hidden shadow-[0_24px_70px_rgba(0,0,0,0.95)]">
-                    <div class="px-4 py-3 bg-slate-900 border-b border-sky-400/35 flex items-center justify-between gap-3">
-                        <div class="min-w-0">
-                            <div class="text-[10px] font-mono-tech text-sky-300 uppercase tracking-widest truncate">${escapeAdminHtml(slotLabel)} ${it.type ? '· ' + escapeAdminHtml(it.type) : ''}</div>
-                            <div class="font-tech font-bold text-lg text-white uppercase truncate">${escapeAdminHtml(it.name)}</div>
-                        </div>
-                        <button type="button" onclick="closeImpFleetLightbox()" class="px-3 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-600 text-xs font-mono-tech text-white cursor-pointer shrink-0">✕</button>
-                    </div>
-                    <div class="p-4 overflow-y-auto space-y-3 text-xs">
-                        ${imgUrl ? renderFramedMediaHtml({
-                            imgUrl: imgUrl,
-                            alt: it.name,
-                            frameKey: 'dossier_item:' + dossierId + ':' + itemId,
-                            defaultFit: 'full',
-                            defaultHeightPx: 260,
-                            borderStyle: 'rgba(56, 189, 248, 0.35)'
-                        }) : ''}
-
-                        ${it.bonusText ? `
-                        <div class="p-2.5 rounded-lg bg-emerald-950/45 border border-emerald-500/45 text-emerald-200">
-                            <strong>Бонус:</strong> ${escapeAdminHtml(it.bonusText)}
-                        </div>` : ''}
-
-                        <div class="grid grid-cols-2 gap-2">
-                            ${it.maker ? `<div class="dossier-stat-card"><div class="text-[10px] font-mono-tech text-slate-400 uppercase">Производитель</div><div class="text-white mt-0.5">${escapeAdminHtml(it.maker)}</div></div>` : ''}
-                            <div class="dossier-stat-card"><div class="text-[10px] font-mono-tech text-slate-400 uppercase">Состояние (ТС)</div><div class="font-mono-tech font-bold mt-0.5" style="color:${tcClr};">${tc}%</div></div>
-                            ${it.damage ? `<div class="dossier-stat-card"><div class="text-[10px] font-mono-tech text-slate-400 uppercase">Урон</div><div class="text-red-300 font-bold mt-0.5">${escapeAdminHtml(it.damage)}</div></div>` : ''}
-                            ${it.defense ? `<div class="dossier-stat-card"><div class="text-[10px] font-mono-tech text-slate-400 uppercase">Защита</div><div class="text-emerald-300 font-bold mt-0.5">${escapeAdminHtml(it.defense)}</div></div>` : ''}
-                            ${(it.specs || []).filter(sp => sp && (sp[0] || sp[1])).map(sp => `
-                                <div class="dossier-stat-card">
-                                    <div class="text-[10px] font-mono-tech text-slate-400 uppercase">${escapeAdminHtml(sp[0] || '')}</div>
-                                    <div class="text-slate-100 mt-0.5">${escapeAdminHtml(sp[1] || '')}</div>
-                                </div>
-                            `).join('')}
-                        </div>
-
-                        ${(it.modSlots > 0 || (it.mods && it.mods.length)) ? `
-                        <div class="dossier-stat-card border-purple-500/45 space-y-1.5">
-                            <div class="text-[10px] font-mono-tech text-purple-300 uppercase">Ячейки модификаций (${(it.mods || []).length} / ${it.modSlots || 0})</div>
-                            ${(it.mods && it.mods.length)
-                                ? `<ul class="list-disc pl-5 m-0 text-purple-100 space-y-1">${it.mods.map(m => `<li>${escapeAdminHtml(m)}</li>`).join('')}</ul>`
-                                : '<div class="text-slate-500 italic">Ячейки свободны</div>'}
-                        </div>` : ''}
-                    </div>
-                </div>
-            `;
-            document.body.appendChild(el);
-            const onEsc = (e) => { if (e.key === 'Escape') closeImpFleetLightbox(); };
-            el._escHandler = onEsc;
-            document.addEventListener('keydown', onEsc);
+        function deleteDossierAbilityHint(dossierId, normKey) {
+            const dos = ensureDossierShape(getDossierById(dossierId));
+            if (!dos || !dos.abilityHints) return;
+            delete dos.abilityHints[normKey];
+            markCmsDirty();
+            render();
+            renderAdminModal();
         }
 
         function renderDossierInventoryAndTransportHtml(dos, th, isPlayer) {
@@ -29450,20 +29734,16 @@
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
                             <div class="dossier-stat-card space-y-2">
                                 <div class="font-tech font-bold text-base tracking-[0.08em] uppercase" style="color:${th.accent};">⚡ Активные способности</div>
-                                ${hasForceAct ? `<div class="text-[11px] font-mono-tech text-purple-300 uppercase pt-1">Способности Силы:</div>${renderLinesAsBullets(dos.abilities.forceActive)}` : ''}
-                                ${hasFencing ? `<div class="text-[11px] font-mono-tech text-sky-300 uppercase pt-1">Формы фехтования:</div>${renderLinesAsBullets(dos.abilities.fencingForms)}` : ''}
+                                ${hasForceAct ? `<div class="text-[11px] font-mono-tech text-purple-300 uppercase pt-1">Способности Силы:</div>${renderDossierAbilitiesListHtml(dos, dos.abilities.forceActive, 'force')}` : ''}
+                                ${hasFencing ? `<div class="text-[11px] font-mono-tech text-sky-300 uppercase pt-1">Формы фехтования:</div>${renderDossierAbilitiesListHtml(dos, dos.abilities.fencingForms, 'fencing')}` : ''}
                                 ${(hasForceAct || hasFencing) && hasGeneralAct ? `<div class="text-[11px] font-mono-tech text-slate-400 uppercase pt-1">Общие способности:</div>` : ''}
-                                ${hasGeneralAct ? `
-                                <ul class="list-disc pl-5 m-0 space-y-1 text-[13px] text-slate-200 leading-relaxed">
-                                    ${generalLines.map(l => `<li>${escapeAdminHtml(l)}</li>`).join('')}
-                                    ${activeEffects.grantedAbilities.map(ga => `<li class="text-cyan-300"><strong>${escapeAdminHtml(ga.name)}</strong> <span class="text-[11px] text-slate-400">(от экипировки: ${escapeAdminHtml(ga.source)})</span></li>`).join('')}
-                                </ul>` : (!hasForceAct && !hasFencing ? '<div class="text-xs text-slate-500 italic">Способности пока не указаны</div>' : '')}
+                                ${hasGeneralAct ? renderDossierAbilitiesListHtml(dos, dos.abilities.generalActive, 'general', activeEffects.grantedAbilities) : (!hasForceAct && !hasFencing ? '<div class="text-xs text-slate-500 italic">Способности пока не указаны</div>' : '')}
                             </div>
                             <div class="dossier-stat-card space-y-2">
                                 <div class="font-tech font-bold text-base tracking-[0.08em] uppercase" style="color:${th.accent};">🛡️ Пассивные способности</div>
-                                ${hasForcePas ? `<div class="text-[11px] font-mono-tech text-purple-300 uppercase pt-1">Пассивные способности Силы:</div>${renderLinesAsBullets(dos.abilities.forcePassive)}` : ''}
+                                ${hasForcePas ? `<div class="text-[11px] font-mono-tech text-purple-300 uppercase pt-1">Пассивные способности Силы:</div>${renderDossierAbilitiesListHtml(dos, dos.abilities.forcePassive, 'forcePassive')}` : ''}
                                 ${hasForcePas && (dos.abilities.passive || '').trim() ? `<div class="text-[11px] font-mono-tech text-slate-400 uppercase pt-1">Общие пассивные способности:</div>` : ''}
-                                ${renderLinesAsBullets(dos.abilities.passive, !hasForcePas ? 'Пассивные способности не указаны' : '')}
+                                ${renderDossierAbilitiesListHtml(dos, dos.abilities.passive, 'passive', [], !hasForcePas ? 'Пассивные способности не указаны' : '')}
                             </div>
                         </div>
                     </div>`;
@@ -29578,6 +29858,7 @@
                                     <div>
                                         <div class="text-[10px] font-mono-tech tracking-[0.14em] uppercase" style="color:${th.accent};">ЛИЧНОЕ ДЕЛО ИГРОКА</div>
                                         <h2 class="font-tech font-bold text-2xl sm:text-3xl tracking-[0.06em] text-white uppercase leading-tight m-0">${escapeAdminHtml(dos.name)}</h2>
+                                        ${renderDossierCallsignBadgeHtml(dos.callsign)}
                                     </div>
                                     <div class="flex items-center gap-2">
                                         ${showForceBlock ? '<span class="px-2 py-0.5 rounded bg-purple-950/85 border border-purple-400/55 text-[10px] font-mono-tech text-purple-200 uppercase">⚡ ФОРСЪЮЗЕР</span>' : ''}
@@ -29599,7 +29880,6 @@
                                     <div class="font-tech font-bold text-sm tracking-[0.1em] uppercase mb-1" style="color:${th.accent};">Характеристики персонажа</div>
                                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-1.5">
                                         <div><strong class="text-slate-400">Имя:</strong> ${escapeAdminHtml(dos.name)}</div>
-                                        ${dos.callsign && String(dos.callsign).trim() ? `<div><strong class="text-slate-400">Позывной:</strong> ${escapeAdminHtml(dos.callsign)}</div>` : ''}
                                         <div><strong class="text-slate-400">Фракция:</strong> ${escapeAdminHtml(dos.factionName || '—')}</div>
                                         ${dos.organization ? `<div><strong class="text-slate-400">Деятельность:</strong> ${escapeAdminHtml(dos.organization)}</div>` : ''}
                                         <div><strong class="text-slate-400">Специализация:</strong> ${escapeAdminHtml(dos.specialization || '—')}</div>
@@ -29762,20 +30042,16 @@
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
                         <div class="dossier-stat-card space-y-2">
                             <div class="font-tech font-bold text-base tracking-[0.08em] uppercase" style="color:${th.accent};">⚡ Активные способности</div>
-                            ${hasForceAct ? `<div class="text-[11px] font-mono-tech text-purple-300 uppercase pt-1">Способности Силы:</div>${renderLinesAsBullets(dos.abilities.forceActive)}` : ''}
-                            ${hasFencing ? `<div class="text-[11px] font-mono-tech text-sky-300 uppercase pt-1">Формы фехтования:</div>${renderLinesAsBullets(dos.abilities.fencingForms)}` : ''}
+                            ${hasForceAct ? `<div class="text-[11px] font-mono-tech text-purple-300 uppercase pt-1">Способности Силы:</div>${renderDossierAbilitiesListHtml(dos, dos.abilities.forceActive, 'force')}` : ''}
+                            ${hasFencing ? `<div class="text-[11px] font-mono-tech text-sky-300 uppercase pt-1">Формы фехтования:</div>${renderDossierAbilitiesListHtml(dos, dos.abilities.fencingForms, 'fencing')}` : ''}
                             ${(hasForceAct || hasFencing) && hasGeneralAct ? `<div class="text-[11px] font-mono-tech text-slate-400 uppercase pt-1">Общие способности:</div>` : ''}
-                            ${hasGeneralAct ? `
-                            <ul class="list-disc pl-5 m-0 space-y-1 text-[13px] text-slate-200 leading-relaxed">
-                                ${generalLines.map(l => `<li>${escapeAdminHtml(l)}</li>`).join('')}
-                                ${activeEffects.grantedAbilities.map(ga => `<li class="text-cyan-300"><strong>${escapeAdminHtml(ga.name)}</strong> <span class="text-[11px] text-slate-400">(от экипировки: ${escapeAdminHtml(ga.source)})</span></li>`).join('')}
-                            </ul>` : (!hasForceAct && !hasFencing ? '<div class="text-xs text-slate-500 italic">Способности пока не указаны</div>' : '')}
+                            ${hasGeneralAct ? renderDossierAbilitiesListHtml(dos, dos.abilities.generalActive, 'general', activeEffects.grantedAbilities) : (!hasForceAct && !hasFencing ? '<div class="text-xs text-slate-500 italic">Способности пока не указаны</div>' : '')}
                         </div>
                         <div class="dossier-stat-card space-y-2">
                             <div class="font-tech font-bold text-base tracking-[0.08em] uppercase" style="color:${th.accent};">🛡️ Пассивные способности</div>
-                            ${hasForcePas ? `<div class="text-[11px] font-mono-tech text-purple-300 uppercase pt-1">Пассивные способности Силы:</div>${renderLinesAsBullets(dos.abilities.forcePassive)}` : ''}
+                            ${hasForcePas ? `<div class="text-[11px] font-mono-tech text-purple-300 uppercase pt-1">Пассивные способности Силы:</div>${renderDossierAbilitiesListHtml(dos, dos.abilities.forcePassive, 'forcePassive')}` : ''}
                             ${hasForcePas && (dos.abilities.passive || '').trim() ? `<div class="text-[11px] font-mono-tech text-slate-400 uppercase pt-1">Общие пассивные способности:</div>` : ''}
-                            ${renderLinesAsBullets(dos.abilities.passive, !hasForcePas ? 'Пассивные способности не указаны' : '')}
+                            ${renderDossierAbilitiesListHtml(dos, dos.abilities.passive, 'passive', [], !hasForcePas ? 'Пассивные способности не указаны' : '')}
                         </div>
                     </div>`;
                 } else if (activeCompTab === 'bio') {
@@ -29834,6 +30110,7 @@
                                     <div>
                                         <div class="text-[10px] font-mono-tech tracking-[0.14em] uppercase" style="color:${th.accent};">КОМПАНЬОН // ЛИЧНОЕ ДЕЛО</div>
                                         <h2 class="font-tech font-bold text-2xl sm:text-3xl tracking-[0.06em] text-white uppercase leading-tight m-0">${escapeAdminHtml(dos.name)}</h2>
+                                        ${renderDossierCallsignBadgeHtml(dos.callsign)}
                                     </div>
                                     <div class="flex items-center gap-2">
                                         ${showForceBlock ? '<span class="px-2 py-0.5 rounded bg-purple-950/85 border border-purple-400/55 text-[10px] font-mono-tech text-purple-200 uppercase">⚡ ФОРСЪЮЗЕР</span>' : ''}
@@ -29845,7 +30122,6 @@
                                     <div class="font-tech font-bold text-sm tracking-[0.1em] uppercase mb-1" style="color:${th.accent};">Характеристики персонажа</div>
                                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-1.5">
                                         <div><strong class="text-slate-400">Имя:</strong> ${escapeAdminHtml(dos.name)}</div>
-                                        ${dos.callsign && String(dos.callsign).trim() ? `<div><strong class="text-slate-400">Позывной:</strong> ${escapeAdminHtml(dos.callsign)}</div>` : ''}
                                         <div><strong class="text-slate-400">Фракция:</strong> ${escapeAdminHtml(dos.factionName || '—')}</div>
                                         <div><strong class="text-slate-400">Раса:</strong> ${escapeAdminHtml(dos.race || '—')}</div>
                                         <div><strong class="text-slate-400">Подкласс:</strong> ${escapeAdminHtml(dos.subclass || '—')}</div>
@@ -30064,22 +30340,19 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
                     <div class="dossier-stat-card space-y-2.5">
                         <div class="font-tech font-bold text-base tracking-[0.08em] uppercase" style="color:${th.accent};">⚡ Активные способности</div>
-                        ${hasF ? `<div><div class="text-[11px] font-mono-tech text-purple-300 uppercase mb-1">Способности Силы:</div>${renderLinesAsBullets(dos.abilities.forceActive)}</div>` : ''}
-                        ${hasS ? `<div><div class="text-[11px] font-mono-tech text-sky-300 uppercase mb-1">Формы фехтования:</div>${renderLinesAsBullets(dos.abilities.fencingForms)}</div>` : ''}
+                        ${hasF ? `<div><div class="text-[11px] font-mono-tech text-purple-300 uppercase mb-1">Способности Силы:</div>${renderDossierAbilitiesListHtml(dos, dos.abilities.forceActive, 'force')}</div>` : ''}
+                        ${hasS ? `<div><div class="text-[11px] font-mono-tech text-sky-300 uppercase mb-1">Формы фехтования:</div>${renderDossierAbilitiesListHtml(dos, dos.abilities.fencingForms, 'fencing')}</div>` : ''}
                         ${hasG ? `
                         <div>
                             <div class="text-[11px] font-mono-tech text-slate-400 uppercase mb-1">Общие способности:</div>
-                            <ul class="list-disc pl-5 m-0 space-y-1 text-[13px] text-slate-200 leading-relaxed">
-                                ${gLines.map(l => `<li>${escapeAdminHtml(l)}</li>`).join('')}
-                                ${activeEffects.grantedAbilities.map(ga => `<li class="text-cyan-300"><strong>${escapeAdminHtml(ga.name)}</strong> <span class="text-[11px] text-slate-400">(от экипировки: ${escapeAdminHtml(ga.source)})</span></li>`).join('')}
-                            </ul>
+                            ${renderDossierAbilitiesListHtml(dos, dos.abilities.generalActive, 'general', activeEffects.grantedAbilities)}
                         </div>` : ''}
                         ${(!hasF && !hasS && !hasG) ? '<div class="text-xs text-slate-500 italic">Активные способности не указаны</div>' : ''}
                     </div>
                     <div class="dossier-stat-card space-y-2.5">
                         <div class="font-tech font-bold text-base tracking-[0.08em] uppercase" style="color:${th.accent};">🛡️ Пассивные способности</div>
-                        ${hasFPas ? `<div><div class="text-[11px] font-mono-tech text-purple-300 uppercase mb-1">Пассивные способности Силы:</div>${renderLinesAsBullets(dos.abilities.forcePassive)}</div>` : ''}
-                        ${hasGPas ? `<div><div class="text-[11px] font-mono-tech text-slate-400 uppercase mb-1">Общие пассивные способности:</div>${renderLinesAsBullets(dos.abilities.passive)}</div>` : ''}
+                        ${hasFPas ? `<div><div class="text-[11px] font-mono-tech text-purple-300 uppercase mb-1">Пассивные способности Силы:</div>${renderDossierAbilitiesListHtml(dos, dos.abilities.forcePassive, 'forcePassive')}</div>` : ''}
+                        ${hasGPas ? `<div><div class="text-[11px] font-mono-tech text-slate-400 uppercase mb-1">Общие пассивные способности:</div>${renderDossierAbilitiesListHtml(dos, dos.abilities.passive, 'passive')}</div>` : ''}
                         ${(!hasFPas && !hasGPas) ? '<div class="text-xs text-slate-500 italic">Пассивные способности не указаны</div>' : ''}
                     </div>
                 </div>`;
@@ -30093,6 +30366,7 @@
                     <div class="text-center">
                         <div class="text-[10px] font-mono-tech tracking-[0.16em] uppercase" style="color:${th.accent};">КЛЮЧЕВАЯ ФИГУРА // АРХИВНОЕ ДОСЬЕ</div>
                         <h2 class="font-tech font-bold text-2xl sm:text-3xl tracking-[0.08em] text-white uppercase mt-0.5 m-0">${escapeAdminHtml(dos.name)}</h2>
+                        ${renderDossierCallsignBadgeHtml(dos.callsign)}
                     </div>
 
                     ${portraitUrl ? `
@@ -30115,7 +30389,6 @@
                     </div>` : ''}
 
                     <div class="max-w-xl mx-auto p-3.5 rounded-xl bg-black/40 border border-slate-700/55 space-y-1.5 text-center text-[13.5px] text-slate-200">
-                        ${dos.callsign && String(dos.callsign).trim() ? `<div><strong class="text-slate-400">Позывной</strong> — ${escapeAdminHtml(dos.callsign)}.</div>` : ''}
                         <div><strong class="text-slate-400">Родной мир</strong> — ${escapeAdminHtml(dos.homeworld || '—')}.</div>
                         <div><strong class="text-slate-400">Дата рождения</strong> — ${escapeAdminHtml(dos.birthDate || '—')}.</div>
                         <div><strong class="text-slate-400">Принадлежность</strong> — ${escapeAdminHtml(dos.factionName || '—')}.</div>
@@ -30903,9 +31176,15 @@
                 const curRankUrl = dos.rankImage ? buildAssetUrl(dos.rankImage) : '';
                 bodyHtml = `
                 <div class="space-y-3">
-                    <div>
-                        <label class="admin-label">Имя персонажа</label>
-                        <input type="text" class="admin-input" value="${escapeAdminHtml(dos.name || '')}" oninput="updateDossierField('${id}', 'name', this.value)">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                        <div>
+                            <label class="admin-label">Имя персонажа</label>
+                            <input type="text" class="admin-input" value="${escapeAdminHtml(dos.name || '')}" oninput="updateDossierField('${id}', 'name', this.value)">
+                        </div>
+                        <div>
+                            <label class="admin-label">Позывной (если есть)</label>
+                            <input type="text" class="admin-input" placeholder="Например: Призрак, Хак..." value="${escapeAdminHtml(dos.callsign || '')}" oninput="updateDossierField('${id}', 'callsign', this.value)">
+                        </div>
                     </div>
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
@@ -31004,10 +31283,6 @@
                     <div class="p-3 rounded-xl bg-slate-900/75 border border-slate-700/60 space-y-2.5">
                         <div class="admin-label !mb-0 !text-sky-300">Характеристики персонажа</div>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                            <div class="sm:col-span-2">
-                                <label class="admin-label">Позывной (если есть)</label>
-                                <input type="text" class="admin-input" placeholder="Например: Призрак, Хак..." value="${escapeAdminHtml(dos.callsign || '')}" oninput="updateDossierField('${id}', 'callsign', this.value)">
-                            </div>
                             <div>
                                 <label class="admin-label">Фракция</label>
                                 <input type="text" class="admin-input" value="${escapeAdminHtml(dos.factionName || '')}" oninput="updateDossierField('${id}', 'factionName', this.value)">
@@ -31037,10 +31312,6 @@
                     <div class="p-3 rounded-xl bg-slate-900/75 border border-emerald-500/35 space-y-2.5">
                         <div class="admin-label !mb-0 !text-emerald-300">Характеристики компаньона</div>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                            <div class="sm:col-span-2">
-                                <label class="admin-label">Позывной (если есть)</label>
-                                <input type="text" class="admin-input" placeholder="Например: Лу, Мимик..." value="${escapeAdminHtml(dos.callsign || '')}" oninput="updateDossierField('${id}', 'callsign', this.value)">
-                            </div>
                             <div>
                                 <label class="admin-label">Фракция</label>
                                 <input type="text" class="admin-input" value="${escapeAdminHtml(dos.factionName || '')}" oninput="updateDossierField('${id}', 'factionName', this.value)">
@@ -31074,10 +31345,6 @@
                     <div class="p-3 rounded-xl bg-slate-900/75 border border-slate-700/60 space-y-2.5">
                         <div class="admin-label !mb-0 !text-sky-300">Основные сведения ключевой фигуры</div>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                            <div class="sm:col-span-2">
-                                <label class="admin-label">Позывной (необязательно)</label>
-                                <input type="text" class="admin-input" placeholder="Если есть позывной или прозвище..." value="${escapeAdminHtml(dos.callsign || '')}" oninput="updateDossierField('${id}', 'callsign', this.value)">
-                            </div>
                             <div>
                                 <label class="admin-label">Родной мир</label>
                                 <input type="text" class="admin-input" value="${escapeAdminHtml(dos.homeworld || '')}" oninput="updateDossierField('${id}', 'homeworld', this.value)">
@@ -31216,34 +31483,89 @@
                 </div>`;
             } else if (tab === 'abilities') {
                 const showForceFields = Boolean(dos.forceSensitive || (dos.abilities.forceActive || '').trim() || (dos.abilities.fencingForms || '').trim() || (dos.abilities.forcePassive || '').trim());
+                const allAbEntries = collectDossierAbilityEntriesForEditor(dos);
+                const savedHints = (dos.abilityHints && typeof dos.abilityHints === 'object') ? dos.abilityHints : {};
+                const shownHintEntries = allAbEntries.filter(e => !e.inDb || Boolean(savedHints[e.key]));
+                const otherDbEntries = allAbEntries.filter(e => e.inDb && !savedHints[e.key]);
+
                 bodyHtml = `
                 <div class="space-y-3">
                     ${showForceFields ? `
                     <div>
                         <label class="admin-label !text-purple-300">Способности Силы (построчно)</label>
                         <textarea class="admin-textarea text-xs" placeholder="Молния Силы&#10;Телекинез"
-                                  oninput="updateDossierNested('${id}', 'abilities', 'forceActive', this.value)">${escapeAdminHtml(dos.abilities.forceActive || '')}</textarea>
+                                  oninput="updateDossierNested('${id}', 'abilities', 'forceActive', this.value)"
+                                  onblur="renderAdminModal()">${escapeAdminHtml(dos.abilities.forceActive || '')}</textarea>
                     </div>
                     <div>
                         <label class="admin-label !text-sky-300">Формы фехтования (построчно)</label>
                         <textarea class="admin-textarea !min-h-[54px] text-xs" placeholder="Форма VI: Ниман&#10;Форма VII: Джуйо"
-                                  oninput="updateDossierNested('${id}', 'abilities', 'fencingForms', this.value)">${escapeAdminHtml(dos.abilities.fencingForms || '')}</textarea>
+                                  oninput="updateDossierNested('${id}', 'abilities', 'fencingForms', this.value)"
+                                  onblur="renderAdminModal()">${escapeAdminHtml(dos.abilities.fencingForms || '')}</textarea>
                     </div>` : ''}
                     <div>
                         <label class="admin-label">Общие активные способности (построчно)</label>
                         <textarea class="admin-textarea !min-h-[56px] text-xs" placeholder="Взаимодействие&#10;Массированная атака"
-                                  oninput="updateDossierNested('${id}', 'abilities', 'generalActive', this.value)">${escapeAdminHtml(dos.abilities.generalActive || '')}</textarea>
+                                  oninput="updateDossierNested('${id}', 'abilities', 'generalActive', this.value)"
+                                  onblur="renderAdminModal()">${escapeAdminHtml(dos.abilities.generalActive || '')}</textarea>
                     </div>
                     ${showForceFields ? `
                     <div>
                         <label class="admin-label !text-purple-300">Пассивные способности Силы (построчно)</label>
                         <textarea class="admin-textarea !min-h-[54px] text-xs" placeholder="Чувствительность к Силе&#10;Ощущение Силы"
-                                  oninput="updateDossierNested('${id}', 'abilities', 'forcePassive', this.value)">${escapeAdminHtml(dos.abilities.forcePassive || '')}</textarea>
+                                  oninput="updateDossierNested('${id}', 'abilities', 'forcePassive', this.value)"
+                                  onblur="renderAdminModal()">${escapeAdminHtml(dos.abilities.forcePassive || '')}</textarea>
                     </div>` : ''}
                     <div>
                         <label class="admin-label">Общие пассивные способности (построчно)</label>
                         <textarea class="admin-textarea !min-h-[54px] text-xs" placeholder="Адаптация"
-                                  oninput="updateDossierNested('${id}', 'abilities', 'passive', this.value)">${escapeAdminHtml(dos.abilities.passive || '')}</textarea>
+                                  oninput="updateDossierNested('${id}', 'abilities', 'passive', this.value)"
+                                  onblur="renderAdminModal()">${escapeAdminHtml(dos.abilities.passive || '')}</textarea>
+                    </div>
+
+                    <div class="p-3 rounded-xl bg-slate-900/75 border border-sky-500/35 space-y-2.5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="admin-label !mb-0 !text-sky-300">📝 Подписи к способностям (нет в БД / свои)</span>
+                            <button type="button" onclick="renderAdminModal()" class="admin-top-btn !py-0.5 !px-2 text-[11px]" title="Обновить список после добавления новых строк выше">🔄 Обновить</button>
+                        </div>
+                        <p class="text-[11px] text-slate-400 m-0 leading-relaxed">
+                            Эффекты и КД для способностей из Базы данных подставляются автоматически. Если у персонажа есть уникальная способность (её нет в БД), она появится ниже — впишите, что она даёт. Также можно быстро писать прямо в строке через <code class="text-sky-300">|</code>: <span class="text-slate-300">Название | Бафф | 4 хода</span>.
+                        </p>
+
+                        ${shownHintEntries.length ? `
+                        <div class="space-y-2">
+                            ${shownHintEntries.map(entry => {
+                                const cur = savedHints[entry.key] || { name: entry.name, effect: '', cooldown: '' };
+                                const safeKey = escapeAdminHtml(entry.key);
+                                const safeJsName = escapeJsSingleArg(entry.name);
+                                const hasSaved = Boolean(savedHints[entry.key]);
+                                return `
+                                <div class="p-2.5 rounded-lg bg-black/45 border ${entry.inDb ? 'border-sky-500/40' : 'border-amber-500/45'} space-y-1.5">
+                                    <div class="flex items-center justify-between gap-2">
+                                        <div class="flex flex-wrap items-center gap-1.5 min-w-0">
+                                            <span class="font-semibold text-xs text-white truncate">${escapeAdminHtml(entry.name)}</span>
+                                            <span class="px-1.5 py-0.5 rounded text-[9.5px] font-mono-tech ${entry.inDb ? 'bg-sky-950/80 border border-sky-500/40 text-sky-300' : 'bg-amber-950/80 border border-amber-500/45 text-amber-300'}">${entry.inDb ? 'своя правка' : 'нет в БД'}</span>
+                                            <span class="text-[10px] text-slate-500">${escapeAdminHtml(entry.catLabel)}</span>
+                                        </div>
+                                        ${hasSaved ? `<button type="button" onclick="deleteDossierAbilityHint('${id}', '${safeKey}')" class="admin-top-btn admin-top-btn-danger !py-0.5 !px-1.5 text-[10px] shrink-0" title="${entry.inDb ? 'Вернуть описание из базы данных' : 'Очистить подпись'}">${entry.inDb ? '↺ БД' : '✕'}</button>` : ''}
+                                    </div>
+                                    <input type="text" class="admin-input !py-1 text-xs" placeholder="Что даёт / какой бафф (например: +2 к меткости, +15 урона...)"
+                                           value="${escapeAdminHtml(cur.effect || '')}"
+                                           oninput="updateDossierAbilityHintField('${id}', '${safeKey}', '${safeJsName}', 'effect', this.value)">
+                                    <input type="text" class="admin-input !py-1 text-xs font-mono-tech" placeholder="КД или стоимость, если есть (например: 4 хода, 1 раз за бой, 30 ОС)"
+                                           value="${escapeAdminHtml(cur.cooldown || '')}"
+                                           oninput="updateDossierAbilityHintField('${id}', '${safeKey}', '${safeJsName}', 'cooldown', this.value)">
+                                </div>`;
+                            }).join('')}
+                        </div>` : `<div class="text-[11px] text-emerald-300/90">✅ Все способности этого персонажа найдены в Базе данных — подсказки уже отображаются автоматически.</div>`}
+
+                        ${otherDbEntries.length ? `
+                        <div class="pt-1 border-t border-slate-800/80">
+                            <select class="admin-select !py-1 text-xs" onchange="if(this.value){ addCustomAbilityHintOverride('${id}', this.value); this.value=''; }">
+                                <option value="">+ Изменить подпись для способности из БД (${otherDbEntries.length})...</option>
+                                ${otherDbEntries.map(e => `<option value="${escapeAdminHtml(e.key)}">${escapeAdminHtml(e.name)} (${escapeAdminHtml(e.catLabel)})</option>`).join('')}
+                            </select>
+                        </div>` : ''}
                     </div>
                 </div>`;
             } else if (tab === 'bio') {
