@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "updatedAt": "2026-12-20T02:49:19.998Z",
-  "cacheBust": "vtqbp67",
+  "cacheBust": "v20webp",
   "pages": {
     "dossier:p_yanis_montana": {
       "widthMode": "extended",
@@ -1427,7 +1427,7 @@
       "textOverrides": {},
       "imageOverrides": {},
       "forcesImages": {
-        "armyCardBg": "img/Pictures/Syndicates/Наземные/БР/Army 2 Crimson Dawn  .png",
+        "armyCardBg": "img/Pictures/Syndicates/Наземные/БР/Army 2 Crimson Dawn.webp",
         "fleetCardBg": "img/Pictures/Syndicates/Art for factions/Crimson Dawn Flot.jpg"
       }
     },
@@ -1505,7 +1505,7 @@
       "imageOverrides": {},
       "forcesImages": {
         "fleetCardBg": "img/Pictures/Syndicates/Art for factions/Pike Flot.jpg",
-        "armyCardBg": "img/Pictures/Syndicates/Art for factions/Pike Syndicate Army.png"
+        "armyCardBg": "img/Pictures/Syndicates/Art for factions/Pike Syndicate Army.webp"
       }
     },
     "faction:zann:forces": {
@@ -1712,7 +1712,7 @@
       "chronicleImages": {
         "cd_chron_era_1": "img/Pictures/Syndicates/Chronicles of the Syndicates/Crimson Dawn/7.jpeg",
         "cd_chron_era_2": "img/Pictures/Syndicates/Chronicles of the Syndicates/Crimson Dawn/2.jpg",
-        "cd_chron_era_3": "img/Pictures/Syndicates/Chronicles of the Syndicates/Crimson Dawn/1.png",
+        "cd_chron_era_3": "img/Pictures/Syndicates/Chronicles of the Syndicates/Crimson Dawn/1.webp",
         "cd_chron_era_4": "img/Pictures/Syndicates/Chronicles of the Syndicates/Crimson Dawn/5.jpg",
         "cd_chron_era_5": "img/Pictures/Syndicates/Chronicles of the Syndicates/Crimson Dawn/3.jpg",
         "cd_chron_0_hero": "img/Pictures/Syndicates/Chronicles of the Syndicates/Crimson Dawn/art.jpg"
@@ -1865,7 +1865,7 @@
       "textOverrides": {},
       "imageOverrides": {},
       "armyImages": {
-        "hero": "img/Pictures/Syndicates/Наземные/БР/Army Crimson Dawn .png"
+        "hero": "img/Pictures/Syndicates/Наземные/БР/Army Crimson Dawn.webp"
       }
     },
     "faction:black_sun:forces:army": {
