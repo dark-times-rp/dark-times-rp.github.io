@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T20:00:23.240Z",
-  "cacheBust": "vtqgq8n",
+  "updatedAt": "2026-12-23T20:35:24.101Z",
+  "cacheBust": "vtqimj0",
   "pages": {
     "dossier:p_yanis_montana": {
       "widthMode": "extended",
@@ -679,7 +679,16 @@
     },
     "dossier:p_tsok_ushwol_traa": {
       "widthMode": "extended",
-      "theme": "neutral"
+      "theme": "neutral",
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {}
     },
     "custom:bio_tsok_ushwol_2bby": {
       "widthMode": "wide",
@@ -2583,6 +2592,29 @@
     "faction:neutral:players": {
       "widthMode": "extended",
       "customWidthPx": 900,
+      "title": "",
+      "subtitle": "",
+      "theme": "auto",
+      "placement": "auto",
+      "bannerImage": "",
+      "bannerFit": "full",
+      "bannerHeightPx": 260,
+      "bannerZoom": 100,
+      "bannerPosX": 50,
+      "bannerPosY": 50,
+      "blocks": [],
+      "history": [],
+      "sectionOrder": [],
+      "hiddenSections": [],
+      "navItemOrder": {},
+      "hiddenNavItems": [],
+      "navItemLabels": {},
+      "textOverrides": {},
+      "imageOverrides": {}
+    },
+    "faction:neutral": {
+      "widthMode": "auto",
+      "customWidthPx": 470,
       "title": "",
       "subtitle": "",
       "theme": "auto",
@@ -9571,7 +9603,7 @@
       "organization": "Директор собственной транспортной компании",
       "specialization": "Разведчик",
       "subclass": "Контрабандист",
-      "rankName": "Контрабандист ",
+      "rankName": "Контрабандист",
       "rankImage": "img/Icons for characters/Smuggler 1.png",
       "birthDate": "38 ДБЯ (36 лет)",
       "birthPlace": "Сектор Баксел, планета Тет",
@@ -11763,6 +11795,30 @@
               "0.5 кг"
             ]
           ]
+        },
+        {
+          "id": "it_mxz68hvyhip",
+          "equipped": false,
+          "slot": "belt",
+          "name": "Светошумовая граната",
+          "type": "Устройства (Рейтинг 5–10)",
+          "maker": "",
+          "photo": "",
+          "tc": 100,
+          "damage": "",
+          "defense": "",
+          "bonusText": "",
+          "statBonuses": [],
+          "combatBonuses": {},
+          "grantedAbilities": [],
+          "modSlots": 1,
+          "mods": [],
+          "specs": [
+            [
+              "Описание",
+              "Генерирует яркую вспышку света и громкий звук, способные ослепить и оглушить противника."
+            ]
+          ]
         }
       ],
       "vehicles": [
@@ -11929,7 +11985,7 @@
         "zann": "0"
       },
       "neutralGroup": "heroes",
-      "callsign": "Сан Рид"
+      "callsign": "Сан Рид; Контролер"
     },
     {
       "id": "dossier:c_dana_srat",
