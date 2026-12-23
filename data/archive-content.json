@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-23T20:35:24.101Z",
-  "cacheBust": "vtqimj0",
+  "updatedAt": "2026-12-23T20:38:44.120Z",
+  "cacheBust": "vtqimok",
   "pages": {
     "dossier:p_yanis_montana": {
       "widthMode": "extended",
@@ -1008,6 +1008,30 @@
       "bannerImage": "",
       "blocks": [],
       "history": [
+        {
+          "savedAt": "2026-12-23T20:38:44.120Z",
+          "reason": "Публикация на GitHub",
+          "title": "",
+          "subtitle": "",
+          "widthMode": "auto",
+          "customWidthPx": 470,
+          "theme": "auto",
+          "placement": "auto",
+          "bannerImage": "",
+          "bannerFit": "full",
+          "bannerHeightPx": 260,
+          "bannerZoom": 100,
+          "bannerPosX": 50,
+          "bannerPosY": 50,
+          "blocks": [],
+          "sectionOrder": [],
+          "hiddenSections": [],
+          "navItemOrder": {},
+          "hiddenNavItems": [],
+          "navItemLabels": {},
+          "textOverrides": {},
+          "imageOverrides": {}
+        },
         {
           "savedAt": "2026-12-20T02:49:19.998Z",
           "reason": "Публикация на GitHub",
